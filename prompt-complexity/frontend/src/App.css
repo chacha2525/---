@@ -67,20 +67,24 @@
   text-overflow: ellipsis;
 }
 
+.semantic-section,
 .attention-section {
   margin-bottom: 1rem;
 }
 
+.semantic-score,
 .attn-entropy {
   font-size: 0.85rem;
   margin: 0 0 0.75rem;
 }
 
+.semantic-hint,
 .attn-hint {
   color: var(--muted);
   font-size: 0.8rem;
 }
 
+.semantic-bars,
 .attn-bars {
   display: flex;
   flex-direction: column;
@@ -88,21 +92,24 @@
   margin-bottom: 1rem;
 }
 
+.semantic-row,
 .attn-row {
   display: grid;
-  grid-template-columns: 5rem 1fr 2.5rem;
+  grid-template-columns: minmax(7.5rem, 10rem) 1fr 3rem;
   align-items: center;
-  gap: 0.4rem;
+  gap: 0.5rem;
   font-size: 0.78rem;
 }
 
+.semantic-label,
 .attn-token {
   color: var(--accent2);
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
+  line-height: 1.35;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
 }
 
+.semantic-track,
 .attn-track {
   height: 6px;
   background: var(--bg);
@@ -110,12 +117,14 @@
   overflow: hidden;
 }
 
+.semantic-fill,
 .attn-fill {
   height: 100%;
   background: linear-gradient(90deg, var(--accent), var(--accent2));
   border-radius: 3px;
 }
 
+.semantic-pct,
 .attn-pct {
   color: var(--muted);
   font-size: 0.72rem;
@@ -144,10 +153,113 @@
 }
 
 .panel h2 {
-  margin: 0 0 1rem;
+  margin: 0 0 0.5rem;
   font-size: 1rem;
   font-weight: 600;
   color: var(--muted);
+}
+
+.panel-hint {
+  margin: 0 0 1rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.examples-label {
+  font-size: 0.75rem;
+  color: var(--muted);
+  align-self: center;
+}
+
+.summary-card {
+  background: rgba(91, 141, 239, 0.08);
+  border: 1px solid rgba(91, 141, 239, 0.2);
+  border-radius: 10px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+.summary-lead {
+  margin: 0 0 0.35rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.summary-text {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.summary-sub {
+  margin: 0.5rem 0 0;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.token-note {
+  margin: 0.75rem 0 0.25rem;
+  font-size: 0.8rem;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.hint-label {
+  margin: 1rem 0 0.35rem;
+  font-size: 0.8rem;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.optimized-prompt-box {
+  margin-top: 1rem;
+}
+
+.optimized-prompt {
+  white-space: pre-wrap;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+.optimized-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+}
+
+.secondary {
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  color: var(--text);
+  padding: 0.45rem 0.8rem;
+  border-radius: 8px;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+
+.secondary:hover {
+  border-color: var(--accent);
+}
+
+.details-toggle {
+  margin-top: 1rem;
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--muted);
+  padding: 0.45rem 0.75rem;
+  border-radius: 8px;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+
+.details-toggle:hover {
+  border-color: var(--accent);
+  color: var(--text);
 }
 
 textarea {
@@ -187,6 +299,10 @@ textarea {
   grid-template-columns: 1fr 1fr;
   gap: 0.75rem;
   margin-bottom: 0.75rem;
+}
+
+.controls-single {
+  grid-template-columns: 1fr;
 }
 
 .controls label {

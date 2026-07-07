@@ -1,4 +1,4 @@
-"""관측 가능한 프롬프트 feature — API 수집 없이 딥러닝 입력으로 사용."""
+"""관측 가능한 프롬프트 feature + SBERT 의도 벡터 — 딥러닝 입력."""
 
 from __future__ import annotations
 
@@ -10,14 +10,7 @@ from dataclasses import dataclass
 import numpy as np
 import tiktoken
 
-TASK_PATTERNS: dict[str, list[str]] = {
-    "explain": ["설명", "알려", "가르쳐", "개념", "explain", "describe"],
-    "compare": ["비교", "차이", "대조", "compare", "versus", "vs"],
-    "code": ["코드", "프로그램", "구현", "python", "javascript", "함수"],
-    "analyze": ["분석", "비판", "검토", "리뷰", "analyze", "critique"],
-    "summarize": ["요약", "정리", "summarize", "brief"],
-    "create": ["만들", "작성", "생성", "디자인", "create", "build"],
-}
+from app.services.embedding_service import TASK_KEYWORDS, get_embedding_service
 
 OUTPUT_BOOSTERS = [
     "자세히", "상세히", "step by step", "단계별", "전체", "모든",
@@ -25,8 +18,9 @@ OUTPUT_BOOSTERS = [
 ]
 
 REDUNDANCY_THRESHOLD = 0.35
+TASK_SCORE_THRESHOLD = 0.45
 
-FEATURE_DIM = 19
+FEATURE_DIM = 22
 
 
 @dataclass
@@ -40,16 +34,20 @@ class PromptFeatures:
     question_marks: int
     has_code_block: bool
     has_attachment_mention: bool
-    task_explain: int
-    task_compare: int
-    task_code: int
-    task_analyze: int
-    task_summarize: int
-    task_create: int
+    task_explain: float
+    task_compare: float
+    task_code: float
+    task_analyze: float
+    task_summarize: float
+    task_create: float
     output_booster_count: int
     redundancy_ratio: float
     avg_word_len: float
     korean_ratio: float
+    intent_clarity: float
+    task_diversity: float
+    semantic_redundancy: float
+    sbert_used: bool
 
     def to_vector(self) -> np.ndarray:
         return np.array(
@@ -73,6 +71,9 @@ class PromptFeatures:
                 self.redundancy_ratio,
                 self.avg_word_len,
                 self.korean_ratio,
+                self.intent_clarity,
+                self.task_diversity,
+                self.semantic_redundancy,
             ],
             dtype=np.float32,
         )
@@ -86,45 +87,56 @@ class PromptFeatures:
             "task_explain", "task_compare", "task_code", "task_analyze",
             "task_summarize", "task_create", "output_booster_count",
             "redundancy_ratio", "avg_word_len", "korean_ratio",
+            "intent_clarity", "task_diversity", "semantic_redundancy",
         ]
 
     def semantic_complexity(self) -> float:
-        """의미·구조 복잡도 (0~100) — 딥러닝 해석용."""
-        return float(
-            min(
-                100,
-                self.task_explain * 12
-                + self.task_compare * 18
-                + self.task_code * 25
-                + self.task_analyze * 20
-                + self.task_create * 15
-                + self.output_booster_count * 8
-                + self.char_entropy * 4
-                + self.redundancy_ratio * 30,
-            )
+        emb = get_embedding_service()
+        return emb.semantic_complexity(
+            self._task_scores_dict(),
+            self.output_booster_count,
+            self.char_entropy,
+            self.semantic_redundancy,
         )
+
+    def _task_scores_dict(self) -> dict[str, float]:
+        return {
+            "explain": self.task_explain,
+            "compare": self.task_compare,
+            "code": self.task_code,
+            "analyze": self.task_analyze,
+            "summarize": self.task_summarize,
+            "create": self.task_create,
+        }
 
     def complexity_breakdown(self) -> list[tuple[str, float]]:
         return [
-            ("설명 요청", self.task_explain * 100),
-            ("비교 요청", self.task_compare * 100),
-            ("코드 요청", self.task_code * 100),
-            ("분석 요청", self.task_analyze * 100),
-            ("정보 밀도", min(100, self.char_entropy * 15)),
-            ("출력 확장", min(100, self.output_booster_count * 25)),
-            ("중복 표현", min(100, self.redundancy_ratio * 100)),
+            ("설명해 달라는 요청", self.task_explain * 100),
+            ("비교해 달라는 요청", self.task_compare * 100),
+            ("코드를 짜 달라는 요청", self.task_code * 100),
+            ("분석해 달라는 요청", self.task_analyze * 100),
+            ("요약해 달라는 요청", self.task_summarize * 100),
+            ("만들어 달라는 요청", self.task_create * 100),
+            ("요청이 얼마나 분명한지", self.intent_clarity * 100),
+            ("여러 가지를 한꺼번에 부탁", self.task_diversity * 100),
+            ("비슷한 말 반복", min(100, self.semantic_redundancy * 100)),
         ]
 
     def to_insights(self) -> list[tuple[str, float | str | bool, str]]:
+        intent_source = "문장 뜻 분석" if self.sbert_used else "단어 기반 추정"
         return [
-            ("입력 토큰 (tiktoken)", self.input_tokens, "프롬프트 토큰 수 (관측값)"),
-            ("문자 엔트로피", round(self.char_entropy, 3), "정보 밀도·다양성 (Shannon)"),
-            ("압축률", round(self.compression_ratio, 3), "낮을수록 반복·구조적 패턴"),
-            ("중복 표현률", round(self.redundancy_ratio, 3), "높을수록 토큰 낭비 가능"),
-            ("의미 복잡도", round(self.semantic_complexity(), 1), "태스크·정보량 종합 지표"),
-            ("출력 확장 키워드", self.output_booster_count, "상세·단계별 등 장문 유도"),
-            ("코드 블록 포함", self.has_code_block, "구현·디버깅 부하 증가"),
-            ("첨부/문서 언급", self.has_attachment_mention, "분석·장문 응답 유도"),
+            ("질문 길이", self.input_tokens, "AI가 읽는 질문 분량 (토큰)"),
+            ("분석 방식", intent_source, "질문의 뜻을 어떻게 파악했는지"),
+            ("요청이 분명한 정도", round(self.intent_clarity, 3), "0에 가까우면 애매함, 1에 가까우면 분명함"),
+            ("한꺼번에 여러 요청", round(self.task_diversity, 3), "높을수록 여러 일을 동시에 부탁한 것"),
+            ("정보가 얼마나 다양한지", round(self.char_entropy, 3), "글자 종류가 다양할수록 높음"),
+            ("반복되는 패턴", round(self.compression_ratio, 3), "낮을수록 비슷한 표현이 많음"),
+            ("비슷한 문장 반복", round(self.semantic_redundancy, 3), "같은 말을 다시 쓴 정도"),
+            ("같은 단어 반복", round(self.redundancy_ratio, 3), "똑같은 단어를 여러 번 쓴 정도"),
+            ("요청 복잡도", round(self.semantic_complexity(), 1), "전체적으로 얼마나 복잡한 요청인지"),
+            ("길게 답해 달라는 표현", self.output_booster_count, "'자세히', '단계별' 같은 표현 수"),
+            ("코드가 포함됨", self.has_code_block, "코드 블록이 있으면 답변이 길어지기 쉬움"),
+            ("파일·문서 언급", self.has_attachment_mention, "첨부·논문 등을 언급하면 분석이 길어짐"),
         ]
 
 
@@ -165,10 +177,6 @@ def _korean_ratio(text: str) -> float:
     return hangul / len(text)
 
 
-def _count_task_flags(text_lower: str, keywords: list[str]) -> int:
-    return int(any(k in text_lower for k in keywords))
-
-
 def extract_features(prompt: str, encoding_name: str = "cl100k_base") -> PromptFeatures:
     text = prompt.strip()
     text_lower = text.lower()
@@ -184,6 +192,10 @@ def extract_features(prompt: str, encoding_name: str = "cl100k_base") -> PromptF
 
     booster_count = sum(1 for b in OUTPUT_BOOSTERS if b in text_lower)
 
+    emb = get_embedding_service()
+    task_scores = emb.task_scores(text)
+    semantic_red = emb.semantic_redundancy(text)
+
     return PromptFeatures(
         char_len=len(text),
         word_count=len(words),
@@ -196,14 +208,21 @@ def extract_features(prompt: str, encoding_name: str = "cl100k_base") -> PromptF
         has_attachment_mention=any(
             k in text_lower for k in ["첨부", "파일", "pdf", "논문", "문서", "upload"]
         ),
-        task_explain=_count_task_flags(text_lower, TASK_PATTERNS["explain"]),
-        task_compare=_count_task_flags(text_lower, TASK_PATTERNS["compare"]),
-        task_code=_count_task_flags(text_lower, TASK_PATTERNS["code"]),
-        task_analyze=_count_task_flags(text_lower, TASK_PATTERNS["analyze"]),
-        task_summarize=_count_task_flags(text_lower, TASK_PATTERNS["summarize"]),
-        task_create=_count_task_flags(text_lower, TASK_PATTERNS["create"]),
+        task_explain=task_scores["explain"],
+        task_compare=task_scores["compare"],
+        task_code=task_scores["code"],
+        task_analyze=task_scores["analyze"],
+        task_summarize=task_scores["summarize"],
+        task_create=task_scores["create"],
         output_booster_count=booster_count,
         redundancy_ratio=_redundancy_ratio(text),
         avg_word_len=(sum(len(w) for w in words) / len(words)) if words else 0.0,
         korean_ratio=_korean_ratio(text),
+        intent_clarity=emb.intent_clarity(task_scores),
+        task_diversity=emb.task_diversity(task_scores),
+        semantic_redundancy=semantic_red,
+        sbert_used=emb.ready,
     )
+
+
+TASK_PATTERNS = TASK_KEYWORDS

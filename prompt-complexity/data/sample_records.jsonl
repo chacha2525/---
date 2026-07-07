@@ -1,400 +1,400 @@
-{"prompt": "미적분와 SNS 감성 분석를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 37, "output_tokens": 1652, "latency_sec": 7.362, "ai_difficulty": 3.36, "chars_per_token": 2.961, "model_id": "gemini-1.5-flash"}
-{"prompt": "미적분의 기본 개념을 설명해줘", "input_tokens": 16, "output_tokens": 552, "latency_sec": 2.907, "ai_difficulty": 1.65, "chars_per_token": 3.456, "model_id": "gemini-1.5-flash"}
-{"prompt": "파이썬으로 블록체인 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 41, "output_tokens": 2223, "latency_sec": 10.603, "ai_difficulty": 3.95, "chars_per_token": 2.947, "model_id": "gpt-4o"}
-{"prompt": "파이썬으로 DNA 복제 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘 파이썬으로 DNA 복제 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 77, "output_tokens": 2642, "latency_sec": 12.434, "ai_difficulty": 4.08, "chars_per_token": 2.861, "model_id": "gemini-1.5-flash"}
-{"prompt": "기후 변화와 양자역학를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 37, "output_tokens": 1247, "latency_sec": 5.505, "ai_difficulty": 2.74, "chars_per_token": 3.075, "model_id": "gpt-4o-mini"}
-{"prompt": "머신러닝의 기본 개념을 설명해줘", "input_tokens": 20, "output_tokens": 642, "latency_sec": 3.031, "ai_difficulty": 1.44, "chars_per_token": 3.372, "model_id": "claude-3-5-haiku"}
-{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 1122, "latency_sec": 5.571, "ai_difficulty": 2.67, "chars_per_token": 3.351, "model_id": "gpt-4o"}
-{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 1194, "latency_sec": 5.973, "ai_difficulty": 2.44, "chars_per_token": 3.389, "model_id": "gpt-4o-mini"}
-{"prompt": "파이썬으로 미적분 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 40, "output_tokens": 2223, "latency_sec": 10.726, "ai_difficulty": 3.71, "chars_per_token": 2.973, "model_id": "gpt-4o"}
-{"prompt": "JSON 형식으로 기후 변화 데이터 스키마를 설계해줘 JSON 형식으로 기후 변화 데이터 스키마를 설계해줘", "input_tokens": 46, "output_tokens": 949, "latency_sec": 4.687, "ai_difficulty": 1.74, "chars_per_token": 3.055, "model_id": "gemini-1.5-flash"}
-{"prompt": "DNA 복제의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 30, "output_tokens": 849, "latency_sec": 4.23, "ai_difficulty": 1.91, "chars_per_token": 2.792, "model_id": "gpt-4o"}
-{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 1103, "latency_sec": 5.616, "ai_difficulty": 2.41, "chars_per_token": 3.449, "model_id": "gpt-4o-mini"}
-{"prompt": "SNS 감성 분석와 DNA 복제를 비교해줘. 차이점을 자세히 설명해줘 SNS 감성 분석와 DNA 복제를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 76, "output_tokens": 2049, "latency_sec": 8.962, "ai_difficulty": 4.15, "chars_per_token": 2.99, "model_id": "claude-3-5-haiku"}
-{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 1113, "latency_sec": 5.747, "ai_difficulty": 2.33, "chars_per_token": 3.322, "model_id": "gpt-4o-mini"}
-{"prompt": "블록체인에 대해 핵심만 bullet 5개로 정리해줘 블록체인에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 47, "output_tokens": 695, "latency_sec": 3.811, "ai_difficulty": 1.92, "chars_per_token": 2.945, "model_id": "gpt-4o"}
-{"prompt": "양자역학와 블록체인를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 38, "output_tokens": 1278, "latency_sec": 5.786, "ai_difficulty": 2.79, "chars_per_token": 3.402, "model_id": "gpt-4o"}
-{"prompt": "기후 변화를 3문장으로 요약해줘", "input_tokens": 17, "output_tokens": 374, "latency_sec": 1.967, "ai_difficulty": 1.52, "chars_per_token": 3.064, "model_id": "claude-3-5-haiku"}
-{"prompt": "JSON 형식으로 블록체인 데이터 스키마를 설계해줘", "input_tokens": 24, "output_tokens": 589, "latency_sec": 3.068, "ai_difficulty": 1.59, "chars_per_token": 3.076, "model_id": "gpt-4o-mini"}
-{"prompt": "미적분와 머신러닝를 비교해줘. 차이점을 자세히 설명해줘 미적분와 머신러닝를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 72, "output_tokens": 1676, "latency_sec": 7.43, "ai_difficulty": 2.76, "chars_per_token": 3.219, "model_id": "gemini-1.5-flash"}
-{"prompt": "파이썬으로 일반상대성이론 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 44, "output_tokens": 2135, "latency_sec": 10.266, "ai_difficulty": 4.28, "chars_per_token": 3.217, "model_id": "claude-3-5-haiku"}
-{"prompt": "기후 변화의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 31, "output_tokens": 878, "latency_sec": 4.285, "ai_difficulty": 1.87, "chars_per_token": 3.118, "model_id": "claude-3-5-haiku"}
-{"prompt": "머신러닝와 블록체인를 비교해줘. 차이점을 자세히 설명해줘 머신러닝와 블록체인를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 76, "output_tokens": 1689, "latency_sec": 7.609, "ai_difficulty": 3.02, "chars_per_token": 3.193, "model_id": "gpt-4o-mini"}
-{"prompt": "미적분의 기본 개념을 설명해줘", "input_tokens": 16, "output_tokens": 575, "latency_sec": 2.926, "ai_difficulty": 1.42, "chars_per_token": 3.259, "model_id": "gemini-1.5-flash"}
-{"prompt": "일반상대성이론의 기본 개념을 설명해줘 일반상대성이론의 기본 개념을 설명해줘", "input_tokens": 44, "output_tokens": 874, "latency_sec": 4.414, "ai_difficulty": 1.88, "chars_per_token": 3.143, "model_id": "gemini-1.5-flash"}
-{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 1201, "latency_sec": 6.192, "ai_difficulty": 2.57, "chars_per_token": 3.307, "model_id": "gpt-4o-mini"}
-{"prompt": "JSON 형식으로 일반상대성이론 데이터 스키마를 설계해줘", "input_tokens": 27, "output_tokens": 629, "latency_sec": 3.262, "ai_difficulty": 1.62, "chars_per_token": 3.041, "model_id": "gpt-4o"}
-{"prompt": "양자역학의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 33, "output_tokens": 851, "latency_sec": 4.119, "ai_difficulty": 1.79, "chars_per_token": 3.018, "model_id": "claude-3-5-haiku"}
-{"prompt": "머신러닝를 3문장으로 요약해줘", "input_tokens": 19, "output_tokens": 341, "latency_sec": 2.2, "ai_difficulty": 1.54, "chars_per_token": 3.374, "model_id": "gpt-4o-mini"}
-{"prompt": "블록체인의 기본 개념을 설명해줘 블록체인의 기본 개념을 설명해줘", "input_tokens": 37, "output_tokens": 893, "latency_sec": 4.387, "ai_difficulty": 2.15, "chars_per_token": 3.114, "model_id": "gpt-4o"}
-{"prompt": "SNS 감성 분석에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 27, "output_tokens": 845, "latency_sec": 4.046, "ai_difficulty": 2.83, "chars_per_token": 2.96, "model_id": "gpt-4o-mini"}
-{"prompt": "양자역학를 3문장으로 요약해줘", "input_tokens": 19, "output_tokens": 439, "latency_sec": 2.298, "ai_difficulty": 1.68, "chars_per_token": 3.351, "model_id": "gpt-4o"}
-{"prompt": "머신러닝에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 25, "output_tokens": 443, "latency_sec": 2.8, "ai_difficulty": 1.92, "chars_per_token": 3.124, "model_id": "claude-3-5-haiku"}
-{"prompt": "미적분의 기본 개념을 설명해줘", "input_tokens": 16, "output_tokens": 541, "latency_sec": 2.775, "ai_difficulty": 1.55, "chars_per_token": 3.06, "model_id": "gemini-1.5-flash"}
-{"prompt": "양자역학의 기본 개념을 설명해줘", "input_tokens": 20, "output_tokens": 620, "latency_sec": 3.009, "ai_difficulty": 1.66, "chars_per_token": 3.322, "model_id": "claude-3-5-haiku"}
-{"prompt": "미적분에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 21, "output_tokens": 413, "latency_sec": 2.422, "ai_difficulty": 1.69, "chars_per_token": 2.739, "model_id": "gemini-1.5-flash"}
-{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 1171, "latency_sec": 5.697, "ai_difficulty": 2.73, "chars_per_token": 3.297, "model_id": "claude-3-5-haiku"}
-{"prompt": "머신러닝의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 33, "output_tokens": 828, "latency_sec": 3.872, "ai_difficulty": 2.15, "chars_per_token": 3.22, "model_id": "gpt-4o"}
-{"prompt": "JSON 형식으로 DNA 복제 데이터 스키마를 설계해줘", "input_tokens": 22, "output_tokens": 584, "latency_sec": 2.959, "ai_difficulty": 1.71, "chars_per_token": 2.926, "model_id": "claude-3-5-haiku"}
-{"prompt": "SNS 감성 분석와 DNA 복제를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 38, "output_tokens": 1559, "latency_sec": 7.185, "ai_difficulty": 2.92, "chars_per_token": 3.004, "model_id": "gpt-4o-mini"}
-{"prompt": "일반상대성이론를 3문장으로 요약해줘 일반상대성이론를 3문장으로 요약해줘", "input_tokens": 42, "output_tokens": 702, "latency_sec": 3.429, "ai_difficulty": 1.87, "chars_per_token": 3.1, "model_id": "gpt-4o-mini"}
-{"prompt": "머신러닝의 역사, 원리, 응용을 모두 자세히 설명해줘 머신러닝의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 66, "output_tokens": 1200, "latency_sec": 5.571, "ai_difficulty": 2.37, "chars_per_token": 2.955, "model_id": "gpt-4o"}
-{"prompt": "기후 변화에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 23, "output_tokens": 476, "latency_sec": 2.504, "ai_difficulty": 1.58, "chars_per_token": 2.975, "model_id": "claude-3-5-haiku"}
-{"prompt": "기후 변화를 3문장으로 요약해줘", "input_tokens": 17, "output_tokens": 366, "latency_sec": 2.239, "ai_difficulty": 1.15, "chars_per_token": 3.382, "model_id": "gpt-4o"}
-{"prompt": "기후 변화를 3문장으로 요약해줘", "input_tokens": 17, "output_tokens": 389, "latency_sec": 2.511, "ai_difficulty": 1.43, "chars_per_token": 3.13, "model_id": "gemini-1.5-flash"}
-{"prompt": "JSON 형식으로 머신러닝 데이터 스키마를 설계해줘", "input_tokens": 25, "output_tokens": 651, "latency_sec": 3.243, "ai_difficulty": 1.76, "chars_per_token": 3.04, "model_id": "claude-3-5-haiku"}
-{"prompt": "머신러닝와 SNS 감성 분석를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 41, "output_tokens": 1675, "latency_sec": 7.432, "ai_difficulty": 3.42, "chars_per_token": 3.326, "model_id": "gpt-4o-mini"}
-{"prompt": "JSON 형식으로 기후 변화 데이터 스키마를 설계해줘", "input_tokens": 23, "output_tokens": 542, "latency_sec": 2.969, "ai_difficulty": 2.01, "chars_per_token": 3.307, "model_id": "gpt-4o-mini"}
-{"prompt": "머신러닝의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 33, "output_tokens": 824, "latency_sec": 3.838, "ai_difficulty": 1.51, "chars_per_token": 3.061, "model_id": "gpt-4o-mini"}
-{"prompt": "JSON 형식으로 일반상대성이론 데이터 스키마를 설계해줘", "input_tokens": 27, "output_tokens": 660, "latency_sec": 3.325, "ai_difficulty": 2.27, "chars_per_token": 3.07, "model_id": "gemini-1.5-flash"}
-{"prompt": "JSON 형식으로 일반상대성이론 데이터 스키마를 설계해줘", "input_tokens": 27, "output_tokens": 607, "latency_sec": 2.841, "ai_difficulty": 1.81, "chars_per_token": 3.424, "model_id": "gemini-1.5-flash"}
-{"prompt": "파이썬으로 SNS 감성 분석 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘 파이썬으로 SNS 감성 분석 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 87, "output_tokens": 2652, "latency_sec": 12.424, "ai_difficulty": 4.36, "chars_per_token": 3.201, "model_id": "gpt-4o"}
-{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 1136, "latency_sec": 5.791, "ai_difficulty": 2.2, "chars_per_token": 3.362, "model_id": "gemini-1.5-flash"}
-{"prompt": "머신러닝의 기본 개념을 설명해줘", "input_tokens": 20, "output_tokens": 605, "latency_sec": 2.76, "ai_difficulty": 2.01, "chars_per_token": 3.297, "model_id": "gemini-1.5-flash"}
-{"prompt": "JSON 형식으로 미적분 데이터 스키마를 설계해줘", "input_tokens": 23, "output_tokens": 507, "latency_sec": 2.93, "ai_difficulty": 1.96, "chars_per_token": 2.973, "model_id": "gpt-4o"}
-{"prompt": "JSON 형식으로 머신러닝 데이터 스키마를 설계해줘", "input_tokens": 25, "output_tokens": 624, "latency_sec": 3.221, "ai_difficulty": 1.76, "chars_per_token": 3.005, "model_id": "gpt-4o"}
-{"prompt": "JSON 형식으로 일반상대성이론 데이터 스키마를 설계해줘", "input_tokens": 27, "output_tokens": 557, "latency_sec": 2.807, "ai_difficulty": 2.05, "chars_per_token": 3.248, "model_id": "gemini-1.5-flash"}
-{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 1148, "latency_sec": 6.022, "ai_difficulty": 2.42, "chars_per_token": 3.113, "model_id": "gemini-1.5-flash"}
-{"prompt": "양자역학를 3문장으로 요약해줘 양자역학를 3문장으로 요약해줘", "input_tokens": 38, "output_tokens": 528, "latency_sec": 2.653, "ai_difficulty": 1.61, "chars_per_token": 3.406, "model_id": "gpt-4o-mini"}
-{"prompt": "머신러닝의 기본 개념을 설명해줘", "input_tokens": 20, "output_tokens": 596, "latency_sec": 3.253, "ai_difficulty": 1.97, "chars_per_token": 3.499, "model_id": "gemini-1.5-flash"}
-{"prompt": "DNA 복제를 3문장으로 요약해줘", "input_tokens": 16, "output_tokens": 430, "latency_sec": 2.366, "ai_difficulty": 1.58, "chars_per_token": 3.001, "model_id": "claude-3-5-haiku"}
-{"prompt": "미적분와 SNS 감성 분석를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 37, "output_tokens": 1673, "latency_sec": 7.313, "ai_difficulty": 3.49, "chars_per_token": 3.113, "model_id": "gpt-4o"}
-{"prompt": "SNS 감성 분석와 양자역학를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 41, "output_tokens": 1660, "latency_sec": 7.323, "ai_difficulty": 3.12, "chars_per_token": 3.11, "model_id": "gpt-4o-mini"}
-{"prompt": "미적분에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 21, "output_tokens": 493, "latency_sec": 2.907, "ai_difficulty": 1.36, "chars_per_token": 2.832, "model_id": "gpt-4o"}
-{"prompt": "일반상대성이론의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 35, "output_tokens": 921, "latency_sec": 4.259, "ai_difficulty": 1.59, "chars_per_token": 3.261, "model_id": "claude-3-5-haiku"}
-{"prompt": "머신러닝에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 25, "output_tokens": 380, "latency_sec": 2.296, "ai_difficulty": 1.38, "chars_per_token": 2.962, "model_id": "claude-3-5-haiku"}
-{"prompt": "블록체인의 기본 개념을 설명해줘", "input_tokens": 18, "output_tokens": 596, "latency_sec": 3.345, "ai_difficulty": 1.36, "chars_per_token": 3.519, "model_id": "claude-3-5-haiku"}
-{"prompt": "머신러닝의 기본 개념을 설명해줘", "input_tokens": 20, "output_tokens": 550, "latency_sec": 3.006, "ai_difficulty": 1.61, "chars_per_token": 3.429, "model_id": "gemini-1.5-flash"}
-{"prompt": "JSON 형식으로 미적분 데이터 스키마를 설계해줘", "input_tokens": 23, "output_tokens": 547, "latency_sec": 2.951, "ai_difficulty": 1.73, "chars_per_token": 3.01, "model_id": "claude-3-5-haiku"}
-{"prompt": "DNA 복제의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 30, "output_tokens": 818, "latency_sec": 4.048, "ai_difficulty": 1.94, "chars_per_token": 3.161, "model_id": "gpt-4o"}
-{"prompt": "파이썬으로 머신러닝 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 42, "output_tokens": 2102, "latency_sec": 9.973, "ai_difficulty": 3.56, "chars_per_token": 2.836, "model_id": "gpt-4o"}
-{"prompt": "머신러닝를 3문장으로 요약해줘", "input_tokens": 19, "output_tokens": 437, "latency_sec": 2.464, "ai_difficulty": 1.51, "chars_per_token": 3.651, "model_id": "claude-3-5-haiku"}
-{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 1100, "latency_sec": 5.624, "ai_difficulty": 2.29, "chars_per_token": 3.294, "model_id": "gpt-4o-mini"}
-{"prompt": "블록체인를 3문장으로 요약해줘", "input_tokens": 17, "output_tokens": 361, "latency_sec": 2.178, "ai_difficulty": 1.52, "chars_per_token": 3.214, "model_id": "gpt-4o"}
-{"prompt": "양자역학를 3문장으로 요약해줘 양자역학를 3문장으로 요약해줘", "input_tokens": 38, "output_tokens": 700, "latency_sec": 3.296, "ai_difficulty": 1.82, "chars_per_token": 3.127, "model_id": "gemini-1.5-flash"}
-{"prompt": "JSON 형식으로 블록체인 데이터 스키마를 설계해줘", "input_tokens": 24, "output_tokens": 615, "latency_sec": 3.152, "ai_difficulty": 1.64, "chars_per_token": 3.001, "model_id": "gpt-4o-mini"}
-{"prompt": "파이썬으로 머신러닝 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 42, "output_tokens": 2173, "latency_sec": 10.469, "ai_difficulty": 4.03, "chars_per_token": 3.082, "model_id": "gemini-1.5-flash"}
-{"prompt": "JSON 형식으로 SNS 감성 분석 데이터 스키마를 설계해줘", "input_tokens": 27, "output_tokens": 1000, "latency_sec": 4.475, "ai_difficulty": 2.38, "chars_per_token": 3.126, "model_id": "claude-3-5-haiku"}
-{"prompt": "파이썬으로 기후 변화 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 40, "output_tokens": 2091, "latency_sec": 9.802, "ai_difficulty": 4.04, "chars_per_token": 3.017, "model_id": "gpt-4o"}
-{"prompt": "SNS 감성 분석를 3문장으로 요약해줘 SNS 감성 분석를 3문장으로 요약해줘", "input_tokens": 42, "output_tokens": 1121, "latency_sec": 4.968, "ai_difficulty": 2.84, "chars_per_token": 3.021, "model_id": "gemini-1.5-flash"}
-{"prompt": "JSON 형식으로 양자역학 데이터 스키마를 설계해줘", "input_tokens": 25, "output_tokens": 583, "latency_sec": 2.829, "ai_difficulty": 1.99, "chars_per_token": 3.16, "model_id": "gpt-4o-mini"}
-{"prompt": "미적분를 3문장으로 요약해줘", "input_tokens": 15, "output_tokens": 305, "latency_sec": 1.648, "ai_difficulty": 1.66, "chars_per_token": 3.421, "model_id": "gemini-1.5-flash"}
-{"prompt": "블록체인와 DNA 복제를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 34, "output_tokens": 1195, "latency_sec": 5.544, "ai_difficulty": 2.65, "chars_per_token": 3.288, "model_id": "gemini-1.5-flash"}
-{"prompt": "기후 변화를 3문장으로 요약해줘", "input_tokens": 17, "output_tokens": 358, "latency_sec": 2.254, "ai_difficulty": 1.77, "chars_per_token": 3.183, "model_id": "gpt-4o-mini"}
-{"prompt": "JSON 형식으로 기후 변화 데이터 스키마를 설계해줘", "input_tokens": 23, "output_tokens": 528, "latency_sec": 3.004, "ai_difficulty": 1.59, "chars_per_token": 2.944, "model_id": "gpt-4o"}
-{"prompt": "일반상대성이론를 3문장으로 요약해줘", "input_tokens": 21, "output_tokens": 405, "latency_sec": 2.248, "ai_difficulty": 1.88, "chars_per_token": 3.239, "model_id": "gpt-4o"}
-{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 1244, "latency_sec": 6.535, "ai_difficulty": 2.6, "chars_per_token": 3.172, "model_id": "gpt-4o-mini"}
-{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 1129, "latency_sec": 6.098, "ai_difficulty": 2.56, "chars_per_token": 3.245, "model_id": "gpt-4o"}
-{"prompt": "머신러닝의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 33, "output_tokens": 828, "latency_sec": 4.273, "ai_difficulty": 1.53, "chars_per_token": 3.358, "model_id": "claude-3-5-haiku"}
-{"prompt": "SNS 감성 분석의 기본 개념을 설명해줘", "input_tokens": 22, "output_tokens": 984, "latency_sec": 4.693, "ai_difficulty": 2.25, "chars_per_token": 3.33, "model_id": "gemini-1.5-flash"}
-{"prompt": "JSON 형식으로 DNA 복제 데이터 스키마를 설계해줘", "input_tokens": 22, "output_tokens": 568, "latency_sec": 3.119, "ai_difficulty": 1.95, "chars_per_token": 2.932, "model_id": "claude-3-5-haiku"}
-{"prompt": "JSON 형식으로 기후 변화 데이터 스키마를 설계해줘", "input_tokens": 23, "output_tokens": 618, "latency_sec": 3.213, "ai_difficulty": 1.49, "chars_per_token": 2.962, "model_id": "gemini-1.5-flash"}
-{"prompt": "블록체인와 미적분를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 35, "output_tokens": 1159, "latency_sec": 5.453, "ai_difficulty": 2.68, "chars_per_token": 3.379, "model_id": "claude-3-5-haiku"}
-{"prompt": "기후 변화에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 23, "output_tokens": 474, "latency_sec": 2.358, "ai_difficulty": 1.5, "chars_per_token": 3.131, "model_id": "gemini-1.5-flash"}
-{"prompt": "양자역학의 기본 개념을 설명해줘", "input_tokens": 20, "output_tokens": 714, "latency_sec": 3.309, "ai_difficulty": 1.6, "chars_per_token": 3.099, "model_id": "gpt-4o-mini"}
-{"prompt": "블록체인와 일반상대성이론를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 39, "output_tokens": 1253, "latency_sec": 5.686, "ai_difficulty": 2.64, "chars_per_token": 3.139, "model_id": "claude-3-5-haiku"}
-{"prompt": "일반상대성이론의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 35, "output_tokens": 795, "latency_sec": 3.773, "ai_difficulty": 1.99, "chars_per_token": 3.253, "model_id": "gemini-1.5-flash"}
-{"prompt": "파이썬으로 블록체인 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 41, "output_tokens": 2122, "latency_sec": 10.061, "ai_difficulty": 3.8, "chars_per_token": 2.799, "model_id": "gemini-1.5-flash"}
-{"prompt": "일반상대성이론를 3문장으로 요약해줘", "input_tokens": 21, "output_tokens": 381, "latency_sec": 2.389, "ai_difficulty": 1.47, "chars_per_token": 3.153, "model_id": "claude-3-5-haiku"}
-{"prompt": "JSON 형식으로 SNS 감성 분석 데이터 스키마를 설계해줘", "input_tokens": 27, "output_tokens": 1029, "latency_sec": 4.759, "ai_difficulty": 2.53, "chars_per_token": 3.157, "model_id": "claude-3-5-haiku"}
-{"prompt": "미적분를 3문장으로 요약해줘", "input_tokens": 15, "output_tokens": 301, "latency_sec": 1.812, "ai_difficulty": 1.55, "chars_per_token": 3.192, "model_id": "gemini-1.5-flash"}
-{"prompt": "머신러닝를 3문장으로 요약해줘", "input_tokens": 19, "output_tokens": 399, "latency_sec": 2.402, "ai_difficulty": 1.6, "chars_per_token": 2.994, "model_id": "gpt-4o"}
-{"prompt": "미적분와 SNS 감성 분석를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 37, "output_tokens": 1678, "latency_sec": 7.442, "ai_difficulty": 3.67, "chars_per_token": 3.39, "model_id": "claude-3-5-haiku"}
-{"prompt": "일반상대성이론의 역사, 원리, 응용을 모두 자세히 설명해줘 일반상대성이론의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 70, "output_tokens": 1176, "latency_sec": 5.306, "ai_difficulty": 1.87, "chars_per_token": 3.127, "model_id": "gpt-4o"}
-{"prompt": "블록체인를 3문장으로 요약해줘", "input_tokens": 17, "output_tokens": 364, "latency_sec": 2.219, "ai_difficulty": 1.68, "chars_per_token": 3.231, "model_id": "gpt-4o"}
-{"prompt": "DNA 복제의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 30, "output_tokens": 868, "latency_sec": 4.188, "ai_difficulty": 1.61, "chars_per_token": 3.153, "model_id": "claude-3-5-haiku"}
-{"prompt": "DNA 복제의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 30, "output_tokens": 764, "latency_sec": 3.793, "ai_difficulty": 2.07, "chars_per_token": 3.044, "model_id": "gpt-4o"}
-{"prompt": "블록체인와 SNS 감성 분석를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 39, "output_tokens": 1668, "latency_sec": 7.403, "ai_difficulty": 4.04, "chars_per_token": 3.271, "model_id": "gpt-4o-mini"}
-{"prompt": "머신러닝와 일반상대성이론를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 41, "output_tokens": 1189, "latency_sec": 5.721, "ai_difficulty": 2.53, "chars_per_token": 3.082, "model_id": "gpt-4o"}
-{"prompt": "양자역학의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 33, "output_tokens": 865, "latency_sec": 4.115, "ai_difficulty": 1.88, "chars_per_token": 3.082, "model_id": "gemini-1.5-flash"}
-{"prompt": "파이썬으로 DNA 복제 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 39, "output_tokens": 2080, "latency_sec": 10.259, "ai_difficulty": 3.95, "chars_per_token": 2.988, "model_id": "claude-3-5-haiku"}
-{"prompt": "파이썬으로 양자역학 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘 파이썬으로 양자역학 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 83, "output_tokens": 2634, "latency_sec": 12.444, "ai_difficulty": 4.49, "chars_per_token": 3.064, "model_id": "claude-3-5-haiku"}
-{"prompt": "파이썬으로 일반상대성이론 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘 파이썬으로 일반상대성이론 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 87, "output_tokens": 2653, "latency_sec": 12.21, "ai_difficulty": 4.56, "chars_per_token": 3.386, "model_id": "claude-3-5-haiku"}
-{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 1153, "latency_sec": 5.974, "ai_difficulty": 2.41, "chars_per_token": 3.352, "model_id": "gpt-4o-mini"}
-{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 1142, "latency_sec": 6.0, "ai_difficulty": 2.44, "chars_per_token": 3.303, "model_id": "gemini-1.5-flash"}
-{"prompt": "양자역학와 블록체인를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 38, "output_tokens": 1194, "latency_sec": 5.629, "ai_difficulty": 2.44, "chars_per_token": 3.277, "model_id": "gpt-4o-mini"}
-{"prompt": "블록체인를 3문장으로 요약해줘 블록체인를 3문장으로 요약해줘", "input_tokens": 35, "output_tokens": 634, "latency_sec": 3.256, "ai_difficulty": 1.66, "chars_per_token": 3.07, "model_id": "gemini-1.5-flash"}
-{"prompt": "양자역학와 DNA 복제를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 36, "output_tokens": 1245, "latency_sec": 5.728, "ai_difficulty": 2.39, "chars_per_token": 3.017, "model_id": "claude-3-5-haiku"}
-{"prompt": "SNS 감성 분석의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 35, "output_tokens": 1209, "latency_sec": 5.649, "ai_difficulty": 2.97, "chars_per_token": 3.238, "model_id": "gpt-4o"}
-{"prompt": "블록체인의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 31, "output_tokens": 844, "latency_sec": 3.942, "ai_difficulty": 1.89, "chars_per_token": 3.051, "model_id": "claude-3-5-haiku"}
-{"prompt": "DNA 복제를 3문장으로 요약해줘", "input_tokens": 16, "output_tokens": 351, "latency_sec": 2.115, "ai_difficulty": 1.74, "chars_per_token": 3.17, "model_id": "claude-3-5-haiku"}
-{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 1071, "latency_sec": 5.746, "ai_difficulty": 2.61, "chars_per_token": 3.202, "model_id": "gpt-4o-mini"}
-{"prompt": "SNS 감성 분석를 3문장으로 요약해줘 SNS 감성 분석를 3문장으로 요약해줘", "input_tokens": 42, "output_tokens": 1121, "latency_sec": 5.18, "ai_difficulty": 2.23, "chars_per_token": 3.116, "model_id": "claude-3-5-haiku"}
-{"prompt": "양자역학에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 25, "output_tokens": 470, "latency_sec": 2.309, "ai_difficulty": 2.01, "chars_per_token": 3.013, "model_id": "gpt-4o-mini"}
-{"prompt": "미적분를 3문장으로 요약해줘", "input_tokens": 15, "output_tokens": 364, "latency_sec": 1.819, "ai_difficulty": 1.47, "chars_per_token": 3.316, "model_id": "gpt-4o"}
-{"prompt": "양자역학의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 33, "output_tokens": 852, "latency_sec": 4.096, "ai_difficulty": 1.74, "chars_per_token": 3.152, "model_id": "gemini-1.5-flash"}
-{"prompt": "일반상대성이론에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 27, "output_tokens": 419, "latency_sec": 2.695, "ai_difficulty": 1.33, "chars_per_token": 2.914, "model_id": "gpt-4o"}
-{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 1116, "latency_sec": 5.617, "ai_difficulty": 2.26, "chars_per_token": 3.301, "model_id": "gpt-4o-mini"}
-{"prompt": "기후 변화에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 23, "output_tokens": 407, "latency_sec": 2.172, "ai_difficulty": 1.6, "chars_per_token": 3.002, "model_id": "gemini-1.5-flash"}
-{"prompt": "미적분의 기본 개념을 설명해줘", "input_tokens": 16, "output_tokens": 566, "latency_sec": 3.043, "ai_difficulty": 1.55, "chars_per_token": 3.384, "model_id": "gpt-4o-mini"}
-{"prompt": "JSON 형식으로 기후 변화 데이터 스키마를 설계해줘 JSON 형식으로 기후 변화 데이터 스키마를 설계해줘", "input_tokens": 46, "output_tokens": 878, "latency_sec": 4.19, "ai_difficulty": 1.78, "chars_per_token": 3.035, "model_id": "claude-3-5-haiku"}
-{"prompt": "기후 변화와 미적분를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 35, "output_tokens": 1190, "latency_sec": 5.475, "ai_difficulty": 2.47, "chars_per_token": 3.366, "model_id": "gemini-1.5-flash"}
-{"prompt": "SNS 감성 분석의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 35, "output_tokens": 1298, "latency_sec": 5.873, "ai_difficulty": 2.96, "chars_per_token": 3.04, "model_id": "claude-3-5-haiku"}
-{"prompt": "기후 변화와 양자역학를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 37, "output_tokens": 1179, "latency_sec": 5.319, "ai_difficulty": 2.43, "chars_per_token": 3.304, "model_id": "claude-3-5-haiku"}
-{"prompt": "파이썬으로 DNA 복제 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘 파이썬으로 DNA 복제 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 77, "output_tokens": 2546, "latency_sec": 11.747, "ai_difficulty": 4.49, "chars_per_token": 3.269, "model_id": "claude-3-5-haiku"}
-{"prompt": "첨부한 논문을 분석하고 비판해줘 첨부한 논문을 분석하고 비판해줘", "input_tokens": 42, "output_tokens": 1478, "latency_sec": 7.405, "ai_difficulty": 2.64, "chars_per_token": 3.021, "model_id": "gpt-4o"}
-{"prompt": "JSON 형식으로 블록체인 데이터 스키마를 설계해줘", "input_tokens": 24, "output_tokens": 565, "latency_sec": 2.898, "ai_difficulty": 2.04, "chars_per_token": 3.21, "model_id": "claude-3-5-haiku"}
-{"prompt": "미적분를 3문장으로 요약해줘", "input_tokens": 15, "output_tokens": 340, "latency_sec": 2.213, "ai_difficulty": 1.9, "chars_per_token": 3.339, "model_id": "gpt-4o-mini"}
-{"prompt": "기후 변화와 블록체인를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 36, "output_tokens": 1278, "latency_sec": 5.742, "ai_difficulty": 2.98, "chars_per_token": 3.309, "model_id": "gpt-4o"}
-{"prompt": "블록체인에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 23, "output_tokens": 360, "latency_sec": 2.224, "ai_difficulty": 1.93, "chars_per_token": 2.693, "model_id": "gpt-4o-mini"}
-{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 1188, "latency_sec": 6.042, "ai_difficulty": 2.26, "chars_per_token": 3.168, "model_id": "claude-3-5-haiku"}
-{"prompt": "기후 변화의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 31, "output_tokens": 876, "latency_sec": 4.272, "ai_difficulty": 1.82, "chars_per_token": 3.276, "model_id": "gemini-1.5-flash"}
-{"prompt": "SNS 감성 분석를 3문장으로 요약해줘", "input_tokens": 21, "output_tokens": 804, "latency_sec": 3.875, "ai_difficulty": 2.1, "chars_per_token": 3.413, "model_id": "gemini-1.5-flash"}
-{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 1118, "latency_sec": 5.667, "ai_difficulty": 2.63, "chars_per_token": 3.427, "model_id": "gpt-4o-mini"}
-{"prompt": "DNA 복제의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 30, "output_tokens": 830, "latency_sec": 4.114, "ai_difficulty": 2.12, "chars_per_token": 3.034, "model_id": "gpt-4o"}
-{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 1151, "latency_sec": 5.731, "ai_difficulty": 2.09, "chars_per_token": 3.198, "model_id": "gpt-4o-mini"}
-{"prompt": "일반상대성이론에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 27, "output_tokens": 488, "latency_sec": 2.861, "ai_difficulty": 1.36, "chars_per_token": 2.862, "model_id": "gemini-1.5-flash"}
-{"prompt": "기후 변화의 기본 개념을 설명해줘", "input_tokens": 18, "output_tokens": 575, "latency_sec": 3.162, "ai_difficulty": 1.51, "chars_per_token": 3.465, "model_id": "gemini-1.5-flash"}
-{"prompt": "파이썬으로 머신러닝 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 42, "output_tokens": 2178, "latency_sec": 10.095, "ai_difficulty": 4.12, "chars_per_token": 3.289, "model_id": "gemini-1.5-flash"}
-{"prompt": "JSON 형식으로 SNS 감성 분석 데이터 스키마를 설계해줘", "input_tokens": 27, "output_tokens": 996, "latency_sec": 4.728, "ai_difficulty": 2.75, "chars_per_token": 3.255, "model_id": "claude-3-5-haiku"}
-{"prompt": "블록체인의 기본 개념을 설명해줘", "input_tokens": 18, "output_tokens": 641, "latency_sec": 3.438, "ai_difficulty": 1.68, "chars_per_token": 3.16, "model_id": "gpt-4o"}
-{"prompt": "블록체인를 3문장으로 요약해줘", "input_tokens": 17, "output_tokens": 448, "latency_sec": 2.672, "ai_difficulty": 1.74, "chars_per_token": 2.965, "model_id": "gpt-4o-mini"}
-{"prompt": "미적분의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 29, "output_tokens": 820, "latency_sec": 4.462, "ai_difficulty": 1.86, "chars_per_token": 3.197, "model_id": "gpt-4o-mini"}
-{"prompt": "일반상대성이론에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 27, "output_tokens": 492, "latency_sec": 2.465, "ai_difficulty": 1.87, "chars_per_token": 3.27, "model_id": "gemini-1.5-flash"}
-{"prompt": "양자역학의 기본 개념을 설명해줘", "input_tokens": 20, "output_tokens": 618, "latency_sec": 3.009, "ai_difficulty": 1.57, "chars_per_token": 3.077, "model_id": "gpt-4o-mini"}
-{"prompt": "머신러닝를 3문장으로 요약해줘 머신러닝를 3문장으로 요약해줘", "input_tokens": 38, "output_tokens": 699, "latency_sec": 3.71, "ai_difficulty": 1.73, "chars_per_token": 3.193, "model_id": "gemini-1.5-flash"}
-{"prompt": "머신러닝의 기본 개념을 설명해줘", "input_tokens": 20, "output_tokens": 630, "latency_sec": 3.221, "ai_difficulty": 1.48, "chars_per_token": 3.217, "model_id": "gpt-4o-mini"}
-{"prompt": "양자역학에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 25, "output_tokens": 387, "latency_sec": 2.288, "ai_difficulty": 1.8, "chars_per_token": 3.044, "model_id": "gpt-4o-mini"}
-{"prompt": "양자역학에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 25, "output_tokens": 433, "latency_sec": 2.373, "ai_difficulty": 1.36, "chars_per_token": 2.933, "model_id": "gpt-4o"}
-{"prompt": "DNA 복제의 기본 개념을 설명해줘", "input_tokens": 17, "output_tokens": 528, "latency_sec": 2.425, "ai_difficulty": 1.44, "chars_per_token": 3.118, "model_id": "gpt-4o"}
-{"prompt": "블록체인와 미적분를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 35, "output_tokens": 1234, "latency_sec": 5.663, "ai_difficulty": 3.0, "chars_per_token": 3.331, "model_id": "gemini-1.5-flash"}
-{"prompt": "JSON 형식으로 SNS 감성 분석 데이터 스키마를 설계해줘", "input_tokens": 27, "output_tokens": 1031, "latency_sec": 4.955, "ai_difficulty": 2.75, "chars_per_token": 2.766, "model_id": "claude-3-5-haiku"}
-{"prompt": "양자역학를 3문장으로 요약해줘", "input_tokens": 19, "output_tokens": 353, "latency_sec": 2.207, "ai_difficulty": 1.77, "chars_per_token": 3.213, "model_id": "gpt-4o"}
-{"prompt": "JSON 형식으로 블록체인 데이터 스키마를 설계해줘", "input_tokens": 24, "output_tokens": 510, "latency_sec": 2.707, "ai_difficulty": 1.83, "chars_per_token": 3.083, "model_id": "gpt-4o"}
-{"prompt": "DNA 복제를 3문장으로 요약해줘 DNA 복제를 3문장으로 요약해줘", "input_tokens": 32, "output_tokens": 636, "latency_sec": 3.135, "ai_difficulty": 1.55, "chars_per_token": 2.981, "model_id": "gemini-1.5-flash"}
-{"prompt": "블록체인에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 23, "output_tokens": 476, "latency_sec": 2.495, "ai_difficulty": 1.37, "chars_per_token": 3.142, "model_id": "gpt-4o-mini"}
-{"prompt": "기후 변화와 DNA 복제를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 34, "output_tokens": 1201, "latency_sec": 5.415, "ai_difficulty": 2.92, "chars_per_token": 3.198, "model_id": "gemini-1.5-flash"}
-{"prompt": "일반상대성이론의 기본 개념을 설명해줘", "input_tokens": 22, "output_tokens": 593, "latency_sec": 2.96, "ai_difficulty": 1.67, "chars_per_token": 3.268, "model_id": "gpt-4o"}
-{"prompt": "JSON 형식으로 DNA 복제 데이터 스키마를 설계해줘", "input_tokens": 22, "output_tokens": 521, "latency_sec": 2.701, "ai_difficulty": 1.59, "chars_per_token": 3.183, "model_id": "gpt-4o"}
-{"prompt": "미적분와 일반상대성이론를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 37, "output_tokens": 1187, "latency_sec": 5.574, "ai_difficulty": 2.56, "chars_per_token": 3.371, "model_id": "gemini-1.5-flash"}
-{"prompt": "파이썬으로 SNS 감성 분석 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 44, "output_tokens": 2207, "latency_sec": 10.572, "ai_difficulty": 4.19, "chars_per_token": 3.245, "model_id": "gpt-4o-mini"}
-{"prompt": "DNA 복제에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 22, "output_tokens": 414, "latency_sec": 2.479, "ai_difficulty": 1.79, "chars_per_token": 3.17, "model_id": "gpt-4o"}
-{"prompt": "머신러닝에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 25, "output_tokens": 451, "latency_sec": 2.398, "ai_difficulty": 1.46, "chars_per_token": 3.062, "model_id": "claude-3-5-haiku"}
-{"prompt": "JSON 형식으로 일반상대성이론 데이터 스키마를 설계해줘 JSON 형식으로 일반상대성이론 데이터 스키마를 설계해줘", "input_tokens": 54, "output_tokens": 918, "latency_sec": 4.514, "ai_difficulty": 1.94, "chars_per_token": 3.179, "model_id": "gemini-1.5-flash"}
-{"prompt": "일반상대성이론와 DNA 복제를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 38, "output_tokens": 1178, "latency_sec": 5.482, "ai_difficulty": 2.35, "chars_per_token": 3.433, "model_id": "gpt-4o"}
-{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 1106, "latency_sec": 5.71, "ai_difficulty": 2.66, "chars_per_token": 3.557, "model_id": "gpt-4o"}
-{"prompt": "SNS 감성 분석에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 27, "output_tokens": 844, "latency_sec": 3.934, "ai_difficulty": 2.59, "chars_per_token": 3.078, "model_id": "gpt-4o-mini"}
-{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 1071, "latency_sec": 5.475, "ai_difficulty": 2.47, "chars_per_token": 3.267, "model_id": "claude-3-5-haiku"}
-{"prompt": "파이썬으로 기후 변화 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 40, "output_tokens": 2121, "latency_sec": 10.095, "ai_difficulty": 4.22, "chars_per_token": 3.022, "model_id": "gemini-1.5-flash"}
-{"prompt": "블록체인를 3문장으로 요약해줘", "input_tokens": 17, "output_tokens": 397, "latency_sec": 2.418, "ai_difficulty": 1.39, "chars_per_token": 3.28, "model_id": "gpt-4o"}
-{"prompt": "DNA 복제에 대해 핵심만 bullet 5개로 정리해줘 DNA 복제에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 44, "output_tokens": 715, "latency_sec": 3.7, "ai_difficulty": 1.75, "chars_per_token": 3.12, "model_id": "claude-3-5-haiku"}
-{"prompt": "JSON 형식으로 머신러닝 데이터 스키마를 설계해줘 JSON 형식으로 머신러닝 데이터 스키마를 설계해줘", "input_tokens": 50, "output_tokens": 927, "latency_sec": 4.551, "ai_difficulty": 1.99, "chars_per_token": 3.058, "model_id": "gpt-4o"}
-{"prompt": "DNA 복제에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 22, "output_tokens": 374, "latency_sec": 2.198, "ai_difficulty": 1.45, "chars_per_token": 2.974, "model_id": "gpt-4o-mini"}
-{"prompt": "기후 변화와 블록체인를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 36, "output_tokens": 1223, "latency_sec": 5.729, "ai_difficulty": 2.78, "chars_per_token": 3.28, "model_id": "gemini-1.5-flash"}
-{"prompt": "미적분를 3문장으로 요약해줘", "input_tokens": 15, "output_tokens": 404, "latency_sec": 2.153, "ai_difficulty": 1.57, "chars_per_token": 3.097, "model_id": "gemini-1.5-flash"}
-{"prompt": "머신러닝의 기본 개념을 설명해줘", "input_tokens": 20, "output_tokens": 635, "latency_sec": 3.319, "ai_difficulty": 1.61, "chars_per_token": 3.138, "model_id": "gpt-4o-mini"}
-{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 1191, "latency_sec": 6.048, "ai_difficulty": 2.34, "chars_per_token": 3.321, "model_id": "gemini-1.5-flash"}
-{"prompt": "미적분의 기본 개념을 설명해줘", "input_tokens": 16, "output_tokens": 577, "latency_sec": 2.837, "ai_difficulty": 1.81, "chars_per_token": 3.505, "model_id": "gpt-4o"}
-{"prompt": "DNA 복제에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 22, "output_tokens": 365, "latency_sec": 1.967, "ai_difficulty": 1.42, "chars_per_token": 2.874, "model_id": "gemini-1.5-flash"}
-{"prompt": "블록체인를 3문장으로 요약해줘", "input_tokens": 17, "output_tokens": 323, "latency_sec": 1.62, "ai_difficulty": 1.26, "chars_per_token": 3.116, "model_id": "gpt-4o-mini"}
-{"prompt": "JSON 형식으로 SNS 감성 분석 데이터 스키마를 설계해줘", "input_tokens": 27, "output_tokens": 996, "latency_sec": 4.638, "ai_difficulty": 2.48, "chars_per_token": 2.909, "model_id": "gemini-1.5-flash"}
-{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 1132, "latency_sec": 5.735, "ai_difficulty": 2.22, "chars_per_token": 3.315, "model_id": "gemini-1.5-flash"}
-{"prompt": "파이썬으로 기후 변화 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 40, "output_tokens": 2143, "latency_sec": 10.218, "ai_difficulty": 4.09, "chars_per_token": 3.146, "model_id": "claude-3-5-haiku"}
-{"prompt": "JSON 형식으로 기후 변화 데이터 스키마를 설계해줘", "input_tokens": 23, "output_tokens": 524, "latency_sec": 2.842, "ai_difficulty": 1.54, "chars_per_token": 3.06, "model_id": "claude-3-5-haiku"}
-{"prompt": "JSON 형식으로 머신러닝 데이터 스키마를 설계해줘", "input_tokens": 25, "output_tokens": 605, "latency_sec": 3.518, "ai_difficulty": 1.8, "chars_per_token": 3.261, "model_id": "gpt-4o"}
-{"prompt": "JSON 형식으로 DNA 복제 데이터 스키마를 설계해줘", "input_tokens": 22, "output_tokens": 630, "latency_sec": 3.112, "ai_difficulty": 1.81, "chars_per_token": 3.129, "model_id": "gemini-1.5-flash"}
-{"prompt": "DNA 복제의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 30, "output_tokens": 804, "latency_sec": 4.147, "ai_difficulty": 1.78, "chars_per_token": 3.224, "model_id": "claude-3-5-haiku"}
-{"prompt": "JSON 형식으로 머신러닝 데이터 스키마를 설계해줘", "input_tokens": 25, "output_tokens": 581, "latency_sec": 2.947, "ai_difficulty": 1.65, "chars_per_token": 3.01, "model_id": "gpt-4o"}
-{"prompt": "머신러닝의 기본 개념을 설명해줘 머신러닝의 기본 개념을 설명해줘", "input_tokens": 40, "output_tokens": 885, "latency_sec": 4.388, "ai_difficulty": 1.75, "chars_per_token": 3.166, "model_id": "gpt-4o"}
-{"prompt": "블록체인의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 31, "output_tokens": 818, "latency_sec": 4.092, "ai_difficulty": 2.23, "chars_per_token": 3.273, "model_id": "gpt-4o"}
-{"prompt": "일반상대성이론의 기본 개념을 설명해줘", "input_tokens": 22, "output_tokens": 657, "latency_sec": 3.629, "ai_difficulty": 1.82, "chars_per_token": 3.277, "model_id": "gemini-1.5-flash"}
-{"prompt": "첨부한 논문을 분석하고 비판해줘 첨부한 논문을 분석하고 비판해줘", "input_tokens": 42, "output_tokens": 1443, "latency_sec": 7.042, "ai_difficulty": 2.78, "chars_per_token": 3.227, "model_id": "gemini-1.5-flash"}
-{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 1158, "latency_sec": 5.99, "ai_difficulty": 2.26, "chars_per_token": 3.288, "model_id": "gpt-4o"}
-{"prompt": "DNA 복제의 기본 개념을 설명해줘", "input_tokens": 17, "output_tokens": 574, "latency_sec": 2.903, "ai_difficulty": 1.83, "chars_per_token": 2.854, "model_id": "gemini-1.5-flash"}
-{"prompt": "양자역학에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 25, "output_tokens": 452, "latency_sec": 2.584, "ai_difficulty": 1.58, "chars_per_token": 3.159, "model_id": "claude-3-5-haiku"}
-{"prompt": "머신러닝의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 33, "output_tokens": 872, "latency_sec": 4.152, "ai_difficulty": 1.92, "chars_per_token": 3.157, "model_id": "claude-3-5-haiku"}
-{"prompt": "파이썬으로 미적분 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 40, "output_tokens": 2175, "latency_sec": 10.593, "ai_difficulty": 4.37, "chars_per_token": 2.925, "model_id": "claude-3-5-haiku"}
-{"prompt": "SNS 감성 분석와 DNA 복제를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 38, "output_tokens": 1654, "latency_sec": 7.395, "ai_difficulty": 3.57, "chars_per_token": 3.289, "model_id": "claude-3-5-haiku"}
-{"prompt": "블록체인의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 31, "output_tokens": 803, "latency_sec": 3.729, "ai_difficulty": 1.97, "chars_per_token": 3.001, "model_id": "claude-3-5-haiku"}
-{"prompt": "양자역학와 미적분를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 37, "output_tokens": 1242, "latency_sec": 5.61, "ai_difficulty": 2.45, "chars_per_token": 3.219, "model_id": "gemini-1.5-flash"}
-{"prompt": "머신러닝와 블록체인를 비교해줘. 차이점을 자세히 설명해줘 머신러닝와 블록체인를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 76, "output_tokens": 1599, "latency_sec": 7.078, "ai_difficulty": 2.73, "chars_per_token": 3.287, "model_id": "gemini-1.5-flash"}
-{"prompt": "블록체인의 기본 개념을 설명해줘", "input_tokens": 18, "output_tokens": 520, "latency_sec": 2.948, "ai_difficulty": 1.57, "chars_per_token": 3.062, "model_id": "gpt-4o-mini"}
-{"prompt": "DNA 복제의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 30, "output_tokens": 897, "latency_sec": 4.406, "ai_difficulty": 2.13, "chars_per_token": 3.076, "model_id": "claude-3-5-haiku"}
-{"prompt": "일반상대성이론의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 35, "output_tokens": 894, "latency_sec": 4.173, "ai_difficulty": 2.12, "chars_per_token": 3.127, "model_id": "gpt-4o-mini"}
-{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 1092, "latency_sec": 5.625, "ai_difficulty": 2.39, "chars_per_token": 3.153, "model_id": "gpt-4o-mini"}
-{"prompt": "SNS 감성 분석의 기본 개념을 설명해줘", "input_tokens": 22, "output_tokens": 981, "latency_sec": 4.573, "ai_difficulty": 2.49, "chars_per_token": 3.008, "model_id": "claude-3-5-haiku"}
-{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 1137, "latency_sec": 5.775, "ai_difficulty": 2.49, "chars_per_token": 3.113, "model_id": "gpt-4o-mini"}
-{"prompt": "파이썬으로 머신러닝 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘 파이썬으로 머신러닝 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 83, "output_tokens": 2673, "latency_sec": 12.434, "ai_difficulty": 4.41, "chars_per_token": 3.027, "model_id": "gpt-4o-mini"}
-{"prompt": "블록체인의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 31, "output_tokens": 827, "latency_sec": 3.749, "ai_difficulty": 2.31, "chars_per_token": 3.546, "model_id": "gpt-4o"}
-{"prompt": "DNA 복제에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 22, "output_tokens": 459, "latency_sec": 2.709, "ai_difficulty": 1.65, "chars_per_token": 3.098, "model_id": "gpt-4o-mini"}
-{"prompt": "첨부한 논문을 분석하고 비판해줘 첨부한 논문을 분석하고 비판해줘", "input_tokens": 42, "output_tokens": 1428, "latency_sec": 7.191, "ai_difficulty": 2.44, "chars_per_token": 3.364, "model_id": "gemini-1.5-flash"}
-{"prompt": "일반상대성이론의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 35, "output_tokens": 862, "latency_sec": 3.978, "ai_difficulty": 2.05, "chars_per_token": 3.097, "model_id": "gpt-4o"}
-{"prompt": "JSON 형식으로 미적분 데이터 스키마를 설계해줘", "input_tokens": 23, "output_tokens": 552, "latency_sec": 2.88, "ai_difficulty": 1.84, "chars_per_token": 3.234, "model_id": "gpt-4o-mini"}
-{"prompt": "JSON 형식으로 DNA 복제 데이터 스키마를 설계해줘", "input_tokens": 22, "output_tokens": 571, "latency_sec": 2.941, "ai_difficulty": 1.62, "chars_per_token": 3.196, "model_id": "gpt-4o-mini"}
-{"prompt": "머신러닝와 블록체인를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 38, "output_tokens": 1260, "latency_sec": 5.67, "ai_difficulty": 2.7, "chars_per_token": 3.189, "model_id": "gpt-4o"}
-{"prompt": "블록체인와 머신러닝를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 37, "output_tokens": 1213, "latency_sec": 5.408, "ai_difficulty": 2.58, "chars_per_token": 3.377, "model_id": "claude-3-5-haiku"}
-{"prompt": "블록체인의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 31, "output_tokens": 773, "latency_sec": 4.032, "ai_difficulty": 1.56, "chars_per_token": 3.237, "model_id": "gemini-1.5-flash"}
-{"prompt": "머신러닝에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 25, "output_tokens": 520, "latency_sec": 2.865, "ai_difficulty": 1.65, "chars_per_token": 3.03, "model_id": "gemini-1.5-flash"}
-{"prompt": "일반상대성이론를 3문장으로 요약해줘", "input_tokens": 21, "output_tokens": 356, "latency_sec": 2.319, "ai_difficulty": 1.32, "chars_per_token": 3.275, "model_id": "claude-3-5-haiku"}
-{"prompt": "블록체인를 3문장으로 요약해줘", "input_tokens": 17, "output_tokens": 361, "latency_sec": 2.21, "ai_difficulty": 1.45, "chars_per_token": 3.222, "model_id": "gpt-4o-mini"}
-{"prompt": "양자역학의 기본 개념을 설명해줘", "input_tokens": 20, "output_tokens": 527, "latency_sec": 2.959, "ai_difficulty": 1.64, "chars_per_token": 3.492, "model_id": "gpt-4o-mini"}
-{"prompt": "파이썬으로 블록체인 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘 파이썬으로 블록체인 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 81, "output_tokens": 2545, "latency_sec": 11.614, "ai_difficulty": 4.66, "chars_per_token": 2.958, "model_id": "gpt-4o-mini"}
-{"prompt": "기후 변화의 기본 개념을 설명해줘 기후 변화의 기본 개념을 설명해줘", "input_tokens": 36, "output_tokens": 863, "latency_sec": 3.969, "ai_difficulty": 1.71, "chars_per_token": 3.378, "model_id": "gemini-1.5-flash"}
-{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 1118, "latency_sec": 5.694, "ai_difficulty": 2.19, "chars_per_token": 3.47, "model_id": "gpt-4o-mini"}
-{"prompt": "기후 변화에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 23, "output_tokens": 456, "latency_sec": 2.517, "ai_difficulty": 1.47, "chars_per_token": 2.775, "model_id": "gpt-4o-mini"}
-{"prompt": "기후 변화와 블록체인를 비교해줘. 차이점을 자세히 설명해줘 기후 변화와 블록체인를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 72, "output_tokens": 1666, "latency_sec": 7.369, "ai_difficulty": 2.71, "chars_per_token": 3.216, "model_id": "claude-3-5-haiku"}
-{"prompt": "미적분와 머신러닝를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 35, "output_tokens": 1265, "latency_sec": 5.529, "ai_difficulty": 2.49, "chars_per_token": 3.247, "model_id": "gpt-4o-mini"}
-{"prompt": "미적분를 3문장으로 요약해줘", "input_tokens": 15, "output_tokens": 316, "latency_sec": 2.316, "ai_difficulty": 1.26, "chars_per_token": 3.11, "model_id": "gemini-1.5-flash"}
-{"prompt": "SNS 감성 분석와 일반상대성이론를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 43, "output_tokens": 1618, "latency_sec": 7.053, "ai_difficulty": 3.32, "chars_per_token": 3.007, "model_id": "gemini-1.5-flash"}
-{"prompt": "첨부한 논문을 분석하고 비판해줘 첨부한 논문을 분석하고 비판해줘", "input_tokens": 42, "output_tokens": 1390, "latency_sec": 6.97, "ai_difficulty": 2.44, "chars_per_token": 3.456, "model_id": "gemini-1.5-flash"}
-{"prompt": "미적분에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 21, "output_tokens": 385, "latency_sec": 2.273, "ai_difficulty": 1.43, "chars_per_token": 2.997, "model_id": "gpt-4o"}
-{"prompt": "양자역학의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 33, "output_tokens": 831, "latency_sec": 3.964, "ai_difficulty": 2.11, "chars_per_token": 3.374, "model_id": "gpt-4o"}
-{"prompt": "DNA 복제의 역사, 원리, 응용을 모두 자세히 설명해줘 DNA 복제의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 60, "output_tokens": 1243, "latency_sec": 5.615, "ai_difficulty": 2.21, "chars_per_token": 3.013, "model_id": "gpt-4o-mini"}
-{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 1121, "latency_sec": 5.779, "ai_difficulty": 2.62, "chars_per_token": 3.361, "model_id": "claude-3-5-haiku"}
-{"prompt": "미적분의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 29, "output_tokens": 821, "latency_sec": 3.747, "ai_difficulty": 1.31, "chars_per_token": 2.999, "model_id": "gpt-4o"}
-{"prompt": "첨부한 논문을 분석하고 비판해줘 첨부한 논문을 분석하고 비판해줘", "input_tokens": 42, "output_tokens": 1446, "latency_sec": 7.25, "ai_difficulty": 2.82, "chars_per_token": 3.302, "model_id": "gemini-1.5-flash"}
-{"prompt": "블록체인를 3문장으로 요약해줘", "input_tokens": 17, "output_tokens": 434, "latency_sec": 2.354, "ai_difficulty": 1.29, "chars_per_token": 3.255, "model_id": "gemini-1.5-flash"}
-{"prompt": "일반상대성이론와 SNS 감성 분석를 비교해줘. 차이점을 자세히 설명해줘 일반상대성이론와 SNS 감성 분석를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 86, "output_tokens": 2103, "latency_sec": 9.288, "ai_difficulty": 3.57, "chars_per_token": 3.372, "model_id": "gemini-1.5-flash"}
-{"prompt": "기후 변화에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 23, "output_tokens": 378, "latency_sec": 2.072, "ai_difficulty": 1.51, "chars_per_token": 3.054, "model_id": "gemini-1.5-flash"}
-{"prompt": "SNS 감성 분석에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 27, "output_tokens": 885, "latency_sec": 4.109, "ai_difficulty": 2.4, "chars_per_token": 3.246, "model_id": "claude-3-5-haiku"}
-{"prompt": "머신러닝와 일반상대성이론를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 41, "output_tokens": 1162, "latency_sec": 5.233, "ai_difficulty": 2.31, "chars_per_token": 3.315, "model_id": "gemini-1.5-flash"}
-{"prompt": "양자역학를 3문장으로 요약해줘", "input_tokens": 19, "output_tokens": 410, "latency_sec": 2.438, "ai_difficulty": 1.59, "chars_per_token": 3.337, "model_id": "gemini-1.5-flash"}
-{"prompt": "양자역학의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 33, "output_tokens": 794, "latency_sec": 3.896, "ai_difficulty": 1.48, "chars_per_token": 3.165, "model_id": "gemini-1.5-flash"}
-{"prompt": "DNA 복제의 기본 개념을 설명해줘 DNA 복제의 기본 개념을 설명해줘", "input_tokens": 34, "output_tokens": 866, "latency_sec": 4.386, "ai_difficulty": 1.88, "chars_per_token": 3.271, "model_id": "gemini-1.5-flash"}
-{"prompt": "기후 변화에 대해 핵심만 bullet 5개로 정리해줘 기후 변화에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 46, "output_tokens": 759, "latency_sec": 3.915, "ai_difficulty": 1.6, "chars_per_token": 3.011, "model_id": "gpt-4o"}
-{"prompt": "JSON 형식으로 DNA 복제 데이터 스키마를 설계해줘", "input_tokens": 22, "output_tokens": 539, "latency_sec": 2.648, "ai_difficulty": 2.23, "chars_per_token": 3.478, "model_id": "gemini-1.5-flash"}
-{"prompt": "SNS 감성 분석와 기후 변화를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 39, "output_tokens": 1721, "latency_sec": 7.729, "ai_difficulty": 3.37, "chars_per_token": 3.003, "model_id": "claude-3-5-haiku"}
-{"prompt": "JSON 형식으로 머신러닝 데이터 스키마를 설계해줘", "input_tokens": 25, "output_tokens": 641, "latency_sec": 3.402, "ai_difficulty": 1.78, "chars_per_token": 3.159, "model_id": "gpt-4o-mini"}
-{"prompt": "미적분와 DNA 복제를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 32, "output_tokens": 1177, "latency_sec": 5.327, "ai_difficulty": 2.67, "chars_per_token": 3.139, "model_id": "gpt-4o"}
-{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 1144, "latency_sec": 6.028, "ai_difficulty": 2.52, "chars_per_token": 3.455, "model_id": "gemini-1.5-flash"}
-{"prompt": "미적분의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 29, "output_tokens": 805, "latency_sec": 3.926, "ai_difficulty": 1.93, "chars_per_token": 3.29, "model_id": "gpt-4o-mini"}
-{"prompt": "일반상대성이론와 DNA 복제를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 38, "output_tokens": 1205, "latency_sec": 5.551, "ai_difficulty": 2.74, "chars_per_token": 3.038, "model_id": "claude-3-5-haiku"}
-{"prompt": "기후 변화의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 31, "output_tokens": 854, "latency_sec": 3.944, "ai_difficulty": 2.03, "chars_per_token": 2.944, "model_id": "claude-3-5-haiku"}
-{"prompt": "일반상대성이론와 DNA 복제를 비교해줘. 차이점을 자세히 설명해줘 일반상대성이론와 DNA 복제를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 76, "output_tokens": 1667, "latency_sec": 7.458, "ai_difficulty": 2.88, "chars_per_token": 3.002, "model_id": "gemini-1.5-flash"}
-{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 1053, "latency_sec": 5.434, "ai_difficulty": 2.52, "chars_per_token": 3.22, "model_id": "gpt-4o"}
-{"prompt": "JSON 형식으로 SNS 감성 분석 데이터 스키마를 설계해줘", "input_tokens": 27, "output_tokens": 1047, "latency_sec": 4.713, "ai_difficulty": 3.0, "chars_per_token": 2.784, "model_id": "gemini-1.5-flash"}
-{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 1093, "latency_sec": 5.666, "ai_difficulty": 2.33, "chars_per_token": 3.116, "model_id": "gemini-1.5-flash"}
-{"prompt": "JSON 형식으로 일반상대성이론 데이터 스키마를 설계해줘", "input_tokens": 27, "output_tokens": 615, "latency_sec": 3.058, "ai_difficulty": 2.01, "chars_per_token": 3.19, "model_id": "claude-3-5-haiku"}
-{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 1134, "latency_sec": 6.023, "ai_difficulty": 2.66, "chars_per_token": 3.248, "model_id": "gpt-4o-mini"}
-{"prompt": "JSON 형식으로 머신러닝 데이터 스키마를 설계해줘 JSON 형식으로 머신러닝 데이터 스키마를 설계해줘", "input_tokens": 50, "output_tokens": 969, "latency_sec": 4.357, "ai_difficulty": 1.87, "chars_per_token": 3.68, "model_id": "gemini-1.5-flash"}
-{"prompt": "DNA 복제를 3문장으로 요약해줘", "input_tokens": 16, "output_tokens": 437, "latency_sec": 2.438, "ai_difficulty": 1.59, "chars_per_token": 3.362, "model_id": "claude-3-5-haiku"}
-{"prompt": "일반상대성이론의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 35, "output_tokens": 878, "latency_sec": 4.029, "ai_difficulty": 1.69, "chars_per_token": 3.159, "model_id": "gpt-4o"}
-{"prompt": "SNS 감성 분석에 대해 핵심만 bullet 5개로 정리해줘 SNS 감성 분석에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 54, "output_tokens": 1241, "latency_sec": 5.51, "ai_difficulty": 2.89, "chars_per_token": 3.026, "model_id": "gpt-4o"}
-{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 1172, "latency_sec": 5.764, "ai_difficulty": 2.31, "chars_per_token": 3.103, "model_id": "claude-3-5-haiku"}
-{"prompt": "기후 변화의 역사, 원리, 응용을 모두 자세히 설명해줘 기후 변화의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 62, "output_tokens": 1233, "latency_sec": 5.385, "ai_difficulty": 1.95, "chars_per_token": 3.294, "model_id": "claude-3-5-haiku"}
-{"prompt": "JSON 형식으로 블록체인 데이터 스키마를 설계해줘", "input_tokens": 24, "output_tokens": 634, "latency_sec": 3.023, "ai_difficulty": 2.29, "chars_per_token": 3.365, "model_id": "claude-3-5-haiku"}
-{"prompt": "기후 변화와 머신러닝를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 37, "output_tokens": 1243, "latency_sec": 5.516, "ai_difficulty": 2.5, "chars_per_token": 3.335, "model_id": "gpt-4o"}
-{"prompt": "JSON 형식으로 DNA 복제 데이터 스키마를 설계해줘 JSON 형식으로 DNA 복제 데이터 스키마를 설계해줘", "input_tokens": 44, "output_tokens": 839, "latency_sec": 3.853, "ai_difficulty": 2.5, "chars_per_token": 3.081, "model_id": "gpt-4o"}
-{"prompt": "JSON 형식으로 블록체인 데이터 스키마를 설계해줘", "input_tokens": 24, "output_tokens": 463, "latency_sec": 2.769, "ai_difficulty": 2.19, "chars_per_token": 2.976, "model_id": "claude-3-5-haiku"}
-{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 1140, "latency_sec": 6.005, "ai_difficulty": 2.51, "chars_per_token": 3.208, "model_id": "gemini-1.5-flash"}
-{"prompt": "머신러닝를 3문장으로 요약해줘", "input_tokens": 19, "output_tokens": 388, "latency_sec": 2.245, "ai_difficulty": 1.48, "chars_per_token": 3.262, "model_id": "gpt-4o"}
-{"prompt": "JSON 형식으로 미적분 데이터 스키마를 설계해줘", "input_tokens": 23, "output_tokens": 614, "latency_sec": 3.144, "ai_difficulty": 1.88, "chars_per_token": 3.176, "model_id": "gemini-1.5-flash"}
-{"prompt": "양자역학와 DNA 복제를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 36, "output_tokens": 1203, "latency_sec": 5.652, "ai_difficulty": 2.72, "chars_per_token": 2.876, "model_id": "gpt-4o"}
-{"prompt": "미적분와 일반상대성이론를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 37, "output_tokens": 1217, "latency_sec": 5.36, "ai_difficulty": 2.69, "chars_per_token": 3.38, "model_id": "gemini-1.5-flash"}
-{"prompt": "파이썬으로 양자역학 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 42, "output_tokens": 2126, "latency_sec": 10.125, "ai_difficulty": 4.19, "chars_per_token": 3.047, "model_id": "gpt-4o"}
-{"prompt": "파이썬으로 SNS 감성 분석 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 44, "output_tokens": 2145, "latency_sec": 10.138, "ai_difficulty": 3.94, "chars_per_token": 3.384, "model_id": "gpt-4o-mini"}
-{"prompt": "머신러닝를 3문장으로 요약해줘", "input_tokens": 19, "output_tokens": 469, "latency_sec": 2.684, "ai_difficulty": 1.81, "chars_per_token": 3.201, "model_id": "gpt-4o-mini"}
-{"prompt": "파이썬으로 블록체인 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 41, "output_tokens": 2268, "latency_sec": 10.71, "ai_difficulty": 4.11, "chars_per_token": 3.045, "model_id": "gemini-1.5-flash"}
-{"prompt": "일반상대성이론에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 27, "output_tokens": 463, "latency_sec": 2.525, "ai_difficulty": 1.81, "chars_per_token": 3.138, "model_id": "gpt-4o-mini"}
-{"prompt": "기후 변화의 기본 개념을 설명해줘", "input_tokens": 18, "output_tokens": 531, "latency_sec": 2.823, "ai_difficulty": 1.56, "chars_per_token": 3.163, "model_id": "gpt-4o"}
-{"prompt": "양자역학를 3문장으로 요약해줘 양자역학를 3문장으로 요약해줘", "input_tokens": 38, "output_tokens": 790, "latency_sec": 3.667, "ai_difficulty": 1.88, "chars_per_token": 3.341, "model_id": "gpt-4o-mini"}
-{"prompt": "기후 변화를 3문장으로 요약해줘 기후 변화를 3문장으로 요약해줘", "input_tokens": 34, "output_tokens": 701, "latency_sec": 3.587, "ai_difficulty": 1.48, "chars_per_token": 3.254, "model_id": "claude-3-5-haiku"}
-{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 1133, "latency_sec": 5.746, "ai_difficulty": 2.64, "chars_per_token": 3.206, "model_id": "claude-3-5-haiku"}
-{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 1185, "latency_sec": 5.866, "ai_difficulty": 2.73, "chars_per_token": 3.476, "model_id": "claude-3-5-haiku"}
-{"prompt": "SNS 감성 분석의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 35, "output_tokens": 1329, "latency_sec": 5.983, "ai_difficulty": 2.51, "chars_per_token": 3.098, "model_id": "gpt-4o-mini"}
-{"prompt": "JSON 형식으로 일반상대성이론 데이터 스키마를 설계해줘", "input_tokens": 27, "output_tokens": 619, "latency_sec": 2.861, "ai_difficulty": 1.82, "chars_per_token": 3.102, "model_id": "gpt-4o-mini"}
-{"prompt": "미적분의 기본 개념을 설명해줘 미적분의 기본 개념을 설명해줘", "input_tokens": 34, "output_tokens": 802, "latency_sec": 4.162, "ai_difficulty": 1.96, "chars_per_token": 3.574, "model_id": "gpt-4o-mini"}
-{"prompt": "머신러닝의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 33, "output_tokens": 870, "latency_sec": 4.114, "ai_difficulty": 2.05, "chars_per_token": 3.006, "model_id": "gpt-4o-mini"}
-{"prompt": "일반상대성이론의 기본 개념을 설명해줘", "input_tokens": 22, "output_tokens": 715, "latency_sec": 3.517, "ai_difficulty": 1.82, "chars_per_token": 3.35, "model_id": "claude-3-5-haiku"}
-{"prompt": "DNA 복제를 3문장으로 요약해줘", "input_tokens": 16, "output_tokens": 395, "latency_sec": 2.285, "ai_difficulty": 1.4, "chars_per_token": 3.039, "model_id": "gpt-4o"}
-{"prompt": "JSON 형식으로 DNA 복제 데이터 스키마를 설계해줘", "input_tokens": 22, "output_tokens": 575, "latency_sec": 2.76, "ai_difficulty": 1.48, "chars_per_token": 2.976, "model_id": "gpt-4o"}
-{"prompt": "기후 변화의 기본 개념을 설명해줘", "input_tokens": 18, "output_tokens": 528, "latency_sec": 3.048, "ai_difficulty": 1.93, "chars_per_token": 2.965, "model_id": "gpt-4o-mini"}
-{"prompt": "SNS 감성 분석의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 35, "output_tokens": 1315, "latency_sec": 5.943, "ai_difficulty": 3.27, "chars_per_token": 2.997, "model_id": "gpt-4o"}
-{"prompt": "양자역학를 3문장으로 요약해줘", "input_tokens": 19, "output_tokens": 427, "latency_sec": 2.299, "ai_difficulty": 1.53, "chars_per_token": 3.112, "model_id": "gpt-4o-mini"}
-{"prompt": "일반상대성이론와 기후 변화를 비교해줘. 차이점을 자세히 설명해줘 일반상대성이론와 기후 변화를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 78, "output_tokens": 1649, "latency_sec": 7.23, "ai_difficulty": 3.12, "chars_per_token": 3.206, "model_id": "claude-3-5-haiku"}
-{"prompt": "기후 변화에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 23, "output_tokens": 425, "latency_sec": 2.459, "ai_difficulty": 1.73, "chars_per_token": 3.291, "model_id": "gpt-4o-mini"}
-{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 1132, "latency_sec": 5.898, "ai_difficulty": 2.19, "chars_per_token": 3.459, "model_id": "gemini-1.5-flash"}
-{"prompt": "블록체인를 3문장으로 요약해줘", "input_tokens": 17, "output_tokens": 435, "latency_sec": 2.587, "ai_difficulty": 1.47, "chars_per_token": 3.471, "model_id": "gpt-4o-mini"}
-{"prompt": "파이썬으로 DNA 복제 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘 파이썬으로 DNA 복제 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 77, "output_tokens": 2579, "latency_sec": 12.157, "ai_difficulty": 4.07, "chars_per_token": 3.007, "model_id": "claude-3-5-haiku"}
-{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 1092, "latency_sec": 5.603, "ai_difficulty": 2.49, "chars_per_token": 3.298, "model_id": "gpt-4o"}
-{"prompt": "미적분와 머신러닝를 비교해줘. 차이점을 자세히 설명해줘 미적분와 머신러닝를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 72, "output_tokens": 1658, "latency_sec": 7.202, "ai_difficulty": 2.72, "chars_per_token": 3.072, "model_id": "claude-3-5-haiku"}
-{"prompt": "미적분와 양자역학를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 35, "output_tokens": 1161, "latency_sec": 5.127, "ai_difficulty": 2.87, "chars_per_token": 3.399, "model_id": "claude-3-5-haiku"}
-{"prompt": "미적분와 블록체인를 비교해줘. 차이점을 자세히 설명해줘 미적분와 블록체인를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 70, "output_tokens": 1665, "latency_sec": 7.287, "ai_difficulty": 2.86, "chars_per_token": 3.056, "model_id": "gemini-1.5-flash"}
-{"prompt": "일반상대성이론의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 35, "output_tokens": 873, "latency_sec": 4.304, "ai_difficulty": 1.99, "chars_per_token": 3.173, "model_id": "gpt-4o"}
-{"prompt": "블록체인를 3문장으로 요약해줘", "input_tokens": 17, "output_tokens": 357, "latency_sec": 2.136, "ai_difficulty": 1.42, "chars_per_token": 3.355, "model_id": "gpt-4o"}
-{"prompt": "기후 변화의 기본 개념을 설명해줘", "input_tokens": 18, "output_tokens": 579, "latency_sec": 2.881, "ai_difficulty": 1.42, "chars_per_token": 3.169, "model_id": "claude-3-5-haiku"}
-{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 1212, "latency_sec": 6.198, "ai_difficulty": 2.34, "chars_per_token": 3.526, "model_id": "gemini-1.5-flash"}
-{"prompt": "머신러닝에 대해 핵심만 bullet 5개로 정리해줘 머신러닝에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 50, "output_tokens": 775, "latency_sec": 3.702, "ai_difficulty": 2.08, "chars_per_token": 2.743, "model_id": "gpt-4o-mini"}
-{"prompt": "파이썬으로 기후 변화 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 40, "output_tokens": 2168, "latency_sec": 10.367, "ai_difficulty": 4.01, "chars_per_token": 3.199, "model_id": "claude-3-5-haiku"}
-{"prompt": "DNA 복제의 기본 개념을 설명해줘", "input_tokens": 17, "output_tokens": 617, "latency_sec": 3.581, "ai_difficulty": 1.74, "chars_per_token": 2.987, "model_id": "claude-3-5-haiku"}
-{"prompt": "첨부한 논문을 분석하고 비판해줘 첨부한 논문을 분석하고 비판해줘", "input_tokens": 42, "output_tokens": 1463, "latency_sec": 7.257, "ai_difficulty": 2.61, "chars_per_token": 3.239, "model_id": "gpt-4o"}
-{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 1160, "latency_sec": 5.83, "ai_difficulty": 2.67, "chars_per_token": 3.286, "model_id": "gpt-4o"}
-{"prompt": "DNA 복제와 양자역학를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 36, "output_tokens": 1253, "latency_sec": 5.658, "ai_difficulty": 2.7, "chars_per_token": 3.233, "model_id": "gpt-4o"}
-{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 1188, "latency_sec": 6.403, "ai_difficulty": 2.25, "chars_per_token": 2.935, "model_id": "claude-3-5-haiku"}
-{"prompt": "파이썬으로 일반상대성이론 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 44, "output_tokens": 2168, "latency_sec": 10.299, "ai_difficulty": 3.98, "chars_per_token": 2.732, "model_id": "gemini-1.5-flash"}
-{"prompt": "일반상대성이론의 기본 개념을 설명해줘", "input_tokens": 22, "output_tokens": 644, "latency_sec": 3.255, "ai_difficulty": 1.19, "chars_per_token": 3.139, "model_id": "gpt-4o"}
-{"prompt": "양자역학에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 25, "output_tokens": 419, "latency_sec": 2.569, "ai_difficulty": 2.01, "chars_per_token": 2.993, "model_id": "claude-3-5-haiku"}
-{"prompt": "JSON 형식으로 미적분 데이터 스키마를 설계해줘", "input_tokens": 23, "output_tokens": 559, "latency_sec": 2.805, "ai_difficulty": 1.9, "chars_per_token": 2.9, "model_id": "gpt-4o-mini"}
-{"prompt": "블록체인의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 31, "output_tokens": 860, "latency_sec": 4.024, "ai_difficulty": 1.73, "chars_per_token": 3.309, "model_id": "gpt-4o-mini"}
-{"prompt": "JSON 형식으로 머신러닝 데이터 스키마를 설계해줘", "input_tokens": 25, "output_tokens": 591, "latency_sec": 3.027, "ai_difficulty": 2.0, "chars_per_token": 3.158, "model_id": "gpt-4o-mini"}
-{"prompt": "DNA 복제와 일반상대성이론를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 38, "output_tokens": 1244, "latency_sec": 5.726, "ai_difficulty": 3.1, "chars_per_token": 3.03, "model_id": "claude-3-5-haiku"}
-{"prompt": "JSON 형식으로 미적분 데이터 스키마를 설계해줘", "input_tokens": 23, "output_tokens": 615, "latency_sec": 3.431, "ai_difficulty": 1.88, "chars_per_token": 3.191, "model_id": "gpt-4o"}
-{"prompt": "파이썬으로 기후 변화 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 40, "output_tokens": 2139, "latency_sec": 10.32, "ai_difficulty": 3.8, "chars_per_token": 3.186, "model_id": "gemini-1.5-flash"}
-{"prompt": "첨부한 논문을 분석하고 비판해줘 첨부한 논문을 분석하고 비판해줘", "input_tokens": 42, "output_tokens": 1524, "latency_sec": 7.542, "ai_difficulty": 2.46, "chars_per_token": 3.119, "model_id": "gpt-4o-mini"}
-{"prompt": "머신러닝의 기본 개념을 설명해줘", "input_tokens": 20, "output_tokens": 638, "latency_sec": 3.228, "ai_difficulty": 1.86, "chars_per_token": 3.433, "model_id": "gemini-1.5-flash"}
-{"prompt": "JSON 형식으로 SNS 감성 분석 데이터 스키마를 설계해줘", "input_tokens": 27, "output_tokens": 988, "latency_sec": 4.746, "ai_difficulty": 2.58, "chars_per_token": 3.126, "model_id": "gpt-4o-mini"}
-{"prompt": "블록체인를 3문장으로 요약해줘", "input_tokens": 17, "output_tokens": 372, "latency_sec": 2.241, "ai_difficulty": 1.57, "chars_per_token": 3.027, "model_id": "gpt-4o-mini"}
-{"prompt": "기후 변화에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 23, "output_tokens": 467, "latency_sec": 2.335, "ai_difficulty": 1.41, "chars_per_token": 3.132, "model_id": "gemini-1.5-flash"}
-{"prompt": "파이썬으로 블록체인 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘 파이썬으로 블록체인 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 81, "output_tokens": 2657, "latency_sec": 12.192, "ai_difficulty": 3.98, "chars_per_token": 3.068, "model_id": "gpt-4o"}
-{"prompt": "블록체인와 일반상대성이론를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 39, "output_tokens": 1256, "latency_sec": 5.814, "ai_difficulty": 2.61, "chars_per_token": 3.3, "model_id": "gpt-4o-mini"}
-{"prompt": "머신러닝의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 33, "output_tokens": 835, "latency_sec": 4.369, "ai_difficulty": 1.99, "chars_per_token": 3.151, "model_id": "gemini-1.5-flash"}
-{"prompt": "DNA 복제의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 30, "output_tokens": 824, "latency_sec": 3.984, "ai_difficulty": 1.82, "chars_per_token": 2.9, "model_id": "gemini-1.5-flash"}
-{"prompt": "기후 변화와 일반상대성이론를 비교해줘. 차이점을 자세히 설명해줘 기후 변화와 일반상대성이론를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 78, "output_tokens": 1630, "latency_sec": 7.087, "ai_difficulty": 3.4, "chars_per_token": 3.105, "model_id": "gpt-4o-mini"}
-{"prompt": "DNA 복제를 3문장으로 요약해줘", "input_tokens": 16, "output_tokens": 339, "latency_sec": 1.895, "ai_difficulty": 1.44, "chars_per_token": 3.104, "model_id": "gemini-1.5-flash"}
-{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 1184, "latency_sec": 5.878, "ai_difficulty": 2.63, "chars_per_token": 3.311, "model_id": "claude-3-5-haiku"}
-{"prompt": "미적분에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 21, "output_tokens": 402, "latency_sec": 2.423, "ai_difficulty": 1.3, "chars_per_token": 3.057, "model_id": "gpt-4o-mini"}
-{"prompt": "파이썬으로 일반상대성이론 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 44, "output_tokens": 2105, "latency_sec": 10.218, "ai_difficulty": 4.01, "chars_per_token": 3.249, "model_id": "gpt-4o-mini"}
-{"prompt": "파이썬으로 블록체인 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 41, "output_tokens": 2113, "latency_sec": 10.247, "ai_difficulty": 3.82, "chars_per_token": 3.062, "model_id": "gpt-4o-mini"}
-{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 1083, "latency_sec": 5.781, "ai_difficulty": 2.15, "chars_per_token": 3.229, "model_id": "gpt-4o"}
-{"prompt": "파이썬으로 머신러닝 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 42, "output_tokens": 2073, "latency_sec": 10.083, "ai_difficulty": 3.97, "chars_per_token": 2.962, "model_id": "gemini-1.5-flash"}
-{"prompt": "양자역학의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 33, "output_tokens": 791, "latency_sec": 3.875, "ai_difficulty": 2.15, "chars_per_token": 3.138, "model_id": "claude-3-5-haiku"}
-{"prompt": "일반상대성이론에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 27, "output_tokens": 450, "latency_sec": 2.386, "ai_difficulty": 1.58, "chars_per_token": 3.149, "model_id": "gpt-4o"}
-{"prompt": "파이썬으로 머신러닝 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 42, "output_tokens": 2080, "latency_sec": 9.995, "ai_difficulty": 4.32, "chars_per_token": 3.03, "model_id": "gemini-1.5-flash"}
-{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 1065, "latency_sec": 5.334, "ai_difficulty": 2.34, "chars_per_token": 3.029, "model_id": "claude-3-5-haiku"}
-{"prompt": "기후 변화의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 31, "output_tokens": 830, "latency_sec": 4.145, "ai_difficulty": 1.63, "chars_per_token": 3.133, "model_id": "gpt-4o-mini"}
-{"prompt": "DNA 복제의 기본 개념을 설명해줘", "input_tokens": 17, "output_tokens": 584, "latency_sec": 3.07, "ai_difficulty": 1.86, "chars_per_token": 3.09, "model_id": "claude-3-5-haiku"}
-{"prompt": "SNS 감성 분석를 3문장으로 요약해줘 SNS 감성 분석를 3문장으로 요약해줘", "input_tokens": 42, "output_tokens": 1153, "latency_sec": 4.992, "ai_difficulty": 2.74, "chars_per_token": 2.83, "model_id": "gemini-1.5-flash"}
-{"prompt": "일반상대성이론에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 27, "output_tokens": 493, "latency_sec": 2.67, "ai_difficulty": 1.5, "chars_per_token": 3.163, "model_id": "gpt-4o-mini"}
-{"prompt": "파이썬으로 DNA 복제 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 39, "output_tokens": 2109, "latency_sec": 10.006, "ai_difficulty": 4.17, "chars_per_token": 2.978, "model_id": "claude-3-5-haiku"}
-{"prompt": "첨부한 논문을 분석하고 비판해줘 첨부한 논문을 분석하고 비판해줘", "input_tokens": 42, "output_tokens": 1482, "latency_sec": 7.312, "ai_difficulty": 2.74, "chars_per_token": 3.002, "model_id": "gpt-4o"}
-{"prompt": "양자역학에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 25, "output_tokens": 442, "latency_sec": 2.34, "ai_difficulty": 1.69, "chars_per_token": 2.926, "model_id": "claude-3-5-haiku"}
-{"prompt": "블록체인를 3문장으로 요약해줘", "input_tokens": 17, "output_tokens": 409, "latency_sec": 2.188, "ai_difficulty": 1.64, "chars_per_token": 3.23, "model_id": "gpt-4o"}
-{"prompt": "기후 변화와 SNS 감성 분석를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 39, "output_tokens": 1672, "latency_sec": 7.326, "ai_difficulty": 3.57, "chars_per_token": 3.134, "model_id": "gemini-1.5-flash"}
-{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 1083, "latency_sec": 5.649, "ai_difficulty": 2.54, "chars_per_token": 3.45, "model_id": "gpt-4o-mini"}
-{"prompt": "JSON 형식으로 SNS 감성 분석 데이터 스키마를 설계해줘", "input_tokens": 27, "output_tokens": 1050, "latency_sec": 5.122, "ai_difficulty": 2.33, "chars_per_token": 3.077, "model_id": "gpt-4o-mini"}
-{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 1166, "latency_sec": 5.987, "ai_difficulty": 2.39, "chars_per_token": 3.277, "model_id": "claude-3-5-haiku"}
-{"prompt": "파이썬으로 미적분 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 40, "output_tokens": 2167, "latency_sec": 10.277, "ai_difficulty": 4.19, "chars_per_token": 3.177, "model_id": "claude-3-5-haiku"}
-{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 1123, "latency_sec": 6.026, "ai_difficulty": 2.26, "chars_per_token": 3.181, "model_id": "gpt-4o"}
-{"prompt": "블록체인에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 23, "output_tokens": 474, "latency_sec": 2.877, "ai_difficulty": 1.64, "chars_per_token": 3.03, "model_id": "gpt-4o"}
-{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 1158, "latency_sec": 6.057, "ai_difficulty": 2.38, "chars_per_token": 3.225, "model_id": "claude-3-5-haiku"}
-{"prompt": "미적분의 기본 개념을 설명해줘", "input_tokens": 16, "output_tokens": 622, "latency_sec": 3.216, "ai_difficulty": 1.39, "chars_per_token": 3.323, "model_id": "claude-3-5-haiku"}
-{"prompt": "JSON 형식으로 일반상대성이론 데이터 스키마를 설계해줘", "input_tokens": 27, "output_tokens": 583, "latency_sec": 2.939, "ai_difficulty": 1.71, "chars_per_token": 2.98, "model_id": "claude-3-5-haiku"}
-{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 1116, "latency_sec": 5.682, "ai_difficulty": 2.46, "chars_per_token": 3.087, "model_id": "gpt-4o"}
-{"prompt": "머신러닝를 3문장으로 요약해줘", "input_tokens": 19, "output_tokens": 385, "latency_sec": 2.281, "ai_difficulty": 1.45, "chars_per_token": 3.252, "model_id": "gemini-1.5-flash"}
-{"prompt": "머신러닝에 대해 핵심만 bullet 5개로 정리해줘 머신러닝에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 50, "output_tokens": 809, "latency_sec": 3.974, "ai_difficulty": 1.69, "chars_per_token": 2.97, "model_id": "gpt-4o-mini"}
-{"prompt": "양자역학와 SNS 감성 분석를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 41, "output_tokens": 1565, "latency_sec": 7.071, "ai_difficulty": 3.4, "chars_per_token": 3.203, "model_id": "gpt-4o"}
-{"prompt": "SNS 감성 분석의 기본 개념을 설명해줘", "input_tokens": 22, "output_tokens": 1003, "latency_sec": 4.939, "ai_difficulty": 2.7, "chars_per_token": 3.251, "model_id": "gpt-4o-mini"}
-{"prompt": "일반상대성이론의 기본 개념을 설명해줘", "input_tokens": 22, "output_tokens": 565, "latency_sec": 3.04, "ai_difficulty": 1.68, "chars_per_token": 3.234, "model_id": "claude-3-5-haiku"}
-{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 1067, "latency_sec": 5.645, "ai_difficulty": 2.33, "chars_per_token": 3.1, "model_id": "gemini-1.5-flash"}
-{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 1229, "latency_sec": 6.345, "ai_difficulty": 2.52, "chars_per_token": 3.39, "model_id": "gemini-1.5-flash"}
-{"prompt": "JSON 형식으로 일반상대성이론 데이터 스키마를 설계해줘", "input_tokens": 27, "output_tokens": 546, "latency_sec": 2.692, "ai_difficulty": 2.1, "chars_per_token": 3.002, "model_id": "gpt-4o"}
-{"prompt": "JSON 형식으로 블록체인 데이터 스키마를 설계해줘", "input_tokens": 24, "output_tokens": 568, "latency_sec": 2.992, "ai_difficulty": 1.82, "chars_per_token": 3.123, "model_id": "gpt-4o"}
-{"prompt": "양자역학에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 25, "output_tokens": 444, "latency_sec": 2.614, "ai_difficulty": 1.56, "chars_per_token": 2.925, "model_id": "gpt-4o-mini"}
-{"prompt": "일반상대성이론의 기본 개념을 설명해줘", "input_tokens": 22, "output_tokens": 627, "latency_sec": 3.165, "ai_difficulty": 1.47, "chars_per_token": 3.286, "model_id": "claude-3-5-haiku"}
-{"prompt": "머신러닝의 기본 개념을 설명해줘", "input_tokens": 20, "output_tokens": 597, "latency_sec": 3.254, "ai_difficulty": 1.67, "chars_per_token": 3.104, "model_id": "gemini-1.5-flash"}
-{"prompt": "JSON 형식으로 DNA 복제 데이터 스키마를 설계해줘", "input_tokens": 22, "output_tokens": 565, "latency_sec": 2.932, "ai_difficulty": 1.78, "chars_per_token": 3.076, "model_id": "gpt-4o-mini"}
-{"prompt": "SNS 감성 분석와 머신러닝를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 41, "output_tokens": 1637, "latency_sec": 7.285, "ai_difficulty": 3.58, "chars_per_token": 2.91, "model_id": "gemini-1.5-flash"}
-{"prompt": "블록체인에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 23, "output_tokens": 480, "latency_sec": 2.786, "ai_difficulty": 1.66, "chars_per_token": 3.192, "model_id": "claude-3-5-haiku"}
-{"prompt": "양자역학에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 25, "output_tokens": 369, "latency_sec": 2.189, "ai_difficulty": 1.64, "chars_per_token": 2.903, "model_id": "claude-3-5-haiku"}
-{"prompt": "파이썬으로 머신러닝 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 42, "output_tokens": 2125, "latency_sec": 10.303, "ai_difficulty": 4.08, "chars_per_token": 2.843, "model_id": "gpt-4o-mini"}
-{"prompt": "미적분의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 29, "output_tokens": 753, "latency_sec": 3.779, "ai_difficulty": 1.99, "chars_per_token": 3.15, "model_id": "gemini-1.5-flash"}
-{"prompt": "미적분의 기본 개념을 설명해줘", "input_tokens": 16, "output_tokens": 514, "latency_sec": 2.775, "ai_difficulty": 1.67, "chars_per_token": 3.205, "model_id": "gpt-4o"}
-{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 1112, "latency_sec": 5.666, "ai_difficulty": 2.56, "chars_per_token": 3.153, "model_id": "gpt-4o"}
-{"prompt": "기후 변화를 3문장으로 요약해줘", "input_tokens": 17, "output_tokens": 351, "latency_sec": 2.127, "ai_difficulty": 1.31, "chars_per_token": 3.333, "model_id": "claude-3-5-haiku"}
-{"prompt": "머신러닝에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 25, "output_tokens": 462, "latency_sec": 2.51, "ai_difficulty": 1.52, "chars_per_token": 2.662, "model_id": "gpt-4o"}
-{"prompt": "양자역학에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 25, "output_tokens": 360, "latency_sec": 1.962, "ai_difficulty": 1.58, "chars_per_token": 2.839, "model_id": "claude-3-5-haiku"}
-{"prompt": "미적분의 역사, 원리, 응용을 모두 자세히 설명해줘 미적분의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 60, "output_tokens": 1236, "latency_sec": 5.821, "ai_difficulty": 2.3, "chars_per_token": 3.399, "model_id": "gpt-4o"}
-{"prompt": "SNS 감성 분석를 3문장으로 요약해줘", "input_tokens": 21, "output_tokens": 811, "latency_sec": 3.827, "ai_difficulty": 2.41, "chars_per_token": 3.057, "model_id": "gemini-1.5-flash"}
-{"prompt": "머신러닝와 기후 변화를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 37, "output_tokens": 1237, "latency_sec": 5.386, "ai_difficulty": 2.5, "chars_per_token": 3.441, "model_id": "gemini-1.5-flash"}
-{"prompt": "기후 변화의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 31, "output_tokens": 885, "latency_sec": 4.322, "ai_difficulty": 2.03, "chars_per_token": 3.449, "model_id": "gemini-1.5-flash"}
-{"prompt": "파이썬으로 DNA 복제 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 39, "output_tokens": 2171, "latency_sec": 10.356, "ai_difficulty": 4.12, "chars_per_token": 3.234, "model_id": "gpt-4o"}
+{"prompt": "미적분와 SNS 감성 분석를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 37, "output_tokens": 1633, "latency_sec": 7.521, "ai_difficulty": 3.5, "chars_per_token": 3.108, "model_id": "gemini-1.5-flash"}
+{"prompt": "미적분의 기본 개념을 설명해줘", "input_tokens": 16, "output_tokens": 1923, "latency_sec": 9.585, "ai_difficulty": 4.05, "chars_per_token": 3.456, "model_id": "gemini-1.5-flash"}
+{"prompt": "파이썬으로 블록체인 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 41, "output_tokens": 1740, "latency_sec": 8.523, "ai_difficulty": 3.5, "chars_per_token": 2.947, "model_id": "gpt-4o"}
+{"prompt": "파이썬으로 DNA 복제 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘 파이썬으로 DNA 복제 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 77, "output_tokens": 2125, "latency_sec": 10.207, "ai_difficulty": 3.65, "chars_per_token": 2.861, "model_id": "gemini-1.5-flash"}
+{"prompt": "기후 변화와 양자역학를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 37, "output_tokens": 1455, "latency_sec": 6.734, "ai_difficulty": 3.29, "chars_per_token": 3.075, "model_id": "gpt-4o-mini"}
+{"prompt": "머신러닝의 기본 개념을 설명해줘", "input_tokens": 20, "output_tokens": 1949, "latency_sec": 9.441, "ai_difficulty": 3.79, "chars_per_token": 3.372, "model_id": "claude-3-5-haiku"}
+{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 2235, "latency_sec": 11.153, "ai_difficulty": 4.28, "chars_per_token": 3.351, "model_id": "gpt-4o"}
+{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 2307, "latency_sec": 11.555, "ai_difficulty": 4.06, "chars_per_token": 3.389, "model_id": "gpt-4o-mini"}
+{"prompt": "파이썬으로 미적분 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 40, "output_tokens": 1973, "latency_sec": 9.71, "ai_difficulty": 3.54, "chars_per_token": 2.973, "model_id": "gpt-4o"}
+{"prompt": "JSON 형식으로 기후 변화 데이터 스키마를 설계해줘 JSON 형식으로 기후 변화 데이터 스키마를 설계해줘", "input_tokens": 46, "output_tokens": 1311, "latency_sec": 6.726, "ai_difficulty": 2.85, "chars_per_token": 3.055, "model_id": "gemini-1.5-flash"}
+{"prompt": "DNA 복제의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 30, "output_tokens": 1232, "latency_sec": 6.437, "ai_difficulty": 3.19, "chars_per_token": 2.792, "model_id": "gpt-4o"}
+{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 2216, "latency_sec": 11.199, "ai_difficulty": 4.02, "chars_per_token": 3.449, "model_id": "gpt-4o-mini"}
+{"prompt": "SNS 감성 분석와 DNA 복제를 비교해줘. 차이점을 자세히 설명해줘 SNS 감성 분석와 DNA 복제를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 76, "output_tokens": 1725, "latency_sec": 8.092, "ai_difficulty": 3.94, "chars_per_token": 2.99, "model_id": "claude-3-5-haiku"}
+{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 2226, "latency_sec": 11.33, "ai_difficulty": 3.94, "chars_per_token": 3.322, "model_id": "gpt-4o-mini"}
+{"prompt": "블록체인에 대해 핵심만 bullet 5개로 정리해줘 블록체인에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 47, "output_tokens": 1480, "latency_sec": 7.729, "ai_difficulty": 3.53, "chars_per_token": 2.945, "model_id": "gpt-4o"}
+{"prompt": "양자역학와 블록체인를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 38, "output_tokens": 1460, "latency_sec": 6.977, "ai_difficulty": 3.38, "chars_per_token": 3.402, "model_id": "gpt-4o"}
+{"prompt": "기후 변화를 3문장으로 요약해줘", "input_tokens": 17, "output_tokens": 1680, "latency_sec": 8.195, "ai_difficulty": 3.61, "chars_per_token": 3.064, "model_id": "claude-3-5-haiku"}
+{"prompt": "JSON 형식으로 블록체인 데이터 스키마를 설계해줘", "input_tokens": 24, "output_tokens": 1284, "latency_sec": 6.639, "ai_difficulty": 2.96, "chars_per_token": 3.076, "model_id": "gpt-4o-mini"}
+{"prompt": "미적분와 머신러닝를 비교해줘. 차이점을 자세히 설명해줘 미적분와 머신러닝를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 72, "output_tokens": 1977, "latency_sec": 9.155, "ai_difficulty": 3.58, "chars_per_token": 3.219, "model_id": "gemini-1.5-flash"}
+{"prompt": "파이썬으로 일반상대성이론 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 44, "output_tokens": 1801, "latency_sec": 8.874, "ai_difficulty": 4.07, "chars_per_token": 3.217, "model_id": "claude-3-5-haiku"}
+{"prompt": "기후 변화의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 31, "output_tokens": 1281, "latency_sec": 6.532, "ai_difficulty": 3.16, "chars_per_token": 3.118, "model_id": "claude-3-5-haiku"}
+{"prompt": "머신러닝와 블록체인를 비교해줘. 차이점을 자세히 설명해줘 머신러닝와 블록체인를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 76, "output_tokens": 1754, "latency_sec": 8.308, "ai_difficulty": 3.56, "chars_per_token": 3.193, "model_id": "gpt-4o-mini"}
+{"prompt": "미적분의 기본 개념을 설명해줘", "input_tokens": 16, "output_tokens": 1947, "latency_sec": 9.608, "ai_difficulty": 3.82, "chars_per_token": 3.259, "model_id": "gemini-1.5-flash"}
+{"prompt": "일반상대성이론의 기본 개념을 설명해줘 일반상대성이론의 기본 개념을 설명해줘", "input_tokens": 44, "output_tokens": 1428, "latency_sec": 7.387, "ai_difficulty": 3.49, "chars_per_token": 3.143, "model_id": "gemini-1.5-flash"}
+{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 2314, "latency_sec": 11.774, "ai_difficulty": 4.18, "chars_per_token": 3.307, "model_id": "gpt-4o-mini"}
+{"prompt": "JSON 형식으로 일반상대성이론 데이터 스키마를 설계해줘", "input_tokens": 27, "output_tokens": 1210, "latency_sec": 6.289, "ai_difficulty": 2.89, "chars_per_token": 3.041, "model_id": "gpt-4o"}
+{"prompt": "양자역학의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 33, "output_tokens": 1316, "latency_sec": 6.639, "ai_difficulty": 3.16, "chars_per_token": 3.018, "model_id": "claude-3-5-haiku"}
+{"prompt": "머신러닝를 3문장으로 요약해줘", "input_tokens": 19, "output_tokens": 1854, "latency_sec": 9.428, "ai_difficulty": 3.89, "chars_per_token": 3.374, "model_id": "gpt-4o-mini"}
+{"prompt": "블록체인의 기본 개념을 설명해줘 블록체인의 기본 개념을 설명해줘", "input_tokens": 37, "output_tokens": 1553, "latency_sec": 7.898, "ai_difficulty": 3.9, "chars_per_token": 3.114, "model_id": "gpt-4o"}
+{"prompt": "SNS 감성 분석에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 27, "output_tokens": 1463, "latency_sec": 7.304, "ai_difficulty": 3.85, "chars_per_token": 2.96, "model_id": "gpt-4o-mini"}
+{"prompt": "양자역학를 3문장으로 요약해줘", "input_tokens": 19, "output_tokens": 1623, "latency_sec": 7.974, "ai_difficulty": 3.65, "chars_per_token": 3.351, "model_id": "gpt-4o"}
+{"prompt": "머신러닝에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 25, "output_tokens": 1819, "latency_sec": 9.364, "ai_difficulty": 4.09, "chars_per_token": 3.124, "model_id": "claude-3-5-haiku"}
+{"prompt": "미적분의 기본 개념을 설명해줘", "input_tokens": 16, "output_tokens": 1912, "latency_sec": 9.453, "ai_difficulty": 3.94, "chars_per_token": 3.06, "model_id": "gemini-1.5-flash"}
+{"prompt": "양자역학의 기본 개념을 설명해줘", "input_tokens": 20, "output_tokens": 1488, "latency_sec": 7.367, "ai_difficulty": 3.5, "chars_per_token": 3.322, "model_id": "claude-3-5-haiku"}
+{"prompt": "미적분에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 21, "output_tokens": 1829, "latency_sec": 9.143, "ai_difficulty": 3.88, "chars_per_token": 2.739, "model_id": "gemini-1.5-flash"}
+{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 2284, "latency_sec": 11.279, "ai_difficulty": 4.35, "chars_per_token": 3.297, "model_id": "claude-3-5-haiku"}
+{"prompt": "머신러닝의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 33, "output_tokens": 1487, "latency_sec": 7.365, "ai_difficulty": 3.78, "chars_per_token": 3.22, "model_id": "gpt-4o"}
+{"prompt": "JSON 형식으로 DNA 복제 데이터 스키마를 설계해줘", "input_tokens": 22, "output_tokens": 1342, "latency_sec": 6.798, "ai_difficulty": 3.17, "chars_per_token": 2.926, "model_id": "claude-3-5-haiku"}
+{"prompt": "SNS 감성 분석와 DNA 복제를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 38, "output_tokens": 1391, "latency_sec": 7.045, "ai_difficulty": 2.86, "chars_per_token": 3.004, "model_id": "gpt-4o-mini"}
+{"prompt": "일반상대성이론를 3문장으로 요약해줘 일반상대성이론를 3문장으로 요약해줘", "input_tokens": 42, "output_tokens": 1666, "latency_sec": 8.115, "ai_difficulty": 3.75, "chars_per_token": 3.1, "model_id": "gpt-4o-mini"}
+{"prompt": "머신러닝의 역사, 원리, 응용을 모두 자세히 설명해줘 머신러닝의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 66, "output_tokens": 1484, "latency_sec": 7.408, "ai_difficulty": 3.66, "chars_per_token": 2.955, "model_id": "gpt-4o"}
+{"prompt": "기후 변화에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 23, "output_tokens": 1526, "latency_sec": 7.519, "ai_difficulty": 3.36, "chars_per_token": 2.975, "model_id": "claude-3-5-haiku"}
+{"prompt": "기후 변화를 3문장으로 요약해줘", "input_tokens": 17, "output_tokens": 1672, "latency_sec": 8.467, "ai_difficulty": 3.24, "chars_per_token": 3.382, "model_id": "gpt-4o"}
+{"prompt": "기후 변화를 3문장으로 요약해줘", "input_tokens": 17, "output_tokens": 1696, "latency_sec": 8.743, "ai_difficulty": 3.52, "chars_per_token": 3.13, "model_id": "gemini-1.5-flash"}
+{"prompt": "JSON 형식으로 머신러닝 데이터 스키마를 설계해줘", "input_tokens": 25, "output_tokens": 1538, "latency_sec": 7.699, "ai_difficulty": 3.38, "chars_per_token": 3.04, "model_id": "claude-3-5-haiku"}
+{"prompt": "머신러닝와 SNS 감성 분석를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 41, "output_tokens": 1535, "latency_sec": 7.368, "ai_difficulty": 3.37, "chars_per_token": 3.326, "model_id": "gpt-4o-mini"}
+{"prompt": "JSON 형식으로 기후 변화 데이터 스키마를 설계해줘", "input_tokens": 23, "output_tokens": 1121, "latency_sec": 5.965, "ai_difficulty": 3.27, "chars_per_token": 3.307, "model_id": "gpt-4o-mini"}
+{"prompt": "머신러닝의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 33, "output_tokens": 1484, "latency_sec": 7.335, "ai_difficulty": 3.15, "chars_per_token": 3.061, "model_id": "gpt-4o-mini"}
+{"prompt": "JSON 형식으로 일반상대성이론 데이터 스키마를 설계해줘", "input_tokens": 27, "output_tokens": 1242, "latency_sec": 6.356, "ai_difficulty": 3.54, "chars_per_token": 3.07, "model_id": "gemini-1.5-flash"}
+{"prompt": "JSON 형식으로 일반상대성이론 데이터 스키마를 설계해줘", "input_tokens": 27, "output_tokens": 1189, "latency_sec": 5.872, "ai_difficulty": 3.08, "chars_per_token": 3.424, "model_id": "gemini-1.5-flash"}
+{"prompt": "파이썬으로 SNS 감성 분석 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘 파이썬으로 SNS 감성 분석 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 87, "output_tokens": 2170, "latency_sec": 10.33, "ai_difficulty": 4.02, "chars_per_token": 3.201, "model_id": "gpt-4o"}
+{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 2249, "latency_sec": 11.374, "ai_difficulty": 3.81, "chars_per_token": 3.362, "model_id": "gemini-1.5-flash"}
+{"prompt": "머신러닝의 기본 개념을 설명해줘", "input_tokens": 20, "output_tokens": 1911, "latency_sec": 9.167, "ai_difficulty": 4.36, "chars_per_token": 3.297, "model_id": "gemini-1.5-flash"}
+{"prompt": "JSON 형식으로 미적분 데이터 스키마를 설계해줘", "input_tokens": 23, "output_tokens": 1382, "latency_sec": 7.319, "ai_difficulty": 3.55, "chars_per_token": 2.973, "model_id": "gpt-4o"}
+{"prompt": "JSON 형식으로 머신러닝 데이터 스키마를 설계해줘", "input_tokens": 25, "output_tokens": 1510, "latency_sec": 7.673, "ai_difficulty": 3.39, "chars_per_token": 3.005, "model_id": "gpt-4o"}
+{"prompt": "JSON 형식으로 일반상대성이론 데이터 스키마를 설계해줘", "input_tokens": 27, "output_tokens": 1139, "latency_sec": 5.838, "ai_difficulty": 3.33, "chars_per_token": 3.248, "model_id": "gemini-1.5-flash"}
+{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 2261, "latency_sec": 11.604, "ai_difficulty": 4.04, "chars_per_token": 3.113, "model_id": "gemini-1.5-flash"}
+{"prompt": "양자역학를 3문장으로 요약해줘 양자역학를 3문장으로 요약해줘", "input_tokens": 38, "output_tokens": 1279, "latency_sec": 6.387, "ai_difficulty": 3.2, "chars_per_token": 3.406, "model_id": "gpt-4o-mini"}
+{"prompt": "머신러닝의 기본 개념을 설명해줘", "input_tokens": 20, "output_tokens": 1902, "latency_sec": 9.66, "ai_difficulty": 4.32, "chars_per_token": 3.499, "model_id": "gemini-1.5-flash"}
+{"prompt": "DNA 복제를 3문장으로 요약해줘", "input_tokens": 16, "output_tokens": 1638, "latency_sec": 8.208, "ai_difficulty": 3.56, "chars_per_token": 3.001, "model_id": "claude-3-5-haiku"}
+{"prompt": "미적분와 SNS 감성 분석를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 37, "output_tokens": 1671, "latency_sec": 7.818, "ai_difficulty": 3.56, "chars_per_token": 3.113, "model_id": "gpt-4o"}
+{"prompt": "SNS 감성 분석와 양자역학를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 41, "output_tokens": 1465, "latency_sec": 7.0, "ai_difficulty": 3.01, "chars_per_token": 3.11, "model_id": "gpt-4o-mini"}
+{"prompt": "미적분에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 21, "output_tokens": 1910, "latency_sec": 9.632, "ai_difficulty": 3.56, "chars_per_token": 2.832, "model_id": "gpt-4o"}
+{"prompt": "일반상대성이론의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 35, "output_tokens": 1598, "latency_sec": 7.771, "ai_difficulty": 3.24, "chars_per_token": 3.261, "model_id": "claude-3-5-haiku"}
+{"prompt": "머신러닝에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 25, "output_tokens": 1756, "latency_sec": 8.86, "ai_difficulty": 3.56, "chars_per_token": 2.962, "model_id": "claude-3-5-haiku"}
+{"prompt": "블록체인의 기본 개념을 설명해줘", "input_tokens": 18, "output_tokens": 1680, "latency_sec": 8.753, "ai_difficulty": 3.45, "chars_per_token": 3.519, "model_id": "claude-3-5-haiku"}
+{"prompt": "머신러닝의 기본 개념을 설명해줘", "input_tokens": 20, "output_tokens": 1857, "latency_sec": 9.417, "ai_difficulty": 3.97, "chars_per_token": 3.429, "model_id": "gemini-1.5-flash"}
+{"prompt": "JSON 형식으로 미적분 데이터 스키마를 설계해줘", "input_tokens": 23, "output_tokens": 1423, "latency_sec": 7.345, "ai_difficulty": 3.33, "chars_per_token": 3.01, "model_id": "claude-3-5-haiku"}
+{"prompt": "DNA 복제의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 30, "output_tokens": 1202, "latency_sec": 6.259, "ai_difficulty": 3.21, "chars_per_token": 3.161, "model_id": "gpt-4o"}
+{"prompt": "파이썬으로 머신러닝 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 42, "output_tokens": 1861, "latency_sec": 9.005, "ai_difficulty": 3.41, "chars_per_token": 2.836, "model_id": "gpt-4o"}
+{"prompt": "머신러닝를 3문장으로 요약해줘", "input_tokens": 19, "output_tokens": 1951, "latency_sec": 9.696, "ai_difficulty": 3.86, "chars_per_token": 3.651, "model_id": "claude-3-5-haiku"}
+{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 2213, "latency_sec": 11.207, "ai_difficulty": 3.9, "chars_per_token": 3.294, "model_id": "gpt-4o-mini"}
+{"prompt": "블록체인를 3문장으로 요약해줘", "input_tokens": 17, "output_tokens": 1651, "latency_sec": 8.387, "ai_difficulty": 3.61, "chars_per_token": 3.214, "model_id": "gpt-4o"}
+{"prompt": "양자역학를 3문장으로 요약해줘 양자역학를 3문장으로 요약해줘", "input_tokens": 38, "output_tokens": 1451, "latency_sec": 7.029, "ai_difficulty": 3.41, "chars_per_token": 3.127, "model_id": "gemini-1.5-flash"}
+{"prompt": "JSON 형식으로 블록체인 데이터 스키마를 설계해줘", "input_tokens": 24, "output_tokens": 1310, "latency_sec": 6.723, "ai_difficulty": 3.02, "chars_per_token": 3.001, "model_id": "gpt-4o-mini"}
+{"prompt": "파이썬으로 머신러닝 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 42, "output_tokens": 1932, "latency_sec": 9.502, "ai_difficulty": 3.88, "chars_per_token": 3.082, "model_id": "gemini-1.5-flash"}
+{"prompt": "JSON 형식으로 SNS 감성 분석 데이터 스키마를 설계해줘", "input_tokens": 27, "output_tokens": 1129, "latency_sec": 5.627, "ai_difficulty": 2.81, "chars_per_token": 3.126, "model_id": "claude-3-5-haiku"}
+{"prompt": "파이썬으로 기후 변화 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 40, "output_tokens": 1673, "latency_sec": 8.016, "ai_difficulty": 3.73, "chars_per_token": 3.017, "model_id": "gpt-4o"}
+{"prompt": "SNS 감성 분석를 3문장으로 요약해줘 SNS 감성 분석를 3문장으로 요약해줘", "input_tokens": 42, "output_tokens": 1596, "latency_sec": 7.644, "ai_difficulty": 3.84, "chars_per_token": 3.021, "model_id": "gemini-1.5-flash"}
+{"prompt": "JSON 형식으로 양자역학 데이터 스키마를 설계해줘", "input_tokens": 25, "output_tokens": 1262, "latency_sec": 6.292, "ai_difficulty": 3.37, "chars_per_token": 3.16, "model_id": "gpt-4o-mini"}
+{"prompt": "미적분를 3문장으로 요약해줘", "input_tokens": 15, "output_tokens": 1836, "latency_sec": 8.933, "ai_difficulty": 4.0, "chars_per_token": 3.421, "model_id": "gemini-1.5-flash"}
+{"prompt": "블록체인와 DNA 복제를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 34, "output_tokens": 1338, "latency_sec": 6.636, "ai_difficulty": 3.24, "chars_per_token": 3.288, "model_id": "gemini-1.5-flash"}
+{"prompt": "기후 변화를 3문장으로 요약해줘", "input_tokens": 17, "output_tokens": 1664, "latency_sec": 8.482, "ai_difficulty": 3.86, "chars_per_token": 3.183, "model_id": "gpt-4o-mini"}
+{"prompt": "JSON 형식으로 기후 변화 데이터 스키마를 설계해줘", "input_tokens": 23, "output_tokens": 1108, "latency_sec": 6.005, "ai_difficulty": 2.85, "chars_per_token": 2.944, "model_id": "gpt-4o"}
+{"prompt": "일반상대성이론를 3문장으로 요약해줘", "input_tokens": 21, "output_tokens": 1902, "latency_sec": 9.348, "ai_difficulty": 4.23, "chars_per_token": 3.239, "model_id": "gpt-4o"}
+{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 2357, "latency_sec": 12.117, "ai_difficulty": 4.21, "chars_per_token": 3.172, "model_id": "gpt-4o-mini"}
+{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 2242, "latency_sec": 11.68, "ai_difficulty": 4.17, "chars_per_token": 3.245, "model_id": "gpt-4o"}
+{"prompt": "머신러닝의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 33, "output_tokens": 1487, "latency_sec": 7.767, "ai_difficulty": 3.16, "chars_per_token": 3.358, "model_id": "claude-3-5-haiku"}
+{"prompt": "SNS 감성 분석의 기본 개념을 설명해줘", "input_tokens": 22, "output_tokens": 1331, "latency_sec": 6.88, "ai_difficulty": 3.2, "chars_per_token": 3.33, "model_id": "gemini-1.5-flash"}
+{"prompt": "JSON 형식으로 DNA 복제 데이터 스키마를 설계해줘", "input_tokens": 22, "output_tokens": 1326, "latency_sec": 6.958, "ai_difficulty": 3.4, "chars_per_token": 2.932, "model_id": "claude-3-5-haiku"}
+{"prompt": "JSON 형식으로 기후 변화 데이터 스키마를 설계해줘", "input_tokens": 23, "output_tokens": 1197, "latency_sec": 6.209, "ai_difficulty": 2.74, "chars_per_token": 2.962, "model_id": "gemini-1.5-flash"}
+{"prompt": "블록체인와 미적분를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 35, "output_tokens": 1591, "latency_sec": 7.783, "ai_difficulty": 3.55, "chars_per_token": 3.379, "model_id": "claude-3-5-haiku"}
+{"prompt": "기후 변화에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 23, "output_tokens": 1525, "latency_sec": 7.377, "ai_difficulty": 3.29, "chars_per_token": 3.131, "model_id": "gemini-1.5-flash"}
+{"prompt": "양자역학의 기본 개념을 설명해줘", "input_tokens": 20, "output_tokens": 1583, "latency_sec": 7.671, "ai_difficulty": 3.43, "chars_per_token": 3.099, "model_id": "gpt-4o-mini"}
+{"prompt": "블록체인와 일반상대성이론를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 39, "output_tokens": 1552, "latency_sec": 7.398, "ai_difficulty": 3.36, "chars_per_token": 3.139, "model_id": "claude-3-5-haiku"}
+{"prompt": "일반상대성이론의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 35, "output_tokens": 1472, "latency_sec": 7.285, "ai_difficulty": 3.64, "chars_per_token": 3.253, "model_id": "gemini-1.5-flash"}
+{"prompt": "파이썬으로 블록체인 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 41, "output_tokens": 1639, "latency_sec": 7.981, "ai_difficulty": 3.34, "chars_per_token": 2.799, "model_id": "gemini-1.5-flash"}
+{"prompt": "일반상대성이론를 3문장으로 요약해줘", "input_tokens": 21, "output_tokens": 1878, "latency_sec": 9.489, "ai_difficulty": 3.82, "chars_per_token": 3.153, "model_id": "claude-3-5-haiku"}
+{"prompt": "JSON 형식으로 SNS 감성 분석 데이터 스키마를 설계해줘", "input_tokens": 27, "output_tokens": 1157, "latency_sec": 5.907, "ai_difficulty": 2.97, "chars_per_token": 3.157, "model_id": "claude-3-5-haiku"}
+{"prompt": "미적분를 3문장으로 요약해줘", "input_tokens": 15, "output_tokens": 1832, "latency_sec": 9.098, "ai_difficulty": 3.89, "chars_per_token": 3.192, "model_id": "gemini-1.5-flash"}
+{"prompt": "머신러닝를 3문장으로 요약해줘", "input_tokens": 19, "output_tokens": 1913, "latency_sec": 9.633, "ai_difficulty": 3.95, "chars_per_token": 2.994, "model_id": "gpt-4o"}
+{"prompt": "미적분와 SNS 감성 분석를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 37, "output_tokens": 1675, "latency_sec": 7.944, "ai_difficulty": 3.74, "chars_per_token": 3.39, "model_id": "claude-3-5-haiku"}
+{"prompt": "일반상대성이론의 역사, 원리, 응용을 모두 자세히 설명해줘 일반상대성이론의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 70, "output_tokens": 1474, "latency_sec": 7.162, "ai_difficulty": 3.17, "chars_per_token": 3.127, "model_id": "gpt-4o"}
+{"prompt": "블록체인를 3문장으로 요약해줘", "input_tokens": 17, "output_tokens": 1654, "latency_sec": 8.428, "ai_difficulty": 3.76, "chars_per_token": 3.231, "model_id": "gpt-4o"}
+{"prompt": "DNA 복제의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 30, "output_tokens": 1251, "latency_sec": 6.396, "ai_difficulty": 2.89, "chars_per_token": 3.153, "model_id": "claude-3-5-haiku"}
+{"prompt": "DNA 복제의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 30, "output_tokens": 1147, "latency_sec": 6.001, "ai_difficulty": 3.34, "chars_per_token": 3.044, "model_id": "gpt-4o"}
+{"prompt": "블록체인와 SNS 감성 분석를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 39, "output_tokens": 1384, "latency_sec": 6.73, "ai_difficulty": 3.85, "chars_per_token": 3.271, "model_id": "gpt-4o-mini"}
+{"prompt": "머신러닝와 일반상대성이론를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 41, "output_tokens": 1605, "latency_sec": 7.937, "ai_difficulty": 3.4, "chars_per_token": 3.082, "model_id": "gpt-4o"}
+{"prompt": "양자역학의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 33, "output_tokens": 1330, "latency_sec": 6.635, "ai_difficulty": 3.25, "chars_per_token": 3.082, "model_id": "gemini-1.5-flash"}
+{"prompt": "파이썬으로 DNA 복제 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 39, "output_tokens": 1681, "latency_sec": 8.559, "ai_difficulty": 3.62, "chars_per_token": 2.988, "model_id": "claude-3-5-haiku"}
+{"prompt": "파이썬으로 양자역학 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘 파이썬으로 양자역학 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 83, "output_tokens": 2119, "latency_sec": 10.223, "ai_difficulty": 4.08, "chars_per_token": 3.064, "model_id": "claude-3-5-haiku"}
+{"prompt": "파이썬으로 일반상대성이론 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘 파이썬으로 일반상대성이론 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 87, "output_tokens": 2163, "latency_sec": 10.13, "ai_difficulty": 4.2, "chars_per_token": 3.386, "model_id": "claude-3-5-haiku"}
+{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 2266, "latency_sec": 11.557, "ai_difficulty": 4.02, "chars_per_token": 3.352, "model_id": "gpt-4o-mini"}
+{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 2256, "latency_sec": 11.587, "ai_difficulty": 4.05, "chars_per_token": 3.303, "model_id": "gemini-1.5-flash"}
+{"prompt": "양자역학와 블록체인를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 38, "output_tokens": 1377, "latency_sec": 6.824, "ai_difficulty": 3.04, "chars_per_token": 3.277, "model_id": "gpt-4o-mini"}
+{"prompt": "블록체인를 3문장으로 요약해줘 블록체인를 3문장으로 요약해줘", "input_tokens": 35, "output_tokens": 1589, "latency_sec": 7.965, "ai_difficulty": 3.5, "chars_per_token": 3.07, "model_id": "gemini-1.5-flash"}
+{"prompt": "양자역학와 DNA 복제를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 36, "output_tokens": 1467, "latency_sec": 7.103, "ai_difficulty": 3.03, "chars_per_token": 3.017, "model_id": "claude-3-5-haiku"}
+{"prompt": "SNS 감성 분석의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 35, "output_tokens": 1255, "latency_sec": 6.48, "ai_difficulty": 3.57, "chars_per_token": 3.238, "model_id": "gpt-4o"}
+{"prompt": "블록체인의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 31, "output_tokens": 1256, "latency_sec": 6.314, "ai_difficulty": 3.21, "chars_per_token": 3.051, "model_id": "claude-3-5-haiku"}
+{"prompt": "DNA 복제를 3문장으로 요약해줘", "input_tokens": 16, "output_tokens": 1559, "latency_sec": 7.956, "ai_difficulty": 3.72, "chars_per_token": 3.17, "model_id": "claude-3-5-haiku"}
+{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 2184, "latency_sec": 11.328, "ai_difficulty": 4.22, "chars_per_token": 3.202, "model_id": "gpt-4o-mini"}
+{"prompt": "SNS 감성 분석를 3문장으로 요약해줘 SNS 감성 분석를 3문장으로 요약해줘", "input_tokens": 42, "output_tokens": 1596, "latency_sec": 7.855, "ai_difficulty": 3.23, "chars_per_token": 3.116, "model_id": "claude-3-5-haiku"}
+{"prompt": "양자역학에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 25, "output_tokens": 1506, "latency_sec": 7.274, "ai_difficulty": 3.8, "chars_per_token": 3.013, "model_id": "gpt-4o-mini"}
+{"prompt": "미적분를 3문장으로 요약해줘", "input_tokens": 15, "output_tokens": 1894, "latency_sec": 9.1, "ai_difficulty": 3.81, "chars_per_token": 3.316, "model_id": "gpt-4o"}
+{"prompt": "양자역학의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 33, "output_tokens": 1317, "latency_sec": 6.616, "ai_difficulty": 3.11, "chars_per_token": 3.152, "model_id": "gemini-1.5-flash"}
+{"prompt": "일반상대성이론에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 27, "output_tokens": 1590, "latency_sec": 8.263, "ai_difficulty": 3.29, "chars_per_token": 2.914, "model_id": "gpt-4o"}
+{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 2229, "latency_sec": 11.199, "ai_difficulty": 3.87, "chars_per_token": 3.301, "model_id": "gpt-4o-mini"}
+{"prompt": "기후 변화에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 23, "output_tokens": 1457, "latency_sec": 7.187, "ai_difficulty": 3.39, "chars_per_token": 3.002, "model_id": "gemini-1.5-flash"}
+{"prompt": "미적분의 기본 개념을 설명해줘", "input_tokens": 16, "output_tokens": 1938, "latency_sec": 9.725, "ai_difficulty": 3.95, "chars_per_token": 3.384, "model_id": "gpt-4o-mini"}
+{"prompt": "JSON 형식으로 기후 변화 데이터 스키마를 설계해줘 JSON 형식으로 기후 변화 데이터 스키마를 설계해줘", "input_tokens": 46, "output_tokens": 1241, "latency_sec": 6.233, "ai_difficulty": 2.89, "chars_per_token": 3.035, "model_id": "claude-3-5-haiku"}
+{"prompt": "기후 변화와 미적분를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 35, "output_tokens": 1530, "latency_sec": 7.301, "ai_difficulty": 3.16, "chars_per_token": 3.366, "model_id": "gemini-1.5-flash"}
+{"prompt": "SNS 감성 분석의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 35, "output_tokens": 1343, "latency_sec": 6.7, "ai_difficulty": 3.56, "chars_per_token": 3.04, "model_id": "claude-3-5-haiku"}
+{"prompt": "기후 변화와 양자역학를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 37, "output_tokens": 1387, "latency_sec": 6.548, "ai_difficulty": 2.99, "chars_per_token": 3.304, "model_id": "claude-3-5-haiku"}
+{"prompt": "파이썬으로 DNA 복제 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘 파이썬으로 DNA 복제 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 77, "output_tokens": 2028, "latency_sec": 9.515, "ai_difficulty": 4.06, "chars_per_token": 3.269, "model_id": "claude-3-5-haiku"}
+{"prompt": "첨부한 논문을 분석하고 비판해줘 첨부한 논문을 분석하고 비판해줘", "input_tokens": 42, "output_tokens": 2362, "latency_sec": 11.937, "ai_difficulty": 4.14, "chars_per_token": 3.021, "model_id": "gpt-4o"}
+{"prompt": "JSON 형식으로 블록체인 데이터 스키마를 설계해줘", "input_tokens": 24, "output_tokens": 1260, "latency_sec": 6.469, "ai_difficulty": 3.41, "chars_per_token": 3.21, "model_id": "claude-3-5-haiku"}
+{"prompt": "미적분를 3문장으로 요약해줘", "input_tokens": 15, "output_tokens": 1871, "latency_sec": 9.498, "ai_difficulty": 4.24, "chars_per_token": 3.339, "model_id": "gpt-4o-mini"}
+{"prompt": "기후 변화와 블록체인를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 36, "output_tokens": 1462, "latency_sec": 6.942, "ai_difficulty": 3.59, "chars_per_token": 3.309, "model_id": "gpt-4o"}
+{"prompt": "블록체인에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 23, "output_tokens": 1563, "latency_sec": 7.998, "ai_difficulty": 3.89, "chars_per_token": 2.693, "model_id": "gpt-4o-mini"}
+{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 2302, "latency_sec": 11.628, "ai_difficulty": 3.88, "chars_per_token": 3.168, "model_id": "claude-3-5-haiku"}
+{"prompt": "기후 변화의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 31, "output_tokens": 1280, "latency_sec": 6.524, "ai_difficulty": 3.11, "chars_per_token": 3.276, "model_id": "gemini-1.5-flash"}
+{"prompt": "SNS 감성 분석를 3문장으로 요약해줘", "input_tokens": 21, "output_tokens": 1475, "latency_sec": 7.412, "ai_difficulty": 3.19, "chars_per_token": 3.413, "model_id": "gemini-1.5-flash"}
+{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 2231, "latency_sec": 11.249, "ai_difficulty": 4.24, "chars_per_token": 3.427, "model_id": "gpt-4o-mini"}
+{"prompt": "DNA 복제의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 30, "output_tokens": 1214, "latency_sec": 6.326, "ai_difficulty": 3.39, "chars_per_token": 3.034, "model_id": "gpt-4o"}
+{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 2264, "latency_sec": 11.313, "ai_difficulty": 3.7, "chars_per_token": 3.198, "model_id": "gpt-4o-mini"}
+{"prompt": "일반상대성이론에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 27, "output_tokens": 1659, "latency_sec": 8.429, "ai_difficulty": 3.32, "chars_per_token": 2.862, "model_id": "gemini-1.5-flash"}
+{"prompt": "기후 변화의 기본 개념을 설명해줘", "input_tokens": 18, "output_tokens": 1384, "latency_sec": 7.229, "ai_difficulty": 3.27, "chars_per_token": 3.465, "model_id": "gemini-1.5-flash"}
+{"prompt": "파이썬으로 머신러닝 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 42, "output_tokens": 1937, "latency_sec": 9.127, "ai_difficulty": 3.98, "chars_per_token": 3.289, "model_id": "gemini-1.5-flash"}
+{"prompt": "JSON 형식으로 SNS 감성 분석 데이터 스키마를 설계해줘", "input_tokens": 27, "output_tokens": 1125, "latency_sec": 5.88, "ai_difficulty": 3.19, "chars_per_token": 3.255, "model_id": "claude-3-5-haiku"}
+{"prompt": "블록체인의 기본 개념을 설명해줘", "input_tokens": 18, "output_tokens": 1725, "latency_sec": 8.846, "ai_difficulty": 3.77, "chars_per_token": 3.16, "model_id": "gpt-4o"}
+{"prompt": "블록체인를 3문장으로 요약해줘", "input_tokens": 17, "output_tokens": 1738, "latency_sec": 8.88, "ai_difficulty": 3.83, "chars_per_token": 2.965, "model_id": "gpt-4o-mini"}
+{"prompt": "미적분의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 29, "output_tokens": 1824, "latency_sec": 9.516, "ai_difficulty": 3.9, "chars_per_token": 3.197, "model_id": "gpt-4o-mini"}
+{"prompt": "일반상대성이론에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 27, "output_tokens": 1663, "latency_sec": 8.033, "ai_difficulty": 3.83, "chars_per_token": 3.27, "model_id": "gemini-1.5-flash"}
+{"prompt": "양자역학의 기본 개념을 설명해줘", "input_tokens": 20, "output_tokens": 1487, "latency_sec": 7.371, "ai_difficulty": 3.4, "chars_per_token": 3.077, "model_id": "gpt-4o-mini"}
+{"prompt": "머신러닝를 3문장으로 요약해줘 머신러닝를 3문장으로 요약해줘", "input_tokens": 38, "output_tokens": 1959, "latency_sec": 9.805, "ai_difficulty": 3.95, "chars_per_token": 3.193, "model_id": "gemini-1.5-flash"}
+{"prompt": "머신러닝의 기본 개념을 설명해줘", "input_tokens": 20, "output_tokens": 1937, "latency_sec": 9.632, "ai_difficulty": 3.84, "chars_per_token": 3.217, "model_id": "gpt-4o-mini"}
+{"prompt": "양자역학에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 25, "output_tokens": 1423, "latency_sec": 7.253, "ai_difficulty": 3.58, "chars_per_token": 3.044, "model_id": "gpt-4o-mini"}
+{"prompt": "양자역학에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 25, "output_tokens": 1468, "latency_sec": 7.334, "ai_difficulty": 3.14, "chars_per_token": 2.933, "model_id": "gpt-4o"}
+{"prompt": "DNA 복제의 기본 개념을 설명해줘", "input_tokens": 17, "output_tokens": 1389, "latency_sec": 6.811, "ai_difficulty": 3.28, "chars_per_token": 3.118, "model_id": "gpt-4o"}
+{"prompt": "블록체인와 미적분를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 35, "output_tokens": 1666, "latency_sec": 7.993, "ai_difficulty": 3.87, "chars_per_token": 3.331, "model_id": "gemini-1.5-flash"}
+{"prompt": "JSON 형식으로 SNS 감성 분석 데이터 스키마를 설계해줘", "input_tokens": 27, "output_tokens": 1159, "latency_sec": 6.104, "ai_difficulty": 3.18, "chars_per_token": 2.766, "model_id": "claude-3-5-haiku"}
+{"prompt": "양자역학를 3문장으로 요약해줘", "input_tokens": 19, "output_tokens": 1537, "latency_sec": 7.883, "ai_difficulty": 3.73, "chars_per_token": 3.213, "model_id": "gpt-4o"}
+{"prompt": "JSON 형식으로 블록체인 데이터 스키마를 설계해줘", "input_tokens": 24, "output_tokens": 1205, "latency_sec": 6.278, "ai_difficulty": 3.2, "chars_per_token": 3.083, "model_id": "gpt-4o"}
+{"prompt": "DNA 복제를 3문장으로 요약해줘 DNA 복제를 3문장으로 요약해줘", "input_tokens": 32, "output_tokens": 1571, "latency_sec": 7.777, "ai_difficulty": 3.35, "chars_per_token": 2.981, "model_id": "gemini-1.5-flash"}
+{"prompt": "블록체인에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 23, "output_tokens": 1679, "latency_sec": 8.269, "ai_difficulty": 3.33, "chars_per_token": 3.142, "model_id": "gpt-4o-mini"}
+{"prompt": "기후 변화와 DNA 복제를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 34, "output_tokens": 1331, "latency_sec": 6.418, "ai_difficulty": 3.49, "chars_per_token": 3.198, "model_id": "gemini-1.5-flash"}
+{"prompt": "일반상대성이론의 기본 개념을 설명해줘", "input_tokens": 22, "output_tokens": 1793, "latency_sec": 8.834, "ai_difficulty": 3.91, "chars_per_token": 3.268, "model_id": "gpt-4o"}
+{"prompt": "JSON 형식으로 DNA 복제 데이터 스키마를 설계해줘", "input_tokens": 22, "output_tokens": 1279, "latency_sec": 6.541, "ai_difficulty": 3.04, "chars_per_token": 3.183, "model_id": "gpt-4o"}
+{"prompt": "미적분와 일반상대성이론를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 37, "output_tokens": 1823, "latency_sec": 8.717, "ai_difficulty": 3.68, "chars_per_token": 3.371, "model_id": "gemini-1.5-flash"}
+{"prompt": "파이썬으로 SNS 감성 분석 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 44, "output_tokens": 1780, "latency_sec": 8.728, "ai_difficulty": 3.92, "chars_per_token": 3.245, "model_id": "gpt-4o-mini"}
+{"prompt": "DNA 복제에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 22, "output_tokens": 1509, "latency_sec": 7.762, "ai_difficulty": 3.64, "chars_per_token": 3.17, "model_id": "gpt-4o"}
+{"prompt": "머신러닝에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 25, "output_tokens": 1827, "latency_sec": 8.962, "ai_difficulty": 3.64, "chars_per_token": 3.062, "model_id": "claude-3-5-haiku"}
+{"prompt": "JSON 형식으로 일반상대성이론 데이터 스키마를 설계해줘 JSON 형식으로 일반상대성이론 데이터 스키마를 설계해줘", "input_tokens": 54, "output_tokens": 1223, "latency_sec": 6.304, "ai_difficulty": 2.98, "chars_per_token": 3.179, "model_id": "gemini-1.5-flash"}
+{"prompt": "일반상대성이론와 DNA 복제를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 38, "output_tokens": 1453, "latency_sec": 7.113, "ai_difficulty": 3.09, "chars_per_token": 3.433, "model_id": "gpt-4o"}
+{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 2219, "latency_sec": 11.292, "ai_difficulty": 4.27, "chars_per_token": 3.557, "model_id": "gpt-4o"}
+{"prompt": "SNS 감성 분석에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 27, "output_tokens": 1462, "latency_sec": 7.192, "ai_difficulty": 3.61, "chars_per_token": 3.078, "model_id": "gpt-4o-mini"}
+{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 2184, "latency_sec": 11.057, "ai_difficulty": 4.08, "chars_per_token": 3.267, "model_id": "claude-3-5-haiku"}
+{"prompt": "파이썬으로 기후 변화 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 40, "output_tokens": 1702, "latency_sec": 8.306, "ai_difficulty": 3.92, "chars_per_token": 3.022, "model_id": "gemini-1.5-flash"}
+{"prompt": "블록체인를 3문장으로 요약해줘", "input_tokens": 17, "output_tokens": 1687, "latency_sec": 8.627, "ai_difficulty": 3.48, "chars_per_token": 3.28, "model_id": "gpt-4o"}
+{"prompt": "DNA 복제에 대해 핵심만 bullet 5개로 정리해줘 DNA 복제에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 44, "output_tokens": 1406, "latency_sec": 7.193, "ai_difficulty": 3.25, "chars_per_token": 3.12, "model_id": "claude-3-5-haiku"}
+{"prompt": "JSON 형식으로 머신러닝 데이터 스키마를 설계해줘 JSON 형식으로 머신러닝 데이터 스키마를 설계해줘", "input_tokens": 50, "output_tokens": 1377, "latency_sec": 7.041, "ai_difficulty": 3.22, "chars_per_token": 3.058, "model_id": "gpt-4o"}
+{"prompt": "DNA 복제에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 22, "output_tokens": 1470, "latency_sec": 7.486, "ai_difficulty": 3.3, "chars_per_token": 2.974, "model_id": "gpt-4o-mini"}
+{"prompt": "기후 변화와 블록체인를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 36, "output_tokens": 1407, "latency_sec": 6.928, "ai_difficulty": 3.39, "chars_per_token": 3.28, "model_id": "gemini-1.5-flash"}
+{"prompt": "미적분를 3문장으로 요약해줘", "input_tokens": 15, "output_tokens": 1935, "latency_sec": 9.439, "ai_difficulty": 3.91, "chars_per_token": 3.097, "model_id": "gemini-1.5-flash"}
+{"prompt": "머신러닝의 기본 개념을 설명해줘", "input_tokens": 20, "output_tokens": 1942, "latency_sec": 9.73, "ai_difficulty": 3.97, "chars_per_token": 3.138, "model_id": "gpt-4o-mini"}
+{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 2304, "latency_sec": 11.63, "ai_difficulty": 3.95, "chars_per_token": 3.321, "model_id": "gemini-1.5-flash"}
+{"prompt": "미적분의 기본 개념을 설명해줘", "input_tokens": 16, "output_tokens": 1949, "latency_sec": 9.519, "ai_difficulty": 4.21, "chars_per_token": 3.505, "model_id": "gpt-4o"}
+{"prompt": "DNA 복제에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 22, "output_tokens": 1461, "latency_sec": 7.255, "ai_difficulty": 3.27, "chars_per_token": 2.874, "model_id": "gemini-1.5-flash"}
+{"prompt": "블록체인를 3문장으로 요약해줘", "input_tokens": 17, "output_tokens": 1613, "latency_sec": 7.828, "ai_difficulty": 3.35, "chars_per_token": 3.116, "model_id": "gpt-4o-mini"}
+{"prompt": "JSON 형식으로 SNS 감성 분석 데이터 스키마를 설계해줘", "input_tokens": 27, "output_tokens": 1124, "latency_sec": 5.786, "ai_difficulty": 2.91, "chars_per_token": 2.909, "model_id": "gemini-1.5-flash"}
+{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 2245, "latency_sec": 11.317, "ai_difficulty": 3.83, "chars_per_token": 3.315, "model_id": "gemini-1.5-flash"}
+{"prompt": "파이썬으로 기후 변화 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 40, "output_tokens": 1724, "latency_sec": 8.429, "ai_difficulty": 3.79, "chars_per_token": 3.146, "model_id": "claude-3-5-haiku"}
+{"prompt": "JSON 형식으로 기후 변화 데이터 스키마를 설계해줘", "input_tokens": 23, "output_tokens": 1103, "latency_sec": 5.839, "ai_difficulty": 2.8, "chars_per_token": 3.06, "model_id": "claude-3-5-haiku"}
+{"prompt": "JSON 형식으로 머신러닝 데이터 스키마를 설계해줘", "input_tokens": 25, "output_tokens": 1491, "latency_sec": 7.97, "ai_difficulty": 3.42, "chars_per_token": 3.261, "model_id": "gpt-4o"}
+{"prompt": "JSON 형식으로 DNA 복제 데이터 스키마를 설계해줘", "input_tokens": 22, "output_tokens": 1388, "latency_sec": 6.951, "ai_difficulty": 3.26, "chars_per_token": 3.129, "model_id": "gemini-1.5-flash"}
+{"prompt": "DNA 복제의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 30, "output_tokens": 1187, "latency_sec": 6.354, "ai_difficulty": 3.05, "chars_per_token": 3.224, "model_id": "claude-3-5-haiku"}
+{"prompt": "JSON 형식으로 머신러닝 데이터 스키마를 설계해줘", "input_tokens": 25, "output_tokens": 1467, "latency_sec": 7.399, "ai_difficulty": 3.27, "chars_per_token": 3.01, "model_id": "gpt-4o"}
+{"prompt": "머신러닝의 기본 개념을 설명해줘 머신러닝의 기본 개념을 설명해줘", "input_tokens": 40, "output_tokens": 1896, "latency_sec": 9.491, "ai_difficulty": 3.93, "chars_per_token": 3.166, "model_id": "gpt-4o"}
+{"prompt": "블록체인의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 31, "output_tokens": 1229, "latency_sec": 6.459, "ai_difficulty": 3.55, "chars_per_token": 3.273, "model_id": "gpt-4o"}
+{"prompt": "일반상대성이론의 기본 개념을 설명해줘", "input_tokens": 22, "output_tokens": 1856, "latency_sec": 9.5, "ai_difficulty": 4.06, "chars_per_token": 3.277, "model_id": "gemini-1.5-flash"}
+{"prompt": "첨부한 논문을 분석하고 비판해줘 첨부한 논문을 분석하고 비판해줘", "input_tokens": 42, "output_tokens": 2327, "latency_sec": 11.575, "ai_difficulty": 4.28, "chars_per_token": 3.227, "model_id": "gemini-1.5-flash"}
+{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 2271, "latency_sec": 11.572, "ai_difficulty": 3.87, "chars_per_token": 3.288, "model_id": "gpt-4o"}
+{"prompt": "DNA 복제의 기본 개념을 설명해줘", "input_tokens": 17, "output_tokens": 1435, "latency_sec": 7.288, "ai_difficulty": 3.67, "chars_per_token": 2.854, "model_id": "gemini-1.5-flash"}
+{"prompt": "양자역학에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 25, "output_tokens": 1488, "latency_sec": 7.549, "ai_difficulty": 3.36, "chars_per_token": 3.159, "model_id": "claude-3-5-haiku"}
+{"prompt": "머신러닝의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 33, "output_tokens": 1531, "latency_sec": 7.645, "ai_difficulty": 3.56, "chars_per_token": 3.157, "model_id": "claude-3-5-haiku"}
+{"prompt": "파이썬으로 미적분 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 40, "output_tokens": 1925, "latency_sec": 9.576, "ai_difficulty": 4.2, "chars_per_token": 2.925, "model_id": "claude-3-5-haiku"}
+{"prompt": "SNS 감성 분석와 DNA 복제를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 38, "output_tokens": 1486, "latency_sec": 7.254, "ai_difficulty": 3.51, "chars_per_token": 3.289, "model_id": "claude-3-5-haiku"}
+{"prompt": "블록체인의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 31, "output_tokens": 1214, "latency_sec": 6.096, "ai_difficulty": 3.29, "chars_per_token": 3.001, "model_id": "claude-3-5-haiku"}
+{"prompt": "양자역학와 미적분를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 37, "output_tokens": 1627, "latency_sec": 7.646, "ai_difficulty": 3.24, "chars_per_token": 3.219, "model_id": "gemini-1.5-flash"}
+{"prompt": "머신러닝와 블록체인를 비교해줘. 차이점을 자세히 설명해줘 머신러닝와 블록체인를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 76, "output_tokens": 1664, "latency_sec": 7.778, "ai_difficulty": 3.27, "chars_per_token": 3.287, "model_id": "gemini-1.5-flash"}
+{"prompt": "블록체인의 기본 개념을 설명해줘", "input_tokens": 18, "output_tokens": 1604, "latency_sec": 8.356, "ai_difficulty": 3.67, "chars_per_token": 3.062, "model_id": "gpt-4o-mini"}
+{"prompt": "DNA 복제의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 30, "output_tokens": 1281, "latency_sec": 6.617, "ai_difficulty": 3.4, "chars_per_token": 3.076, "model_id": "claude-3-5-haiku"}
+{"prompt": "일반상대성이론의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 35, "output_tokens": 1571, "latency_sec": 7.685, "ai_difficulty": 3.77, "chars_per_token": 3.127, "model_id": "gpt-4o-mini"}
+{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 2205, "latency_sec": 11.208, "ai_difficulty": 4.0, "chars_per_token": 3.153, "model_id": "gpt-4o-mini"}
+{"prompt": "SNS 감성 분석의 기본 개념을 설명해줘", "input_tokens": 22, "output_tokens": 1327, "latency_sec": 6.757, "ai_difficulty": 3.44, "chars_per_token": 3.008, "model_id": "claude-3-5-haiku"}
+{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 2250, "latency_sec": 11.358, "ai_difficulty": 4.1, "chars_per_token": 3.113, "model_id": "gpt-4o-mini"}
+{"prompt": "파이썬으로 머신러닝 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘 파이썬으로 머신러닝 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 83, "output_tokens": 2241, "latency_sec": 10.636, "ai_difficulty": 4.13, "chars_per_token": 3.027, "model_id": "gpt-4o-mini"}
+{"prompt": "블록체인의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 31, "output_tokens": 1239, "latency_sec": 6.12, "ai_difficulty": 3.63, "chars_per_token": 3.546, "model_id": "gpt-4o"}
+{"prompt": "DNA 복제에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 22, "output_tokens": 1554, "latency_sec": 7.992, "ai_difficulty": 3.5, "chars_per_token": 3.098, "model_id": "gpt-4o-mini"}
+{"prompt": "첨부한 논문을 분석하고 비판해줘 첨부한 논문을 분석하고 비판해줘", "input_tokens": 42, "output_tokens": 2312, "latency_sec": 11.723, "ai_difficulty": 3.94, "chars_per_token": 3.364, "model_id": "gemini-1.5-flash"}
+{"prompt": "일반상대성이론의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 35, "output_tokens": 1539, "latency_sec": 7.491, "ai_difficulty": 3.7, "chars_per_token": 3.097, "model_id": "gpt-4o"}
+{"prompt": "JSON 형식으로 미적분 데이터 스키마를 설계해줘", "input_tokens": 23, "output_tokens": 1427, "latency_sec": 7.269, "ai_difficulty": 3.43, "chars_per_token": 3.234, "model_id": "gpt-4o-mini"}
+{"prompt": "JSON 형식으로 DNA 복제 데이터 스키마를 설계해줘", "input_tokens": 22, "output_tokens": 1329, "latency_sec": 6.78, "ai_difficulty": 3.08, "chars_per_token": 3.196, "model_id": "gpt-4o-mini"}
+{"prompt": "머신러닝와 블록체인를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 38, "output_tokens": 1575, "latency_sec": 7.521, "ai_difficulty": 3.46, "chars_per_token": 3.189, "model_id": "gpt-4o"}
+{"prompt": "블록체인와 머신러닝를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 37, "output_tokens": 1493, "latency_sec": 7.105, "ai_difficulty": 3.29, "chars_per_token": 3.377, "model_id": "claude-3-5-haiku"}
+{"prompt": "블록체인의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 31, "output_tokens": 1184, "latency_sec": 6.399, "ai_difficulty": 2.88, "chars_per_token": 3.237, "model_id": "gemini-1.5-flash"}
+{"prompt": "머신러닝에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 25, "output_tokens": 1896, "latency_sec": 9.429, "ai_difficulty": 3.82, "chars_per_token": 3.03, "model_id": "gemini-1.5-flash"}
+{"prompt": "일반상대성이론를 3문장으로 요약해줘", "input_tokens": 21, "output_tokens": 1853, "latency_sec": 9.419, "ai_difficulty": 3.66, "chars_per_token": 3.275, "model_id": "claude-3-5-haiku"}
+{"prompt": "블록체인를 3문장으로 요약해줘", "input_tokens": 17, "output_tokens": 1651, "latency_sec": 8.419, "ai_difficulty": 3.54, "chars_per_token": 3.222, "model_id": "gpt-4o-mini"}
+{"prompt": "양자역학의 기본 개념을 설명해줘", "input_tokens": 20, "output_tokens": 1396, "latency_sec": 7.321, "ai_difficulty": 3.47, "chars_per_token": 3.492, "model_id": "gpt-4o-mini"}
+{"prompt": "파이썬으로 블록체인 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘 파이썬으로 블록체인 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 81, "output_tokens": 1992, "latency_sec": 9.243, "ai_difficulty": 4.2, "chars_per_token": 2.958, "model_id": "gpt-4o-mini"}
+{"prompt": "기후 변화의 기본 개념을 설명해줘 기후 변화의 기본 개념을 설명해줘", "input_tokens": 36, "output_tokens": 1321, "latency_sec": 6.492, "ai_difficulty": 3.18, "chars_per_token": 3.378, "model_id": "gemini-1.5-flash"}
+{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 2231, "latency_sec": 11.276, "ai_difficulty": 3.81, "chars_per_token": 3.47, "model_id": "gpt-4o-mini"}
+{"prompt": "기후 변화에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 23, "output_tokens": 1506, "latency_sec": 7.532, "ai_difficulty": 3.26, "chars_per_token": 2.775, "model_id": "gpt-4o-mini"}
+{"prompt": "기후 변화와 블록체인를 비교해줘. 차이점을 자세히 설명해줘 기후 변화와 블록체인를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 72, "output_tokens": 1748, "latency_sec": 8.109, "ai_difficulty": 3.26, "chars_per_token": 3.216, "model_id": "claude-3-5-haiku"}
+{"prompt": "미적분와 머신러닝를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 35, "output_tokens": 1981, "latency_sec": 9.125, "ai_difficulty": 3.74, "chars_per_token": 3.247, "model_id": "gpt-4o-mini"}
+{"prompt": "미적분를 3문장으로 요약해줘", "input_tokens": 15, "output_tokens": 1847, "latency_sec": 9.601, "ai_difficulty": 3.6, "chars_per_token": 3.11, "model_id": "gemini-1.5-flash"}
+{"prompt": "SNS 감성 분석와 일반상대성이론를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 43, "output_tokens": 1483, "latency_sec": 6.983, "ai_difficulty": 3.28, "chars_per_token": 3.007, "model_id": "gemini-1.5-flash"}
+{"prompt": "첨부한 논문을 분석하고 비판해줘 첨부한 논문을 분석하고 비판해줘", "input_tokens": 42, "output_tokens": 2273, "latency_sec": 11.499, "ai_difficulty": 3.94, "chars_per_token": 3.456, "model_id": "gemini-1.5-flash"}
+{"prompt": "미적분에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 21, "output_tokens": 1802, "latency_sec": 8.998, "ai_difficulty": 3.62, "chars_per_token": 2.997, "model_id": "gpt-4o"}
+{"prompt": "양자역학의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 33, "output_tokens": 1296, "latency_sec": 6.484, "ai_difficulty": 3.48, "chars_per_token": 3.374, "model_id": "gpt-4o"}
+{"prompt": "DNA 복제의 역사, 원리, 응용을 모두 자세히 설명해줘 DNA 복제의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 60, "output_tokens": 1522, "latency_sec": 7.406, "ai_difficulty": 3.49, "chars_per_token": 3.013, "model_id": "gpt-4o-mini"}
+{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 2234, "latency_sec": 11.361, "ai_difficulty": 4.24, "chars_per_token": 3.361, "model_id": "claude-3-5-haiku"}
+{"prompt": "미적분의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 29, "output_tokens": 1824, "latency_sec": 8.797, "ai_difficulty": 3.35, "chars_per_token": 2.999, "model_id": "gpt-4o"}
+{"prompt": "첨부한 논문을 분석하고 비판해줘 첨부한 논문을 분석하고 비판해줘", "input_tokens": 42, "output_tokens": 2329, "latency_sec": 11.779, "ai_difficulty": 4.32, "chars_per_token": 3.302, "model_id": "gemini-1.5-flash"}
+{"prompt": "블록체인를 3문장으로 요약해줘", "input_tokens": 17, "output_tokens": 1724, "latency_sec": 8.562, "ai_difficulty": 3.38, "chars_per_token": 3.255, "model_id": "gemini-1.5-flash"}
+{"prompt": "일반상대성이론와 SNS 감성 분석를 비교해줘. 차이점을 자세히 설명해줘 일반상대성이론와 SNS 감성 분석를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 86, "output_tokens": 1797, "latency_sec": 8.415, "ai_difficulty": 3.35, "chars_per_token": 3.372, "model_id": "gemini-1.5-flash"}
+{"prompt": "기후 변화에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 23, "output_tokens": 1428, "latency_sec": 7.087, "ai_difficulty": 3.29, "chars_per_token": 3.054, "model_id": "gemini-1.5-flash"}
+{"prompt": "SNS 감성 분석에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 27, "output_tokens": 1503, "latency_sec": 7.368, "ai_difficulty": 3.42, "chars_per_token": 3.246, "model_id": "claude-3-5-haiku"}
+{"prompt": "머신러닝와 일반상대성이론를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 41, "output_tokens": 1578, "latency_sec": 7.448, "ai_difficulty": 3.17, "chars_per_token": 3.315, "model_id": "gemini-1.5-flash"}
+{"prompt": "양자역학를 3문장으로 요약해줘", "input_tokens": 19, "output_tokens": 1594, "latency_sec": 8.114, "ai_difficulty": 3.55, "chars_per_token": 3.337, "model_id": "gemini-1.5-flash"}
+{"prompt": "양자역학의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 33, "output_tokens": 1259, "latency_sec": 6.416, "ai_difficulty": 2.85, "chars_per_token": 3.165, "model_id": "gemini-1.5-flash"}
+{"prompt": "DNA 복제의 기본 개념을 설명해줘 DNA 복제의 기본 개념을 설명해줘", "input_tokens": 34, "output_tokens": 1358, "latency_sec": 7.125, "ai_difficulty": 3.42, "chars_per_token": 3.271, "model_id": "gemini-1.5-flash"}
+{"prompt": "기후 변화에 대해 핵심만 bullet 5개로 정리해줘 기후 변화에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 46, "output_tokens": 1445, "latency_sec": 7.318, "ai_difficulty": 3.09, "chars_per_token": 3.011, "model_id": "gpt-4o"}
+{"prompt": "JSON 형식으로 DNA 복제 데이터 스키마를 설계해줘", "input_tokens": 22, "output_tokens": 1297, "latency_sec": 6.488, "ai_difficulty": 3.68, "chars_per_token": 3.478, "model_id": "gemini-1.5-flash"}
+{"prompt": "SNS 감성 분석와 기후 변화를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 39, "output_tokens": 1546, "latency_sec": 7.506, "ai_difficulty": 3.28, "chars_per_token": 3.003, "model_id": "claude-3-5-haiku"}
+{"prompt": "JSON 형식으로 머신러닝 데이터 스키마를 설계해줘", "input_tokens": 25, "output_tokens": 1527, "latency_sec": 7.854, "ai_difficulty": 3.4, "chars_per_token": 3.159, "model_id": "gpt-4o-mini"}
+{"prompt": "미적분와 DNA 복제를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 32, "output_tokens": 1570, "latency_sec": 7.479, "ai_difficulty": 3.5, "chars_per_token": 3.139, "model_id": "gpt-4o"}
+{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 2257, "latency_sec": 11.61, "ai_difficulty": 4.14, "chars_per_token": 3.455, "model_id": "gemini-1.5-flash"}
+{"prompt": "미적분의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 29, "output_tokens": 1809, "latency_sec": 8.98, "ai_difficulty": 3.97, "chars_per_token": 3.29, "model_id": "gpt-4o-mini"}
+{"prompt": "일반상대성이론와 DNA 복제를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 38, "output_tokens": 1480, "latency_sec": 7.182, "ai_difficulty": 3.48, "chars_per_token": 3.038, "model_id": "claude-3-5-haiku"}
+{"prompt": "기후 변화의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 31, "output_tokens": 1258, "latency_sec": 6.196, "ai_difficulty": 3.32, "chars_per_token": 2.944, "model_id": "claude-3-5-haiku"}
+{"prompt": "일반상대성이론와 DNA 복제를 비교해줘. 차이점을 자세히 설명해줘 일반상대성이론와 DNA 복제를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 76, "output_tokens": 1758, "latency_sec": 8.261, "ai_difficulty": 3.48, "chars_per_token": 3.002, "model_id": "gemini-1.5-flash"}
+{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 2166, "latency_sec": 11.016, "ai_difficulty": 4.13, "chars_per_token": 3.22, "model_id": "gpt-4o"}
+{"prompt": "JSON 형식으로 SNS 감성 분석 데이터 스키마를 설계해줘", "input_tokens": 27, "output_tokens": 1176, "latency_sec": 5.865, "ai_difficulty": 3.43, "chars_per_token": 2.784, "model_id": "gemini-1.5-flash"}
+{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 2206, "latency_sec": 11.248, "ai_difficulty": 3.94, "chars_per_token": 3.116, "model_id": "gemini-1.5-flash"}
+{"prompt": "JSON 형식으로 일반상대성이론 데이터 스키마를 설계해줘", "input_tokens": 27, "output_tokens": 1196, "latency_sec": 6.085, "ai_difficulty": 3.28, "chars_per_token": 3.19, "model_id": "claude-3-5-haiku"}
+{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 2247, "latency_sec": 11.605, "ai_difficulty": 4.27, "chars_per_token": 3.248, "model_id": "gpt-4o-mini"}
+{"prompt": "JSON 형식으로 머신러닝 데이터 스키마를 설계해줘 JSON 형식으로 머신러닝 데이터 스키마를 설계해줘", "input_tokens": 50, "output_tokens": 1419, "latency_sec": 6.847, "ai_difficulty": 3.11, "chars_per_token": 3.68, "model_id": "gemini-1.5-flash"}
+{"prompt": "DNA 복제를 3문장으로 요약해줘", "input_tokens": 16, "output_tokens": 1645, "latency_sec": 8.28, "ai_difficulty": 3.57, "chars_per_token": 3.362, "model_id": "claude-3-5-haiku"}
+{"prompt": "일반상대성이론의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 35, "output_tokens": 1555, "latency_sec": 7.541, "ai_difficulty": 3.34, "chars_per_token": 3.159, "model_id": "gpt-4o"}
+{"prompt": "SNS 감성 분석에 대해 핵심만 bullet 5개로 정리해줘 SNS 감성 분석에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 54, "output_tokens": 1544, "latency_sec": 7.367, "ai_difficulty": 3.66, "chars_per_token": 3.026, "model_id": "gpt-4o"}
+{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 2285, "latency_sec": 11.347, "ai_difficulty": 3.92, "chars_per_token": 3.103, "model_id": "claude-3-5-haiku"}
+{"prompt": "기후 변화의 역사, 원리, 응용을 모두 자세히 설명해줘 기후 변화의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 62, "output_tokens": 1551, "latency_sec": 7.335, "ai_difficulty": 3.27, "chars_per_token": 3.294, "model_id": "claude-3-5-haiku"}
+{"prompt": "JSON 형식으로 블록체인 데이터 스키마를 설계해줘", "input_tokens": 24, "output_tokens": 1329, "latency_sec": 6.593, "ai_difficulty": 3.66, "chars_per_token": 3.365, "model_id": "claude-3-5-haiku"}
+{"prompt": "기후 변화와 머신러닝를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 37, "output_tokens": 1578, "latency_sec": 7.37, "ai_difficulty": 3.23, "chars_per_token": 3.335, "model_id": "gpt-4o"}
+{"prompt": "JSON 형식으로 DNA 복제 데이터 스키마를 설계해줘 JSON 형식으로 DNA 복제 데이터 스키마를 설계해줘", "input_tokens": 44, "output_tokens": 1255, "latency_sec": 6.158, "ai_difficulty": 3.67, "chars_per_token": 3.081, "model_id": "gpt-4o"}
+{"prompt": "JSON 형식으로 블록체인 데이터 스키마를 설계해줘", "input_tokens": 24, "output_tokens": 1158, "latency_sec": 6.34, "ai_difficulty": 3.56, "chars_per_token": 2.976, "model_id": "claude-3-5-haiku"}
+{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 2253, "latency_sec": 11.587, "ai_difficulty": 4.12, "chars_per_token": 3.208, "model_id": "gemini-1.5-flash"}
+{"prompt": "머신러닝를 3문장으로 요약해줘", "input_tokens": 19, "output_tokens": 1901, "latency_sec": 9.473, "ai_difficulty": 3.84, "chars_per_token": 3.262, "model_id": "gpt-4o"}
+{"prompt": "JSON 형식으로 미적분 데이터 스키마를 설계해줘", "input_tokens": 23, "output_tokens": 1489, "latency_sec": 7.534, "ai_difficulty": 3.48, "chars_per_token": 3.176, "model_id": "gemini-1.5-flash"}
+{"prompt": "양자역학와 DNA 복제를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 36, "output_tokens": 1425, "latency_sec": 7.027, "ai_difficulty": 3.35, "chars_per_token": 2.876, "model_id": "gpt-4o"}
+{"prompt": "미적분와 일반상대성이론를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 37, "output_tokens": 1853, "latency_sec": 8.504, "ai_difficulty": 3.81, "chars_per_token": 3.38, "model_id": "gemini-1.5-flash"}
+{"prompt": "파이썬으로 양자역학 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 42, "output_tokens": 1751, "latency_sec": 8.538, "ai_difficulty": 3.93, "chars_per_token": 3.047, "model_id": "gpt-4o"}
+{"prompt": "파이썬으로 SNS 감성 분석 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 44, "output_tokens": 1718, "latency_sec": 8.293, "ai_difficulty": 3.67, "chars_per_token": 3.384, "model_id": "gpt-4o-mini"}
+{"prompt": "머신러닝를 3문장으로 요약해줘", "input_tokens": 19, "output_tokens": 1982, "latency_sec": 9.911, "ai_difficulty": 4.17, "chars_per_token": 3.201, "model_id": "gpt-4o-mini"}
+{"prompt": "파이썬으로 블록체인 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 41, "output_tokens": 1784, "latency_sec": 8.626, "ai_difficulty": 3.65, "chars_per_token": 3.045, "model_id": "gemini-1.5-flash"}
+{"prompt": "일반상대성이론에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 27, "output_tokens": 1634, "latency_sec": 8.093, "ai_difficulty": 3.77, "chars_per_token": 3.138, "model_id": "gpt-4o-mini"}
+{"prompt": "기후 변화의 기본 개념을 설명해줘", "input_tokens": 18, "output_tokens": 1339, "latency_sec": 6.886, "ai_difficulty": 3.31, "chars_per_token": 3.163, "model_id": "gpt-4o"}
+{"prompt": "양자역학를 3문장으로 요약해줘 양자역학를 3문장으로 요약해줘", "input_tokens": 38, "output_tokens": 1542, "latency_sec": 7.404, "ai_difficulty": 3.47, "chars_per_token": 3.341, "model_id": "gpt-4o-mini"}
+{"prompt": "기후 변화를 3문장으로 요약해줘 기후 변화를 3문장으로 요약해줘", "input_tokens": 34, "output_tokens": 1527, "latency_sec": 7.655, "ai_difficulty": 3.15, "chars_per_token": 3.254, "model_id": "claude-3-5-haiku"}
+{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 2246, "latency_sec": 11.329, "ai_difficulty": 4.26, "chars_per_token": 3.206, "model_id": "claude-3-5-haiku"}
+{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 2298, "latency_sec": 11.448, "ai_difficulty": 4.34, "chars_per_token": 3.476, "model_id": "claude-3-5-haiku"}
+{"prompt": "SNS 감성 분석의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 35, "output_tokens": 1375, "latency_sec": 6.814, "ai_difficulty": 3.11, "chars_per_token": 3.098, "model_id": "gpt-4o-mini"}
+{"prompt": "JSON 형식으로 일반상대성이론 데이터 스키마를 설계해줘", "input_tokens": 27, "output_tokens": 1200, "latency_sec": 5.888, "ai_difficulty": 3.1, "chars_per_token": 3.102, "model_id": "gpt-4o-mini"}
+{"prompt": "미적분의 기본 개념을 설명해줘 미적분의 기본 개념을 설명해줘", "input_tokens": 34, "output_tokens": 1986, "latency_sec": 10.021, "ai_difficulty": 4.31, "chars_per_token": 3.574, "model_id": "gpt-4o-mini"}
+{"prompt": "머신러닝의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 33, "output_tokens": 1529, "latency_sec": 7.607, "ai_difficulty": 3.68, "chars_per_token": 3.006, "model_id": "gpt-4o-mini"}
+{"prompt": "일반상대성이론의 기본 개념을 설명해줘", "input_tokens": 22, "output_tokens": 1915, "latency_sec": 9.391, "ai_difficulty": 4.06, "chars_per_token": 3.35, "model_id": "claude-3-5-haiku"}
+{"prompt": "DNA 복제를 3문장으로 요약해줘", "input_tokens": 16, "output_tokens": 1603, "latency_sec": 8.127, "ai_difficulty": 3.38, "chars_per_token": 3.039, "model_id": "gpt-4o"}
+{"prompt": "JSON 형식으로 DNA 복제 데이터 스키마를 설계해줘", "input_tokens": 22, "output_tokens": 1333, "latency_sec": 6.599, "ai_difficulty": 2.94, "chars_per_token": 2.976, "model_id": "gpt-4o"}
+{"prompt": "기후 변화의 기본 개념을 설명해줘", "input_tokens": 18, "output_tokens": 1337, "latency_sec": 7.115, "ai_difficulty": 3.69, "chars_per_token": 2.965, "model_id": "gpt-4o-mini"}
+{"prompt": "SNS 감성 분석의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 35, "output_tokens": 1361, "latency_sec": 6.775, "ai_difficulty": 3.87, "chars_per_token": 2.997, "model_id": "gpt-4o"}
+{"prompt": "양자역학를 3문장으로 요약해줘", "input_tokens": 19, "output_tokens": 1611, "latency_sec": 7.975, "ai_difficulty": 3.5, "chars_per_token": 3.112, "model_id": "gpt-4o-mini"}
+{"prompt": "일반상대성이론와 기후 변화를 비교해줘. 차이점을 자세히 설명해줘 일반상대성이론와 기후 변화를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 78, "output_tokens": 1761, "latency_sec": 8.103, "ai_difficulty": 3.75, "chars_per_token": 3.206, "model_id": "claude-3-5-haiku"}
+{"prompt": "기후 변화에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 23, "output_tokens": 1475, "latency_sec": 7.474, "ai_difficulty": 3.52, "chars_per_token": 3.291, "model_id": "gpt-4o-mini"}
+{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 2245, "latency_sec": 11.48, "ai_difficulty": 3.81, "chars_per_token": 3.459, "model_id": "gemini-1.5-flash"}
+{"prompt": "블록체인를 3문장으로 요약해줘", "input_tokens": 17, "output_tokens": 1725, "latency_sec": 8.795, "ai_difficulty": 3.55, "chars_per_token": 3.471, "model_id": "gpt-4o-mini"}
+{"prompt": "파이썬으로 DNA 복제 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘 파이썬으로 DNA 복제 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 77, "output_tokens": 2061, "latency_sec": 9.925, "ai_difficulty": 3.64, "chars_per_token": 3.007, "model_id": "claude-3-5-haiku"}
+{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 2205, "latency_sec": 11.185, "ai_difficulty": 4.1, "chars_per_token": 3.298, "model_id": "gpt-4o"}
+{"prompt": "미적분와 머신러닝를 비교해줘. 차이점을 자세히 설명해줘 미적분와 머신러닝를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 72, "output_tokens": 1959, "latency_sec": 8.927, "ai_difficulty": 3.55, "chars_per_token": 3.072, "model_id": "claude-3-5-haiku"}
+{"prompt": "미적분와 양자역학를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 35, "output_tokens": 1612, "latency_sec": 7.467, "ai_difficulty": 3.75, "chars_per_token": 3.399, "model_id": "claude-3-5-haiku"}
+{"prompt": "미적분와 블록체인를 비교해줘. 차이점을 자세히 설명해줘 미적분와 블록체인를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 70, "output_tokens": 1894, "latency_sec": 8.731, "ai_difficulty": 3.66, "chars_per_token": 3.056, "model_id": "gemini-1.5-flash"}
+{"prompt": "일반상대성이론의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 35, "output_tokens": 1550, "latency_sec": 7.817, "ai_difficulty": 3.64, "chars_per_token": 3.173, "model_id": "gpt-4o"}
+{"prompt": "블록체인를 3문장으로 요약해줘", "input_tokens": 17, "output_tokens": 1647, "latency_sec": 8.345, "ai_difficulty": 3.5, "chars_per_token": 3.355, "model_id": "gpt-4o"}
+{"prompt": "기후 변화의 기본 개념을 설명해줘", "input_tokens": 18, "output_tokens": 1388, "latency_sec": 6.948, "ai_difficulty": 3.18, "chars_per_token": 3.169, "model_id": "claude-3-5-haiku"}
+{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 2325, "latency_sec": 11.78, "ai_difficulty": 3.95, "chars_per_token": 3.526, "model_id": "gemini-1.5-flash"}
+{"prompt": "머신러닝에 대해 핵심만 bullet 5개로 정리해줘 머신러닝에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 50, "output_tokens": 1687, "latency_sec": 8.201, "ai_difficulty": 3.87, "chars_per_token": 2.743, "model_id": "gpt-4o-mini"}
+{"prompt": "파이썬으로 기후 변화 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 40, "output_tokens": 1750, "latency_sec": 8.582, "ai_difficulty": 3.71, "chars_per_token": 3.199, "model_id": "claude-3-5-haiku"}
+{"prompt": "DNA 복제의 기본 개념을 설명해줘", "input_tokens": 17, "output_tokens": 1479, "latency_sec": 7.97, "ai_difficulty": 3.57, "chars_per_token": 2.987, "model_id": "claude-3-5-haiku"}
+{"prompt": "첨부한 논문을 분석하고 비판해줘 첨부한 논문을 분석하고 비판해줘", "input_tokens": 42, "output_tokens": 2347, "latency_sec": 11.789, "ai_difficulty": 4.11, "chars_per_token": 3.239, "model_id": "gpt-4o"}
+{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 2273, "latency_sec": 11.412, "ai_difficulty": 4.29, "chars_per_token": 3.286, "model_id": "gpt-4o"}
+{"prompt": "DNA 복제와 양자역학를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 36, "output_tokens": 1472, "latency_sec": 7.05, "ai_difficulty": 3.36, "chars_per_token": 3.233, "model_id": "gpt-4o"}
+{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 2301, "latency_sec": 11.985, "ai_difficulty": 3.86, "chars_per_token": 2.935, "model_id": "claude-3-5-haiku"}
+{"prompt": "파이썬으로 일반상대성이론 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 44, "output_tokens": 1833, "latency_sec": 8.904, "ai_difficulty": 3.76, "chars_per_token": 2.732, "model_id": "gemini-1.5-flash"}
+{"prompt": "일반상대성이론의 기본 개념을 설명해줘", "input_tokens": 22, "output_tokens": 1844, "latency_sec": 9.129, "ai_difficulty": 3.43, "chars_per_token": 3.139, "model_id": "gpt-4o"}
+{"prompt": "양자역학에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 25, "output_tokens": 1455, "latency_sec": 7.534, "ai_difficulty": 3.79, "chars_per_token": 2.993, "model_id": "claude-3-5-haiku"}
+{"prompt": "JSON 형식으로 미적분 데이터 스키마를 설계해줘", "input_tokens": 23, "output_tokens": 1434, "latency_sec": 7.195, "ai_difficulty": 3.5, "chars_per_token": 2.9, "model_id": "gpt-4o-mini"}
+{"prompt": "블록체인의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 31, "output_tokens": 1272, "latency_sec": 6.395, "ai_difficulty": 3.05, "chars_per_token": 3.309, "model_id": "gpt-4o-mini"}
+{"prompt": "JSON 형식으로 머신러닝 데이터 스키마를 설계해줘", "input_tokens": 25, "output_tokens": 1478, "latency_sec": 7.483, "ai_difficulty": 3.63, "chars_per_token": 3.158, "model_id": "gpt-4o-mini"}
+{"prompt": "DNA 복제와 일반상대성이론를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 38, "output_tokens": 1464, "latency_sec": 7.131, "ai_difficulty": 3.77, "chars_per_token": 3.03, "model_id": "claude-3-5-haiku"}
+{"prompt": "JSON 형식으로 미적분 데이터 스키마를 설계해줘", "input_tokens": 23, "output_tokens": 1490, "latency_sec": 7.821, "ai_difficulty": 3.48, "chars_per_token": 3.191, "model_id": "gpt-4o"}
+{"prompt": "파이썬으로 기후 변화 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 40, "output_tokens": 1720, "latency_sec": 8.531, "ai_difficulty": 3.5, "chars_per_token": 3.186, "model_id": "gemini-1.5-flash"}
+{"prompt": "첨부한 논문을 분석하고 비판해줘 첨부한 논문을 분석하고 비판해줘", "input_tokens": 42, "output_tokens": 2407, "latency_sec": 12.071, "ai_difficulty": 3.96, "chars_per_token": 3.119, "model_id": "gpt-4o-mini"}
+{"prompt": "머신러닝의 기본 개념을 설명해줘", "input_tokens": 20, "output_tokens": 1944, "latency_sec": 9.634, "ai_difficulty": 4.21, "chars_per_token": 3.433, "model_id": "gemini-1.5-flash"}
+{"prompt": "JSON 형식으로 SNS 감성 분석 데이터 스키마를 설계해줘", "input_tokens": 27, "output_tokens": 1116, "latency_sec": 5.894, "ai_difficulty": 3.01, "chars_per_token": 3.126, "model_id": "gpt-4o-mini"}
+{"prompt": "블록체인를 3문장으로 요약해줘", "input_tokens": 17, "output_tokens": 1663, "latency_sec": 8.454, "ai_difficulty": 3.66, "chars_per_token": 3.027, "model_id": "gpt-4o-mini"}
+{"prompt": "기후 변화에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 23, "output_tokens": 1517, "latency_sec": 7.35, "ai_difficulty": 3.2, "chars_per_token": 3.132, "model_id": "gemini-1.5-flash"}
+{"prompt": "파이썬으로 블록체인 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘 파이썬으로 블록체인 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 81, "output_tokens": 2105, "latency_sec": 9.825, "ai_difficulty": 3.52, "chars_per_token": 3.068, "model_id": "gpt-4o"}
+{"prompt": "블록체인와 일반상대성이론를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 39, "output_tokens": 1556, "latency_sec": 7.53, "ai_difficulty": 3.33, "chars_per_token": 3.3, "model_id": "gpt-4o-mini"}
+{"prompt": "머신러닝의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 33, "output_tokens": 1494, "latency_sec": 7.863, "ai_difficulty": 3.63, "chars_per_token": 3.151, "model_id": "gemini-1.5-flash"}
+{"prompt": "DNA 복제의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 30, "output_tokens": 1207, "latency_sec": 6.192, "ai_difficulty": 3.09, "chars_per_token": 2.9, "model_id": "gemini-1.5-flash"}
+{"prompt": "기후 변화와 일반상대성이론를 비교해줘. 차이점을 자세히 설명해줘 기후 변화와 일반상대성이론를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 78, "output_tokens": 1739, "latency_sec": 7.94, "ai_difficulty": 4.02, "chars_per_token": 3.105, "model_id": "gpt-4o-mini"}
+{"prompt": "DNA 복제를 3문장으로 요약해줘", "input_tokens": 16, "output_tokens": 1547, "latency_sec": 7.736, "ai_difficulty": 3.42, "chars_per_token": 3.104, "model_id": "gemini-1.5-flash"}
+{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 2297, "latency_sec": 11.46, "ai_difficulty": 4.24, "chars_per_token": 3.311, "model_id": "claude-3-5-haiku"}
+{"prompt": "미적분에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 21, "output_tokens": 1819, "latency_sec": 9.148, "ai_difficulty": 3.5, "chars_per_token": 3.057, "model_id": "gpt-4o-mini"}
+{"prompt": "파이썬으로 일반상대성이론 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 44, "output_tokens": 1771, "latency_sec": 8.826, "ai_difficulty": 3.8, "chars_per_token": 3.249, "model_id": "gpt-4o-mini"}
+{"prompt": "파이썬으로 블록체인 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 41, "output_tokens": 1629, "latency_sec": 8.163, "ai_difficulty": 3.36, "chars_per_token": 3.062, "model_id": "gpt-4o-mini"}
+{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 2196, "latency_sec": 11.363, "ai_difficulty": 3.77, "chars_per_token": 3.229, "model_id": "gpt-4o"}
+{"prompt": "파이썬으로 머신러닝 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 42, "output_tokens": 1832, "latency_sec": 9.115, "ai_difficulty": 3.83, "chars_per_token": 2.962, "model_id": "gemini-1.5-flash"}
+{"prompt": "양자역학의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 33, "output_tokens": 1256, "latency_sec": 6.396, "ai_difficulty": 3.52, "chars_per_token": 3.138, "model_id": "claude-3-5-haiku"}
+{"prompt": "일반상대성이론에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 27, "output_tokens": 1621, "latency_sec": 7.954, "ai_difficulty": 3.54, "chars_per_token": 3.149, "model_id": "gpt-4o"}
+{"prompt": "파이썬으로 머신러닝 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 42, "output_tokens": 1838, "latency_sec": 9.023, "ai_difficulty": 4.17, "chars_per_token": 3.03, "model_id": "gemini-1.5-flash"}
+{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 2178, "latency_sec": 10.916, "ai_difficulty": 3.95, "chars_per_token": 3.029, "model_id": "claude-3-5-haiku"}
+{"prompt": "기후 변화의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 31, "output_tokens": 1233, "latency_sec": 6.392, "ai_difficulty": 2.92, "chars_per_token": 3.133, "model_id": "gpt-4o-mini"}
+{"prompt": "DNA 복제의 기본 개념을 설명해줘", "input_tokens": 17, "output_tokens": 1445, "latency_sec": 7.456, "ai_difficulty": 3.69, "chars_per_token": 3.09, "model_id": "claude-3-5-haiku"}
+{"prompt": "SNS 감성 분석를 3문장으로 요약해줘 SNS 감성 분석를 3문장으로 요약해줘", "input_tokens": 42, "output_tokens": 1628, "latency_sec": 7.667, "ai_difficulty": 3.74, "chars_per_token": 2.83, "model_id": "gemini-1.5-flash"}
+{"prompt": "일반상대성이론에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 27, "output_tokens": 1664, "latency_sec": 8.238, "ai_difficulty": 3.46, "chars_per_token": 3.163, "model_id": "gpt-4o-mini"}
+{"prompt": "파이썬으로 DNA 복제 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 39, "output_tokens": 1710, "latency_sec": 8.306, "ai_difficulty": 3.84, "chars_per_token": 2.978, "model_id": "claude-3-5-haiku"}
+{"prompt": "첨부한 논문을 분석하고 비판해줘 첨부한 논문을 분석하고 비판해줘", "input_tokens": 42, "output_tokens": 2365, "latency_sec": 11.84, "ai_difficulty": 4.24, "chars_per_token": 3.002, "model_id": "gpt-4o"}
+{"prompt": "양자역학에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 25, "output_tokens": 1478, "latency_sec": 7.305, "ai_difficulty": 3.47, "chars_per_token": 2.926, "model_id": "claude-3-5-haiku"}
+{"prompt": "블록체인를 3문장으로 요약해줘", "input_tokens": 17, "output_tokens": 1700, "latency_sec": 8.401, "ai_difficulty": 3.73, "chars_per_token": 3.23, "model_id": "gpt-4o"}
+{"prompt": "기후 변화와 SNS 감성 분석를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 39, "output_tokens": 1461, "latency_sec": 6.934, "ai_difficulty": 3.44, "chars_per_token": 3.134, "model_id": "gemini-1.5-flash"}
+{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 2197, "latency_sec": 11.235, "ai_difficulty": 4.15, "chars_per_token": 3.45, "model_id": "gpt-4o-mini"}
+{"prompt": "JSON 형식으로 SNS 감성 분석 데이터 스키마를 설계해줘", "input_tokens": 27, "output_tokens": 1179, "latency_sec": 6.275, "ai_difficulty": 2.77, "chars_per_token": 3.077, "model_id": "gpt-4o-mini"}
+{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 2279, "latency_sec": 11.57, "ai_difficulty": 4.0, "chars_per_token": 3.277, "model_id": "claude-3-5-haiku"}
+{"prompt": "파이썬으로 미적분 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 40, "output_tokens": 1917, "latency_sec": 9.261, "ai_difficulty": 4.02, "chars_per_token": 3.177, "model_id": "claude-3-5-haiku"}
+{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 2236, "latency_sec": 11.608, "ai_difficulty": 3.87, "chars_per_token": 3.181, "model_id": "gpt-4o"}
+{"prompt": "블록체인에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 23, "output_tokens": 1677, "latency_sec": 8.651, "ai_difficulty": 3.61, "chars_per_token": 3.03, "model_id": "gpt-4o"}
+{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 2271, "latency_sec": 11.64, "ai_difficulty": 3.99, "chars_per_token": 3.225, "model_id": "claude-3-5-haiku"}
+{"prompt": "미적분의 기본 개념을 설명해줘", "input_tokens": 16, "output_tokens": 1993, "latency_sec": 9.894, "ai_difficulty": 3.79, "chars_per_token": 3.323, "model_id": "claude-3-5-haiku"}
+{"prompt": "JSON 형식으로 일반상대성이론 데이터 스키마를 설계해줘", "input_tokens": 27, "output_tokens": 1165, "latency_sec": 5.97, "ai_difficulty": 2.99, "chars_per_token": 2.98, "model_id": "claude-3-5-haiku"}
+{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 2229, "latency_sec": 11.264, "ai_difficulty": 4.07, "chars_per_token": 3.087, "model_id": "gpt-4o"}
+{"prompt": "머신러닝를 3문장으로 요약해줘", "input_tokens": 19, "output_tokens": 1898, "latency_sec": 9.508, "ai_difficulty": 3.81, "chars_per_token": 3.252, "model_id": "gemini-1.5-flash"}
+{"prompt": "머신러닝에 대해 핵심만 bullet 5개로 정리해줘 머신러닝에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 50, "output_tokens": 1721, "latency_sec": 8.474, "ai_difficulty": 3.48, "chars_per_token": 2.97, "model_id": "gpt-4o-mini"}
+{"prompt": "양자역학와 SNS 감성 분석를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 41, "output_tokens": 1353, "latency_sec": 6.663, "ai_difficulty": 3.27, "chars_per_token": 3.203, "model_id": "gpt-4o"}
+{"prompt": "SNS 감성 분석의 기본 개념을 설명해줘", "input_tokens": 22, "output_tokens": 1349, "latency_sec": 7.122, "ai_difficulty": 3.65, "chars_per_token": 3.251, "model_id": "gpt-4o-mini"}
+{"prompt": "일반상대성이론의 기본 개념을 설명해줘", "input_tokens": 22, "output_tokens": 1764, "latency_sec": 8.91, "ai_difficulty": 3.93, "chars_per_token": 3.234, "model_id": "claude-3-5-haiku"}
+{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 2180, "latency_sec": 11.227, "ai_difficulty": 3.94, "chars_per_token": 3.1, "model_id": "gemini-1.5-flash"}
+{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 2342, "latency_sec": 11.927, "ai_difficulty": 4.13, "chars_per_token": 3.39, "model_id": "gemini-1.5-flash"}
+{"prompt": "JSON 형식으로 일반상대성이론 데이터 스키마를 설계해줘", "input_tokens": 27, "output_tokens": 1127, "latency_sec": 5.719, "ai_difficulty": 3.38, "chars_per_token": 3.002, "model_id": "gpt-4o"}
+{"prompt": "JSON 형식으로 블록체인 데이터 스키마를 설계해줘", "input_tokens": 24, "output_tokens": 1263, "latency_sec": 6.562, "ai_difficulty": 3.2, "chars_per_token": 3.123, "model_id": "gpt-4o"}
+{"prompt": "양자역학에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 25, "output_tokens": 1479, "latency_sec": 7.575, "ai_difficulty": 3.34, "chars_per_token": 2.925, "model_id": "gpt-4o-mini"}
+{"prompt": "일반상대성이론의 기본 개념을 설명해줘", "input_tokens": 22, "output_tokens": 1827, "latency_sec": 9.039, "ai_difficulty": 3.71, "chars_per_token": 3.286, "model_id": "claude-3-5-haiku"}
+{"prompt": "머신러닝의 기본 개념을 설명해줘", "input_tokens": 20, "output_tokens": 1903, "latency_sec": 9.66, "ai_difficulty": 4.02, "chars_per_token": 3.104, "model_id": "gemini-1.5-flash"}
+{"prompt": "JSON 형식으로 DNA 복제 데이터 스키마를 설계해줘", "input_tokens": 22, "output_tokens": 1323, "latency_sec": 6.771, "ai_difficulty": 3.23, "chars_per_token": 3.076, "model_id": "gpt-4o-mini"}
+{"prompt": "SNS 감성 분석와 머신러닝를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 41, "output_tokens": 1507, "latency_sec": 7.285, "ai_difficulty": 3.55, "chars_per_token": 2.91, "model_id": "gemini-1.5-flash"}
+{"prompt": "블록체인에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 23, "output_tokens": 1683, "latency_sec": 8.56, "ai_difficulty": 3.63, "chars_per_token": 3.192, "model_id": "claude-3-5-haiku"}
+{"prompt": "양자역학에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 25, "output_tokens": 1405, "latency_sec": 7.154, "ai_difficulty": 3.42, "chars_per_token": 2.903, "model_id": "claude-3-5-haiku"}
+{"prompt": "파이썬으로 머신러닝 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 42, "output_tokens": 1883, "latency_sec": 9.332, "ai_difficulty": 3.93, "chars_per_token": 2.843, "model_id": "gpt-4o-mini"}
+{"prompt": "미적분의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 29, "output_tokens": 1757, "latency_sec": 8.833, "ai_difficulty": 4.04, "chars_per_token": 3.15, "model_id": "gemini-1.5-flash"}
+{"prompt": "미적분의 기본 개념을 설명해줘", "input_tokens": 16, "output_tokens": 1885, "latency_sec": 9.453, "ai_difficulty": 4.07, "chars_per_token": 3.205, "model_id": "gpt-4o"}
+{"prompt": "첨부한 논문을 분석하고 비판해줘", "input_tokens": 21, "output_tokens": 2225, "latency_sec": 11.249, "ai_difficulty": 4.18, "chars_per_token": 3.153, "model_id": "gpt-4o"}
+{"prompt": "기후 변화를 3문장으로 요약해줘", "input_tokens": 17, "output_tokens": 1658, "latency_sec": 8.36, "ai_difficulty": 3.4, "chars_per_token": 3.333, "model_id": "claude-3-5-haiku"}
+{"prompt": "머신러닝에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 25, "output_tokens": 1838, "latency_sec": 9.074, "ai_difficulty": 3.69, "chars_per_token": 2.662, "model_id": "gpt-4o"}
+{"prompt": "양자역학에 대해 핵심만 bullet 5개로 정리해줘", "input_tokens": 25, "output_tokens": 1396, "latency_sec": 6.927, "ai_difficulty": 3.36, "chars_per_token": 2.839, "model_id": "claude-3-5-haiku"}
+{"prompt": "미적분의 역사, 원리, 응용을 모두 자세히 설명해줘 미적분의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 60, "output_tokens": 1870, "latency_sec": 9.286, "ai_difficulty": 4.05, "chars_per_token": 3.399, "model_id": "gpt-4o"}
+{"prompt": "SNS 감성 분석를 3문장으로 요약해줘", "input_tokens": 21, "output_tokens": 1482, "latency_sec": 7.364, "ai_difficulty": 3.5, "chars_per_token": 3.057, "model_id": "gemini-1.5-flash"}
+{"prompt": "머신러닝와 기후 변화를 비교해줘. 차이점을 자세히 설명해줘", "input_tokens": 37, "output_tokens": 1641, "latency_sec": 7.558, "ai_difficulty": 3.33, "chars_per_token": 3.441, "model_id": "gemini-1.5-flash"}
+{"prompt": "기후 변화의 역사, 원리, 응용을 모두 자세히 설명해줘", "input_tokens": 31, "output_tokens": 1289, "latency_sec": 6.573, "ai_difficulty": 3.32, "chars_per_token": 3.449, "model_id": "gemini-1.5-flash"}
+{"prompt": "파이썬으로 DNA 복제 분석 프로그램을 만들어줘. step by step으로 전체 코드를 작성해줘", "input_tokens": 39, "output_tokens": 1772, "latency_sec": 8.656, "ai_difficulty": 3.8, "chars_per_token": 3.234, "model_id": "gpt-4o"}

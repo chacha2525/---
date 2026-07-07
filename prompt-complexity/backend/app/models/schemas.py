@@ -3,9 +3,7 @@ from pydantic import BaseModel, Field
 
 class AnalyzeRequest(BaseModel):
     prompt: str = Field(..., min_length=1, max_length=8000)
-    model_id: str = "gpt-4o-mini"
     human_difficulty: float | None = Field(None, ge=1, le=5)
-    max_output_tokens: int = Field(1024, ge=64, le=8192)
 
 
 class MetricPrediction(BaseModel):
@@ -17,9 +15,7 @@ class MetricPrediction(BaseModel):
     expected_cost_krw: float
     expected_latency_sec: float
     ai_difficulty: float
-    compute_complexity: float
     human_ai_difficulty_gap: float | None
-    efficiency_score: float
     confidence: str
 
 
@@ -46,7 +42,7 @@ class AnalyzeResponse(BaseModel):
     prediction: MetricPrediction
     features: list[FeatureInsight]
     feedback: list[FeedbackItem]
-    optimized_prompt_hint: str | None = None
+    optimized_prompt: str | None = None
     breakdown: ComplexityBreakdown | None = None
 
 
@@ -61,3 +57,5 @@ class HealthResponse(BaseModel):
     status: str
     predictor_ready: bool
     model_architecture: str
+    sbert_ready: bool
+    embedding_model: str

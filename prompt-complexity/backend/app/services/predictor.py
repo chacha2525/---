@@ -1,4 +1,4 @@
-"""scikit-learn MLP 딥러닝 기반 연산 복잡도 예측."""
+"""scikit-learn MLP + SBERT feature 기반 토큰·난이도 예측."""
 
 from __future__ import annotations
 
@@ -9,7 +9,8 @@ from sklearn.neural_network import MLPRegressor
 
 from app.core.config import settings
 from app.models.schemas import ComplexityBreakdown, MetricPrediction
-from app.services.features import PromptFeatures, extract_features
+from app.services.embedding_service import get_embedding_service
+from app.services.features import FEATURE_DIM, PromptFeatures, extract_features
 from app.services.pricing import MODELS, USD_TO_KRW, estimate_cost_usd
 from app.services.regression_head import MODEL_FILE, load_model
 
@@ -28,7 +29,17 @@ class ComplexityPredictor:
 
     @property
     def architecture(self) -> str:
-        return self._checkpoint.get("architecture", "heuristic")
+        if self._model is not None:
+            return self._checkpoint.get("architecture", "MLP")
+        return "heuristic"
+
+    @property
+    def sbert_ready(self) -> bool:
+        return get_embedding_service().ready
+
+    @property
+    def embedding_model(self) -> str:
+        return get_embedding_service().model_name
 
     def reload(self) -> bool:
         self._load()
@@ -38,7 +49,19 @@ class ComplexityPredictor:
         path = settings.models_dir / MODEL_FILE
         if path.exists():
             try:
-                self._model, self._checkpoint = load_model(path)
+                model, checkpoint = load_model(path)
+                expected_dim = checkpoint.get("input_dim")
+                if expected_dim != FEATURE_DIM:
+                    logger.warning(
+                        "Model input_dim %s != current %s — retrain required",
+                        expected_dim,
+                        FEATURE_DIM,
+                    )
+                    self._model = None
+                    self._checkpoint = {}
+                    return
+                self._model = model
+                self._checkpoint = checkpoint
                 logger.info("Loaded MLP from %s", path)
             except Exception as e:
                 logger.warning("Failed to load model: %s", e)
@@ -50,7 +73,7 @@ class ComplexityPredictor:
 
     def _heuristic_predict(
         self, f: PromptFeatures, model_id: str, max_output_tokens: int
-    ) -> tuple[int, float, float, float, float]:
+    ) -> tuple[int, float, float, float]:
         base_out = 180.0
         base_out += f.input_tokens * 8.0
         base_out += f.task_explain * 220
@@ -62,8 +85,10 @@ class ComplexityPredictor:
         base_out += f.output_booster_count * 150
         base_out += f.has_code_block * 200
         base_out += f.has_attachment_mention * 350
-        base_out += f.redundancy_ratio * 400
+        base_out += f.semantic_redundancy * 400
+        base_out += f.redundancy_ratio * 200
         base_out += f.char_entropy * 40
+        base_out += f.task_diversity * 180
 
         output_tokens = int(np.clip(base_out, 80, max_output_tokens))
         pricing = MODELS.get(model_id, MODELS["gpt-4o-mini"])
@@ -72,6 +97,7 @@ class ComplexityPredictor:
             + output_tokens * 0.0045 * pricing.latency_factor
             + f.task_code * 1.2
             + f.has_attachment_mention * 0.8
+            + f.task_diversity * 0.5
         )
         difficulty = float(
             np.clip(
@@ -80,28 +106,18 @@ class ComplexityPredictor:
                 + f.task_compare * 0.7
                 + f.task_analyze * 0.9
                 + f.output_booster_count * 0.25
+                + f.task_diversity * 0.8
                 + min(f.input_tokens / 80.0, 2.0),
                 1.0,
                 5.0,
             )
         )
-        complexity = float(
-            np.clip(
-                15
-                + np.log1p(output_tokens) * 12
-                + f.task_code * 18
-                + f.char_entropy * 5
-                + f.output_booster_count * 6,
-                0,
-                100,
-            )
-        )
         chars_per_token = 2.8 if f.korean_ratio > 0.3 else 4.0
-        return output_tokens, latency, difficulty, complexity, chars_per_token
+        return output_tokens, latency, difficulty, chars_per_token
 
     def _ml_predict(
         self, f: PromptFeatures, model_id: str, max_output_tokens: int
-    ) -> tuple[int, float, float, float, float]:
+    ) -> tuple[int, float, float, float]:
         assert self._model is not None
         x = f.to_vector().reshape(1, -1)
         pred = self._model.predict(x)[0]
@@ -114,18 +130,7 @@ class ComplexityPredictor:
         pricing = MODELS.get(model_id, MODELS["gpt-4o-mini"])
         latency *= pricing.latency_factor
 
-        complexity = float(
-            np.clip(
-                10
-                + np.log1p(output_tokens) * 14
-                + f.task_code * 15
-                + f.semantic_complexity() * 0.3
-                + f.output_booster_count * 5,
-                0,
-                100,
-            )
-        )
-        return output_tokens, latency, difficulty, complexity, float(chars_per_token)
+        return output_tokens, latency, difficulty, float(chars_per_token)
 
     def predict(
         self,
@@ -137,32 +142,20 @@ class ComplexityPredictor:
         f = extract_features(prompt)
 
         if self._model is not None:
-            out_tokens, latency, ai_diff, complexity, cpt = self._ml_predict(
+            out_tokens, latency, ai_diff, cpt = self._ml_predict(
                 f, model_id, max_output_tokens
             )
-            confidence = "medium-dl"
+            confidence = "high-ml" if f.sbert_used else "medium-ml"
         else:
-            out_tokens, latency, ai_diff, complexity, cpt = self._heuristic_predict(
+            out_tokens, latency, ai_diff, cpt = self._heuristic_predict(
                 f, model_id, max_output_tokens
             )
-            confidence = "low-heuristic"
+            confidence = "medium-heuristic" if f.sbert_used else "low-heuristic"
 
         input_tokens = f.input_tokens
         total = input_tokens + out_tokens
         cost_usd = estimate_cost_usd(model_id, input_tokens, out_tokens)
         response_chars = int(out_tokens * cpt)
-
-        task_load = (
-            f.task_explain + f.task_compare + f.task_code
-            + f.task_analyze + f.task_create
-        )
-        efficiency = float(
-            np.clip(
-                100 - (out_tokens / 40) - f.redundancy_ratio * 30
-                - f.output_booster_count * 8 + task_load * 5,
-                5, 95,
-            )
-        )
 
         gap = None
         if human_difficulty is not None:
@@ -177,9 +170,7 @@ class ComplexityPredictor:
             expected_cost_krw=round(cost_usd * USD_TO_KRW, 2),
             expected_latency_sec=round(latency, 2),
             ai_difficulty=round(ai_diff, 2),
-            compute_complexity=round(complexity, 1),
             human_ai_difficulty_gap=gap,
-            efficiency_score=round(efficiency, 1),
             confidence=confidence,
         )
 

@@ -50,8 +50,10 @@ def _synthetic_labels(prompt: str) -> dict:
         + f.output_booster_count * 140
         + f.has_code_block * 180
         + f.has_attachment_mention * 320
-        + f.redundancy_ratio * 350
+        + f.semantic_redundancy * 350
+        + f.redundancy_ratio * 150
         + f.char_entropy * 35
+        + f.task_diversity * 160
         + random.gauss(0, 40)
     )
     out = int(max(80, min(4000, out)))
@@ -60,6 +62,7 @@ def _synthetic_labels(prompt: str) -> dict:
         + out * 0.004
         + f.task_code * 1.0
         + f.has_attachment_mention * 0.6
+        + f.task_diversity * 0.4
         + random.gauss(0, 0.15)
     )
     difficulty = min(
@@ -71,6 +74,7 @@ def _synthetic_labels(prompt: str) -> dict:
             + f.task_compare * 0.6
             + f.task_analyze * 0.8
             + f.output_booster_count * 0.2
+            + f.task_diversity * 0.7
             + f.input_tokens / 100
             + random.gauss(0, 0.2),
         ),
@@ -98,7 +102,7 @@ def main() -> None:
             t2 = random.choice(TOPICS)
         prompt = tpl.format(topic=t1, topic2=t2)
         if random.random() < 0.15:
-            prompt = prompt + " " + prompt  # redundancy
+            prompt = prompt + " " + prompt
         labels = _synthetic_labels(prompt)
         f = extract_features(prompt)
         records.append(

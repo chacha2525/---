@@ -1,16 +1,8 @@
-import type { AnalyzeResponse, HealthResponse, ModelInfo } from "./types";
-
-export async function fetchModels(): Promise<ModelInfo[]> {
-  const res = await fetch("/api/models");
-  if (!res.ok) throw new Error("모델 목록을 불러오지 못했습니다.");
-  return res.json();
-}
+import type { AnalyzeResponse, HealthResponse } from "./types";
 
 export async function analyzePrompt(body: {
   prompt: string;
-  model_id: string;
   human_difficulty: number | null;
-  max_output_tokens: number;
 }): Promise<AnalyzeResponse> {
   const res = await fetch("/api/analyze", {
     method: "POST",

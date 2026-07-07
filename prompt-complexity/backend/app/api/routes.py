@@ -1,5 +1,6 @@
 from fastapi import APIRouter, HTTPException
 
+from app.core.config import settings
 from app.models.schemas import (
     AnalyzeRequest,
     AnalyzeResponse,
@@ -20,6 +21,8 @@ def health() -> HealthResponse:
         status="ok",
         predictor_ready=predictor.ready,
         model_architecture=predictor.architecture,
+        sbert_ready=predictor.sbert_ready,
+        embedding_model=predictor.embedding_model,
     )
 
 
@@ -30,6 +33,8 @@ def reload_model() -> HealthResponse:
         status="ok",
         predictor_ready=predictor.ready,
         model_architecture=predictor.architecture,
+        sbert_ready=predictor.sbert_ready,
+        embedding_model=predictor.embedding_model,
     )
 
 
@@ -54,9 +59,9 @@ def analyze(body: AnalyzeRequest) -> AnalyzeResponse:
 
     prediction, feat, breakdown = predictor.predict(
         prompt=prompt,
-        model_id=body.model_id,
+        model_id=settings.default_model_id,
         human_difficulty=body.human_difficulty,
-        max_output_tokens=body.max_output_tokens,
+        max_output_tokens=settings.default_max_output_tokens,
     )
 
     insights = [
@@ -64,7 +69,7 @@ def analyze(body: AnalyzeRequest) -> AnalyzeResponse:
         for n, v, d in feat.to_insights()
     ]
 
-    feedback, hint = generate_feedback(
+    feedback, optimized = generate_feedback(
         prompt, feat, prediction.expected_output_tokens
     )
 
@@ -72,6 +77,6 @@ def analyze(body: AnalyzeRequest) -> AnalyzeResponse:
         prediction=prediction,
         features=insights,
         feedback=feedback,
-        optimized_prompt_hint=hint,
+        optimized_prompt=optimized,
         breakdown=breakdown,
     )

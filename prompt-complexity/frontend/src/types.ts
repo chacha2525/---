@@ -7,9 +7,7 @@ export interface MetricPrediction {
   expected_cost_krw: number;
   expected_latency_sec: number;
   ai_difficulty: number;
-  compute_complexity: number;
   human_ai_difficulty_gap: number | null;
-  efficiency_score: number;
   confidence: string;
 }
 
@@ -36,7 +34,7 @@ export interface AnalyzeResponse {
   prediction: MetricPrediction;
   features: FeatureInsight[];
   feedback: FeedbackItem[];
-  optimized_prompt_hint: string | null;
+  optimized_prompt: string | null;
   breakdown: ComplexityBreakdown | null;
 }
 
@@ -51,4 +49,6 @@ export interface HealthResponse {
   status: string;
   predictor_ready: boolean;
   model_architecture: string;
+  sbert_ready: boolean;
+  embedding_model: string;
 }
